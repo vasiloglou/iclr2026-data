@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="1280" height="720" viewBox="0 0 1280 720">
+<defs>
+</defs>
+<rect x="0" y="0" width="1280" height="720" fill="#1a1a2e" />
+<text x="40" y="50" font-size="30" fill="#ffffff" font-weight="bold">Convergence tracks intrinsic dimension, not ambient</text>
+<text x="40" y="90" font-size="22" fill="#ffd43b">Embedded manifold -&gt; intrinsic dimension d</text>
+<text x="40" y="120" font-size="22" fill="#ffd43b">Intrinsic dimension d -&gt; minimax rate curve</text>
+<text x="40" y="150" font-size="22" fill="#ffd43b">In-context regression task -&gt; kernel-method analogue</text>
+<rect x="40" y="210" width="250" height="78" rx="10" fill="#2a2a4a" stroke="#ff6b6b" stroke-width="2" />
+<text x="54" y="242" font-size="22" fill="#ff6b6b" font-weight="bold">Ambient feature space</text>
+<text x="54" y="268" font-size="20" fill="#e0e0e0">high ambient dim</text>
+<rect x="40" y="320" width="250" height="78" rx="10" fill="#2a2a4a" stroke="#51cf66" stroke-width="2" />
+<text x="54" y="352" font-size="22" fill="#51cf66" font-weight="bold">Embedded manifold</text>
+<text x="54" y="378" font-size="20" fill="#e0e0e0">low-dim surface</text>
+<rect x="40" y="430" width="250" height="78" rx="10" fill="#2a2a4a" stroke="#a8d8ea" stroke-width="2" />
+<text x="54" y="462" font-size="22" fill="#a8d8ea" font-weight="bold">In-context regression task</text>
+<text x="54" y="488" font-size="20" fill="#e0e0e0">sequence prompts</text>
+<rect x="40" y="540" width="250" height="78" rx="10" fill="#2a2a4a" stroke="#9775fa" stroke-width="2" />
+<text x="54" y="572" font-size="22" fill="#9775fa" font-weight="bold">Intrinsic dimension d</text>
+<text x="54" y="598" font-size="20" fill="#e0e0e0">governs rate</text>
+<rect x="320" y="320" width="230" height="78" rx="10" fill="#2a2a4a" stroke="#4ecdc4" stroke-width="2" />
+<text x="334" y="352" font-size="22" fill="#4ecdc4" font-weight="bold">Kernel-method analogue</text>
+<text x="334" y="378" font-size="20" fill="#e0e0e0">attention as kernel</text>
+<rect x="320" y="430" width="230" height="78" rx="10" fill="#2a2a4a" stroke="#ffd43b" stroke-width="2" />
+<text x="334" y="462" font-size="22" fill="#ffd43b" font-weight="bold">Holder smoothness class</text>
+<text x="334" y="488" font-size="20" fill="#e0e0e0">manifold regularity</text>
+<rect x="600" y="200" width="620" height="380" rx="8" fill="#16213e" stroke="#333344" stroke-width="2" />
+<text x="620" y="234" font-size="24" fill="#ffffff" font-weight="bold">Minimax rate curve</text>
+<path d="M670,520 L670,270" stroke="#cccccc" stroke-width="2" />
+<path d="M670,520 L1170,520" stroke="#cccccc" stroke-width="2" />
+<text x="624" y="400" font-size="20" fill="#cccccc">error</text>
+<text x="820" y="554" font-size="20" fill="#cccccc">sample size n</text>
+<path d="M670,280 L680.0,283.19756481954175 L690.0,286.35067563571323 L700.0,289.45995046832854 L710.0,292.5259987452089 L720.0,295.5494214216319 L730.0,298.5308110981213 L740.0,301.4707521365982 L750.0,304.3698207749178 L760.0,307.2285852398143 L770.0,310.04760585827466 L780.0,312.8274351673648 L790.0,315.5686180225285 L800.0,318.2716917043809 L810.0,320.9371860240171 L820.0,323.565623426857 L830.0,326.157519095046 L840.0,328.7133810484328 L850.0,331.2337102441424 L860.0,333.7190006747656 L870.0,336.16973946518317 L880.0,338.5864069680436 L890.0,340.9694768579142 L900.0,343.31941622412234 L910.0,345.63668566230683 L920.0,347.9217393646959 L930.0,350.1750252091306 L940.0,352.3969848468498 L950.0,354.588053789056 L960.0,356.74866149227614 L970.0,358.87923144253693 L980.0,360.98018123836937 L990.0,363.05192267265926 L1000.0,365.0948618133601 L1010.0,367.1093990830838 L1020.0,369.09592933758427 L1030.0,371.05484194315113 L1040.0,372.9865208529261 L1050.0,374.89134468215957 L1060.0,376.7696867824201 L1070.0,378.6219153147726 L1080.0,380.4483933219389 L1090.0,382.2494787994558 L1100.0,384.02552476584265 L1110.0,385.77687933179476 L1120.0,387.5038857684136 L1130.0,389.20688257448967 L1140.0,390.88620354284876 L1150.0,392.5421778257768 L1160.0,394.17512999953453 L1170.0,395.7853801279758" stroke="#ff6b6b" stroke-width="3" fill="none" />
+<text x="870" y="400" font-size="20" fill="#ff6b6b">ambient dim rate (slow)</text>
+<path d="M670,280 L680.0,294.25885010793223 L690.0,307.63372279673194 L700.0,320.1794202469131 L710.0,331.9473471777829 L720.0,342.9857214730511 L730.0,353.33977174870415 L740.0,363.0519226726593 L750.0,372.16196879552615 L760.0,380.70723760473084 L770.0,388.72274247009886 L780.0,396.2413261075769 L790.0,403.2937951489213 L800.0,409.90904636873796 L810.0,416.1141850860778 L820.0,421.93463622572426 L830.0,427.39424849423693 L840.0,432.5153920976012 L850.0,437.3190504008716 L860.0,441.8249059053766 L870.0,446.0514208957654 L880.0,450.0159130873416 L890.0,453.7346265836406 L900.0,457.22279843499143 L910.0,460.494721070781 L920.0,463.5638008612293 L930.0,466.44261304862846 L940.0,469.14295327311896 L950.0,471.675885904125 L960.0,474.05178937548305 L970.0,476.2803987100194 L980.0,478.3708454078154 L990.0,480.33169486160057 L1000.0,482.1709814525781 L1010.0,483.8962414704848 L1020.0,485.51454399277185 L1030.0,487.0325198494303 L1040.0,488.4563887921428 L1050.0,489.7919849790837 L1060.0,491.0447808797884 L1070.0,492.2199096980411 L1080.0,493.32218640465464 L1090.0,494.35612746632455 L1100.0,495.32596935139094 L1110.0,496.23568588833757 L1120.0,497.08900454814926 L1130.0,497.8894217172455 L1140.0,498.64021702356797 L1150.0,499.3444667745227 L1160.0,500.0050565618365 L1170.0,500.6246930849758" stroke="#51cf66" stroke-width="3" fill="none" />
+<text x="870" y="320" font-size="20" fill="#51cf66">intrinsic dim d rate (fast)</text>
+<path d="M290,359 L318,359" stroke="#4ecdc4" stroke-width="2" />
+<path d="M318,359 L309.71045105397405,362.5047650807779" stroke="#4ecdc4" stroke-width="2" />
+<path d="M318,359 L309.71045105397405,355.4952349192221" stroke="#4ecdc4" stroke-width="2" />
+<path d="M165,398 L165,538" stroke="#9775fa" stroke-width="2" />
+<path d="M165,538 L161.49523491922216,529.710451053974" stroke="#9775fa" stroke-width="2" />
+<path d="M165,538 L168.50476508077784,529.710451053974" stroke="#9775fa" stroke-width="2" />
+<path d="M290,469 L318,469" stroke="#ffd43b" stroke-width="2" />
+<path d="M318,469 L309.71045105397405,472.5047650807779" stroke="#ffd43b" stroke-width="2" />
+<path d="M318,469 L309.71045105397405,465.4952349192221" stroke="#ffd43b" stroke-width="2" />
+<path d="M290,579 L670,480" stroke="#9775fa" stroke-width="2" />
+<path d="M670,480 L662.8618065757023,485.4814409271024" stroke="#9775fa" stroke-width="2" />
+<path d="M670,480 L661.0946277127111,478.6983301398636" stroke="#9775fa" stroke-width="2" />
+<rect x="600" y="600" width="300" height="44" rx="6" fill="#2a2a4a" stroke="#a8d8ea" stroke-width="2" />
+<text x="612" y="620" font-size="20" fill="#a8d8ea">Understanding In-Context Learning</text>
+<text x="612" y="640" font-size="20" fill="#cccccc">Shen, Hsu, Lai, Liao</text>
+<rect x="910" y="590" width="330" height="86" rx="6" fill="#2a2a4a" stroke="#ffd43b" stroke-width="2" />
+<text x="924" y="614" font-size="20" fill="#ffd43b">Minimax Rates for</text>
+<text x="924" y="638" font-size="20" fill="#ffd43b">Attention Models</text>
+<text x="924" y="664" font-size="18" fill="#cccccc">Zucker, Wang, Lu, Seroussi</text>
+</svg>

@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="1280" height="720" viewBox="0 0 1280 720">
+<defs>
+</defs>
+<rect x="0" y="0" width="1280" height="720" fill="#1a1a2e" />
+<text x="640" y="48" font-size="30" fill="#ffffff" font-weight="bold" text-anchor="middle" dominant-baseline="central">RLVR post-training: central but brittle</text>
+<text x="640" y="84" font-size="22" fill="#ffd43b" text-anchor="middle" dominant-baseline="central">LaSeR: Reinforcement Learning -&gt; LLM reasoning, post-training</text>
+<text x="640" y="114" font-size="22" fill="#ffd43b" text-anchor="middle" dominant-baseline="central">FAPO: Flawed-Aware Policy -&gt; LLM reasoning, post-training</text>
+<rect x="513.16" y="290" width="253.68" height="98.0" rx="12" fill="#16213e" stroke="#4ecdc4" stroke-width="3" />
+<text x="640" y="330" font-size="26" fill="#a8d8ea" font-weight="bold" text-anchor="middle"><tspan x="640" dy="0.0em">LLM reasoning,</tspan><tspan x="640" dy="1em">post-training</tspan></text>
+<rect x="110.0" y="398.0" width="300" height="144" rx="12" fill="#2a2a4a" stroke="#51cf66" stroke-width="3" />
+<text x="260" y="434.0" font-size="26" fill="#ffffff" font-weight="bold" text-anchor="middle" dominant-baseline="central">LaSeR: Last-Token</text>
+<text x="260" y="466.0" font-size="26" fill="#ffffff" font-weight="bold" text-anchor="middle" dominant-baseline="central">Self-Rewarding</text>
+<text x="260" y="498.0" font-size="20" fill="#cccccc" text-anchor="middle" dominant-baseline="central">Wenkai Yang, Weijie Liu,</text>
+<text x="260" y="526.0" font-size="20" fill="#cccccc" text-anchor="middle" dominant-baseline="central">Ruobing Xie et al.</text>
+<rect x="870.0" y="398.0" width="300" height="144" rx="12" fill="#2a2a4a" stroke="#ff6b6b" stroke-width="3" />
+<text x="1020" y="434.0" font-size="26" fill="#ffffff" font-weight="bold" text-anchor="middle" dominant-baseline="central">FAPO: Flawed-Aware</text>
+<text x="1020" y="466.0" font-size="26" fill="#ffffff" font-weight="bold" text-anchor="middle" dominant-baseline="central">Policy Optimization</text>
+<text x="1020" y="498.0" font-size="20" fill="#cccccc" text-anchor="middle" dominant-baseline="central">Yuyang Ding, Chi Zhang,</text>
+<text x="1020" y="526.0" font-size="20" fill="#cccccc" text-anchor="middle" dominant-baseline="central">Juntao Li et al.</text>
+<rect x="488.98" y="508.0" width="302.04" height="144" rx="12" fill="#2a2a4a" stroke="#9775fa" stroke-width="3" />
+<text x="640" y="544.0" font-size="26" fill="#ffffff" font-weight="bold" text-anchor="middle" dominant-baseline="central">Hybrid Reinforcement:</text>
+<text x="640" y="576.0" font-size="26" fill="#ffffff" font-weight="bold" text-anchor="middle" dominant-baseline="central">dense reward signals</text>
+<text x="640" y="608.0" font-size="20" fill="#cccccc" text-anchor="middle" dominant-baseline="central">Leitian Tao, Ilia Kulikov,</text>
+<text x="640" y="636.0" font-size="20" fill="#cccccc" text-anchor="middle" dominant-baseline="central">Swarnadeep Saha et al.</text>
+<text x="1100" y="150" font-size="22" fill="#4ecdc4" font-weight="bold" text-anchor="middle" dominant-baseline="central">LaSeR contributors</text>
+<text x="1100" y="184" font-size="20" fill="#e0e0e0" text-anchor="middle" dominant-baseline="central">Yiju Guo</text>
+<text x="1100" y="212" font-size="20" fill="#e0e0e0" text-anchor="middle" dominant-baseline="central">Lulu Wu</text>
+<text x="1100" y="240" font-size="20" fill="#e0e0e0" text-anchor="middle" dominant-baseline="central">Saiyong Yang</text>
+<text x="1100" y="268" font-size="20" fill="#e0e0e0" text-anchor="middle" dominant-baseline="central">Yankai Lin</text>
+<path d="M410.0,418.0 L513.16,374.0" stroke="#51cf66" stroke-width="3" />
+<path d="M513.16,374.0 L507.8865027714082,381.2931630298544" stroke="#51cf66" stroke-width="3" />
+<path d="M513.16,374.0 L504.2460997986974,372.75807278747163" stroke="#51cf66" stroke-width="3" />
+<path d="M870.0,418.0 L766.8399999999999,374.0" stroke="#ff6b6b" stroke-width="3" />
+<path d="M766.8399999999999,374.0 L775.7539002013025,372.75807278747163" stroke="#ff6b6b" stroke-width="3" />
+<path d="M766.8399999999999,374.0 L772.1134972285917,381.2931630298544" stroke="#ff6b6b" stroke-width="3" />
+<path d="M640,508.0 L640,388.0" stroke="#9775fa" stroke-width="3" />
+<path d="M640,388.0 L644.6395123463932,395.7119987803205" stroke="#9775fa" stroke-width="3" />
+<path d="M640,388.0 L635.3604876536068,395.7119987803205" stroke="#9775fa" stroke-width="3" />
+</svg>

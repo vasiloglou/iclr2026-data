@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="1280" height="720" viewBox="0 0 1280 720">
+<defs>
+</defs>
+<rect x="0" y="0" width="1280" height="720" fill="#1a1a2e" />
+<rect x="0" y="0" width="1280" height="96" fill="#16213e" />
+<text x="40" y="44" font-size="30" fill="#ffffff" font-family="sans-serif" font-weight="bold">Federated privacy needs source-inference defenses</text>
+<text x="40" y="76" font-size="20" fill="#a8d8ea" font-family="sans-serif">that preserve utility</text>
+<text x="1040" y="44" font-size="18" fill="#ffd43b" font-family="monospace">privacy defense</text>
+<circle cx="220" cy="360" r="92" fill="#9775fa" stroke="#ffffff" stroke-width="3" />
+<text x="220" y="348" font-size="22" fill="#1a1a2e" font-family="sans-serif" font-weight="bold" text-anchor="middle"><tspan x="220" dy="0.0em">source</tspan><tspan x="220" dy="1em">basis</tspan></text>
+<circle cx="640" cy="360" r="92" fill="#4ecdc4" stroke="#ffffff" stroke-width="3" />
+<text x="640" y="348" font-size="22" fill="#1a1a2e" font-family="sans-serif" font-weight="bold" text-anchor="middle"><tspan x="640" dy="0.0em">mechanism</tspan><tspan x="640" dy="1em">map</tspan></text>
+<circle cx="1060" cy="360" r="92" fill="#51cf66" stroke="#ffffff" stroke-width="3" />
+<text x="1060" y="348" font-size="22" fill="#1a1a2e" font-family="sans-serif" font-weight="bold" text-anchor="middle"><tspan x="1060" dy="0.0em">deployment</tspan><tspan x="1060" dy="1em">implication</tspan></text>
+<path d="M316,360 L544,360" stroke="#ffd43b" stroke-width="4" />
+<path d="M544,360 L530,351 L530,369 Z" fill="#ffd43b" />
+<path d="M736,360 L964,360" stroke="#ffd43b" stroke-width="4" />
+<path d="M964,360 L950,351 L950,369 Z" fill="#ffd43b" />
+<text x="640" y="200" font-size="18" fill="#e0e0e0" font-family="monospace" text-anchor="middle" dominant-baseline="central">evidence guides controls</text>
+<rect x="80" y="470" width="1120" height="150" rx="10" fill="#2a2a4a" stroke="#333344" stroke-width="2" />
+<text x="100" y="498" font-size="18" fill="#a8d8ea" font-family="sans-serif">Source-inference defense operating-point schematic: show undefended</text>
+<rect x="140" y="520" width="320" height="26" fill="#ff6b6b" />
+<text x="150" y="538" font-size="18" fill="#ffffff" font-family="sans-serif">undefended attack success</text>
+<rect x="140" y="558" width="90" height="26" fill="#51cf66" />
+<text x="150" y="576" font-size="18" fill="#1a1a2e" font-family="sans-serif">defended</text>
+<rect x="640" y="514" width="540" height="50" rx="8" fill="#16213e" stroke="#9775fa" stroke-width="2" />
+<text x="658" y="534" font-size="18" fill="#9775fa" font-family="sans-serif">parameter-level shuffling plus</text>
+<text x="658" y="555" font-size="18" fill="#9775fa" font-family="sans-serif">residue-number-system defense</text>
+<text x="658" y="596" font-size="18" fill="#4ecdc4" font-family="sans-serif">federated source-inference attack evaluations</text>
+<text x="640" y="650" font-size="20" fill="#ffd43b" font-family="sans-serif" font-weight="bold" text-anchor="middle">Source-inference protection in federated learning</text>
+<text x="100" y="130" font-size="18" fill="#cccccc" font-family="sans-serif">Andreas Athanasiou</text>
+<text x="292" y="130" font-size="18" fill="#cccccc" font-family="sans-serif">Catuscia Palamidessi</text>
+<text x="502" y="130" font-size="18" fill="#cccccc" font-family="sans-serif">Kangsoo Jung</text>
+<rect x="0" y="690" width="1280" height="30" fill="#16213e" />
+<text x="20" y="710" font-size="18" fill="#e0e0e0" font-family="sans-serif">Andreas Athanasiou et al.; evidence provenance retained in metadata</text>
+</svg>

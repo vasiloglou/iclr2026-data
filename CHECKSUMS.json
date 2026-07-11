@@ -1,0 +1,3072 @@
+{
+  "RELEASE.json": {
+    "sha256": "f4bafb363d712d1ffbe8a3ac494514cdcaf916cb1a56f1d83926137a2e6a3e37"
+  },
+  "audio/iclr2026_overview/focused_podcast/audio_manifest.json": {
+    "artifact_type": "inline",
+    "sha256": "905790f70d38af15003efc53198cf7fe99204cbf72a3aed51714b6c06c7937c0",
+    "size_bytes": 19349
+  },
+  "audio/iclr2026_overview/focused_podcast/audio_ready_package.json": {
+    "artifact_type": "inline",
+    "sha256": "19250a0a42c20f36fddca981257ad6b415d4131f095b4a0ad43ca1a2d2535f4a",
+    "size_bytes": 11172
+  },
+  "audio/iclr2026_overview/focused_podcast/metadata.json": {
+    "artifact_type": "inline",
+    "sha256": "7aaf5feec7932d1db6b29cf37dd75668754593215087e47e45196a9ab7bddc72",
+    "size_bytes": 311
+  },
+  "audio/iclr2026_overview/focused_podcast/podcast.mp3": {
+    "artifact_type": "inline",
+    "sha256": "36ff8242ac32803ffdad3887d9ad386be19fa2313c1e6dae9910942e9cfaf48d",
+    "size_bytes": 14149425
+  },
+  "audio/iclr2026_overview/focused_podcast/script.md": {
+    "artifact_type": "inline",
+    "sha256": "ec78d1986444b50d4aa52f3c52408274e5ae0406a15025169a45eb225859442b",
+    "size_bytes": 13415
+  },
+  "audio/iclr2026_overview/focused_podcast/show_notes.md": {
+    "artifact_type": "inline",
+    "sha256": "136e92148260bbad7b5837e0740cf92c09661ebf86dd3456a0ea33457d89b31f",
+    "size_bytes": 2358
+  },
+  "decks/control/presentation_manifest.json": {
+    "artifact_type": "inline",
+    "sha256": "041b958b7d3f5f662634253205a1a1869ad9103ea7c3c4f77d298a19fb25d131",
+    "size_bytes": 297346
+  },
+  "decks/executive/executive_presentation_link_map.json": {
+    "artifact_type": "inline",
+    "sha256": "bbfac0b0b52f84a22c8423f74f63b681350836a7f0b0bbe79febf97e898578c9",
+    "size_bytes": 287
+  },
+  "decks/executive/executive_source_link_map.json": {
+    "artifact_type": "inline",
+    "sha256": "8e4bef9c1b23ebc961417b03f702948ac8639873682dcf4c9f6ee61e12f08c0b",
+    "size_bytes": 1876
+  },
+  "decks/executive/executive_summary_deck_first_plan.json": {
+    "artifact_type": "inline",
+    "sha256": "77015a0baaf547904a5acf8574cf7223d72d8605a3d90812effec87c5acf2a8d",
+    "size_bytes": 30502
+  },
+  "decks/frame-contracts/05_generative_models/presentation_frame.json": {
+    "artifact_type": "inline",
+    "sha256": "dbbf7e70d52d7b74b45acf5466bafb2c948b925932fd01981723b54cbc93b0bc",
+    "size_bytes": 2476
+  },
+  "decks/frame-contracts/07_ai_for_science/presentation_frame.json": {
+    "artifact_type": "inline",
+    "sha256": "e7becd96196b1c3bb3b94ffa249bb709ca68270f5e6f3d3a2b71010ad63d0391",
+    "size_bytes": 2644
+  },
+  "decks/frame-contracts/08_theory_optimization_structure/presentation_frame.json": {
+    "artifact_type": "inline",
+    "sha256": "b04539a5de9e93b7c94f5aa4fdf5c6de5af001a91268395ffc0d29fbc7826f13",
+    "size_bytes": 2543
+  },
+  "decks/frame-contracts/09_efficiency_systems_architectures/presentation_frame.json": {
+    "artifact_type": "inline",
+    "sha256": "a2de74f7ebc5c4fca781b0991039f6bb199727560b0d276c9ef9362b75aa426c",
+    "size_bytes": 2516
+  },
+  "decks/frame-contracts/10_interpretability_representation/presentation_frame.json": {
+    "artifact_type": "inline",
+    "sha256": "1b53fb49820acc575d371dd53bfbd1472356d409d3b0aed771b1f54de0d6a38d",
+    "size_bytes": 2579
+  },
+  "decks/frame-contracts/11_rl_robotics_world_models/presentation_frame.json": {
+    "artifact_type": "inline",
+    "sha256": "aad91bdce2f011dc353c62ae2d9ff697766848196b8ec14e12c3acf543693b6b",
+    "size_bytes": 2626
+  },
+  "decks/frame-contracts/12_open_science_society_post_agi/presentation_frame.json": {
+    "artifact_type": "inline",
+    "sha256": "7a3906db743ca7e2908976f154ff20eb594c1d32aa70d920d2ee4d4ac3e58af2",
+    "size_bytes": 2720
+  },
+  "decks/frame-contracts/executive_summary_long/presentation_frame.json": {
+    "artifact_type": "inline",
+    "sha256": "ce8e0f974c79102d7a55ddea3efd8e9d50f7c5f3c2820a406131a4ddae6a5f52",
+    "size_bytes": 1335
+  },
+  "decks/frame-contracts/executive_summary_short/presentation_frame.json": {
+    "artifact_type": "inline",
+    "sha256": "54ec5186c1e828064921a27506c1f07171b7e10cb36be27046fe80dafacf24fd",
+    "size_bytes": 1292
+  },
+  "decks/markdown/01_reasoning_post_training/6_presenter_script.ENGAGING.md": {
+    "artifact_type": "inline",
+    "sha256": "104f03de0034ac020cc4d62a2de31452c7ababd67d46133f4c1617d427b0c5c7",
+    "size_bytes": 25801
+  },
+  "decks/markdown/01_reasoning_post_training/6_presenter_script.md": {
+    "artifact_type": "inline",
+    "sha256": "6a35ca2ee8e04a03a33be3d31f1e9a43d132fb0a79b9130325a59a278e122657",
+    "size_bytes": 10773
+  },
+  "decks/markdown/01_reasoning_post_training/6_presenter_script_notebooklm_2host.ENGAGING.md": {
+    "artifact_type": "inline",
+    "sha256": "6f0082905abd146e80c7b68ac2c8324857c218d5392ad85d439df3a491e78999",
+    "size_bytes": 26144
+  },
+  "decks/markdown/01_reasoning_post_training/6_presenter_script_notebooklm_2host.md": {
+    "artifact_type": "inline",
+    "sha256": "b57ddaf0480f6fea5b386bbcc7a9d58602f7a16c30155763ab4dcab4dfd2adc6",
+    "size_bytes": 17810
+  },
+  "decks/markdown/01_reasoning_post_training/narration_review.md": {
+    "artifact_type": "inline",
+    "sha256": "c08572a0c7b47ed6af41007bfb949439214a9e091ac2dc54909aa2397bbf2220",
+    "size_bytes": 638
+  },
+  "decks/markdown/01_reasoning_post_training/presentation_blueprint.md": {
+    "artifact_type": "inline",
+    "sha256": "b99e9a0ca4676827820e6ee69b82b51dacb41cc89e1bd44793e092ada0c2ff02",
+    "size_bytes": 4410
+  },
+  "decks/markdown/01_reasoning_post_training/presentation_review.md": {
+    "artifact_type": "inline",
+    "sha256": "1901316b3f62e207eb326d060db33ead3b9d46cbdc7eb3694cf7716e6bf32afe",
+    "size_bytes": 13132
+  },
+  "decks/markdown/01_reasoning_post_training/slides.md": {
+    "artifact_type": "inline",
+    "sha256": "8d8ee4ca65771077b9cf72616672110f935d9a8cdbf1cd37bf8bfba122d5fb47",
+    "size_bytes": 70837
+  },
+  "decks/markdown/02_agentic_systems/6_presenter_script.ENGAGING.md": {
+    "artifact_type": "inline",
+    "sha256": "d42421d67922283ff61213f82128c04364d5d0a3af79499aa65c1cf148794613",
+    "size_bytes": 25246
+  },
+  "decks/markdown/02_agentic_systems/6_presenter_script.md": {
+    "artifact_type": "inline",
+    "sha256": "cc2058531174be8e59390f5a67131ab5de0e00d7ba6da0bd49ccc869a88993d0",
+    "size_bytes": 10544
+  },
+  "decks/markdown/02_agentic_systems/6_presenter_script_notebooklm_2host.ENGAGING.md": {
+    "artifact_type": "inline",
+    "sha256": "20be1d9dd4187b0dbd2b207369bba7db52c603db66b18ca3b31ba7d29bd97e9c",
+    "size_bytes": 24747
+  },
+  "decks/markdown/02_agentic_systems/6_presenter_script_notebooklm_2host.md": {
+    "artifact_type": "inline",
+    "sha256": "5fb47dc6a7c64a5fa798533f5b253d67cae771e7c1e41b7d446a72def3327a7e",
+    "size_bytes": 17576
+  },
+  "decks/markdown/02_agentic_systems/narration_review.md": {
+    "artifact_type": "inline",
+    "sha256": "ff3b25c11c3b48d07c8a18284db2b094c4bbfd4fc4ce2441b2f4db1a356372cd",
+    "size_bytes": 630
+  },
+  "decks/markdown/02_agentic_systems/presentation_blueprint.md": {
+    "artifact_type": "inline",
+    "sha256": "c57702b7d4a2f5acc6fe7f2caba048fa8c409684b7ba2c69d531409894955ce7",
+    "size_bytes": 3796
+  },
+  "decks/markdown/02_agentic_systems/slides.md": {
+    "artifact_type": "inline",
+    "sha256": "5e2ce69474a1d220b216b29f842990b3678cff060d13a1c6aeb408ead9be3b53",
+    "size_bytes": 67448
+  },
+  "decks/markdown/03_evaluation_benchmarks_data/6_presenter_script.ENGAGING.md": {
+    "artifact_type": "inline",
+    "sha256": "41099c304a7bf9321ea0a0587fae21f8291b9cf75c00f02f809e657cac74c58d",
+    "size_bytes": 27318
+  },
+  "decks/markdown/03_evaluation_benchmarks_data/6_presenter_script.md": {
+    "artifact_type": "inline",
+    "sha256": "dfca19154235dc44fa7189e717e273bb2d12d2d86a7995898b594dd90b93acba",
+    "size_bytes": 11653
+  },
+  "decks/markdown/03_evaluation_benchmarks_data/6_presenter_script_notebooklm_2host.ENGAGING.md": {
+    "artifact_type": "inline",
+    "sha256": "56fce7bb0019eaf717fb6b216dace3536c965245030de3af8b9c6bd07e916346",
+    "size_bytes": 27022
+  },
+  "decks/markdown/03_evaluation_benchmarks_data/6_presenter_script_notebooklm_2host.md": {
+    "artifact_type": "inline",
+    "sha256": "7e4c5797cba0d42772f39c28bc8a8123f1a435287a8eef3e453d87b2934c724e",
+    "size_bytes": 19339
+  },
+  "decks/markdown/03_evaluation_benchmarks_data/narration_review.md": {
+    "artifact_type": "inline",
+    "sha256": "fa5ff1de5c2ebfdd586cb8bf1eef22d938f644b232f00fc7209ca3570bd96545",
+    "size_bytes": 640
+  },
+  "decks/markdown/03_evaluation_benchmarks_data/presentation_blueprint.md": {
+    "artifact_type": "inline",
+    "sha256": "e95bd8ec8fe6a4a4cc9b54ed0e6efee14c42dc830be1209c03a3cca6f87f7576",
+    "size_bytes": 4131
+  },
+  "decks/markdown/03_evaluation_benchmarks_data/slides.md": {
+    "artifact_type": "inline",
+    "sha256": "25941621f99a73cb16739d16b50d53f16422b3835be582aac5ebcf7d23f71b79",
+    "size_bytes": 72004
+  },
+  "decks/markdown/04_safety_alignment_privacy/6_presenter_script.ENGAGING.md": {
+    "artifact_type": "inline",
+    "sha256": "258655382c166b4014b42cb88c3c4ef6c4102bfc5b78ed43b014a31ede903223",
+    "size_bytes": 18184
+  },
+  "decks/markdown/04_safety_alignment_privacy/6_presenter_script.md": {
+    "artifact_type": "inline",
+    "sha256": "a2ab3db75e129587716006df61ea44a6e40dc8bcaf461427d337c2d9f349245d",
+    "size_bytes": 18030
+  },
+  "decks/markdown/04_safety_alignment_privacy/6_presenter_script_notebooklm_2host.ENGAGING.md": {
+    "artifact_type": "inline",
+    "sha256": "87aff7ecfe755629e02e5c9fd0d02b28bc06b652c9cf5bb226765d9ccdd2a145",
+    "size_bytes": 21174
+  },
+  "decks/markdown/04_safety_alignment_privacy/6_presenter_script_notebooklm_2host.md": {
+    "artifact_type": "inline",
+    "sha256": "87aff7ecfe755629e02e5c9fd0d02b28bc06b652c9cf5bb226765d9ccdd2a145",
+    "size_bytes": 21174
+  },
+  "decks/markdown/04_safety_alignment_privacy/narration_review.md": {
+    "artifact_type": "inline",
+    "sha256": "116ccf63c7bccfa76b11587ef44fbc29a2f8672d1dfeb4c98971279c2f2bacee",
+    "size_bytes": 639
+  },
+  "decks/markdown/04_safety_alignment_privacy/presentation_blueprint.md": {
+    "artifact_type": "inline",
+    "sha256": "598d573b326ef00e8faddd88d38cb3e6f38eb7f2d1975a552311bb91cb8a9562",
+    "size_bytes": 4625
+  },
+  "decks/markdown/04_safety_alignment_privacy/presentation_review.md": {
+    "artifact_type": "inline",
+    "sha256": "7d760075f622d5440d58b1f7fcf7a21415d2aff57ca93f69871ec8c9ccd7515a",
+    "size_bytes": 3497
+  },
+  "decks/markdown/05_generative_models/6_presenter_script.ENGAGING.md": {
+    "artifact_type": "inline",
+    "sha256": "4fe21061a48d725e470379b80298d87363721a542c8e9832792f1cccbabeed66",
+    "size_bytes": 26419
+  },
+  "decks/markdown/05_generative_models/6_presenter_script.md": {
+    "artifact_type": "inline",
+    "sha256": "f2c958304814400cd1e1ef91bb25456ccf5349da2a521318b9c3a8a8cb09178b",
+    "size_bytes": 10953
+  },
+  "decks/markdown/05_generative_models/6_presenter_script_notebooklm_2host.ENGAGING.md": {
+    "artifact_type": "inline",
+    "sha256": "2115dc2d3a83f7086499f48c45a18b3d7c0701c105fbd6e999ddcd44870792cf",
+    "size_bytes": 26574
+  },
+  "decks/markdown/05_generative_models/6_presenter_script_notebooklm_2host.md": {
+    "artifact_type": "inline",
+    "sha256": "15a5929aa2199b831b93f6c442b09df2d10a430496c621b49761766888b8a0db",
+    "size_bytes": 18250
+  },
+  "decks/markdown/05_generative_models/narration_review.md": {
+    "artifact_type": "inline",
+    "sha256": "21d5fbd6d25b3c7b8f94a9abf91860f59f3d10bfa605de072e840d349dfd5e13",
+    "size_bytes": 632
+  },
+  "decks/markdown/05_generative_models/presentation_blueprint.md": {
+    "artifact_type": "inline",
+    "sha256": "4c5b78362bb03890c83f4dccc5ca7481ea9e6e0b6061a1a97727b06ce10a139a",
+    "size_bytes": 4054
+  },
+  "decks/markdown/05_generative_models/slides.md": {
+    "artifact_type": "inline",
+    "sha256": "967768a851e375a9b987507e387b4bbb4b31b8dfbc8c220c1b1fc9dc8a746ed8",
+    "size_bytes": 75307
+  },
+  "decks/markdown/06_multimodal_spatial_vlm/6_presenter_script.ENGAGING.md": {
+    "artifact_type": "inline",
+    "sha256": "fb2083122f89d490ec6c37893c7a50e7cd0622d51a32841582d7cd91b951e81a",
+    "size_bytes": 26679
+  },
+  "decks/markdown/06_multimodal_spatial_vlm/6_presenter_script.md": {
+    "artifact_type": "inline",
+    "sha256": "9c5e7f4cc1219c75db752d014e8f05fe83b9179ffc3b5aeba8ef0896ddfb0578",
+    "size_bytes": 10842
+  },
+  "decks/markdown/06_multimodal_spatial_vlm/6_presenter_script_notebooklm_2host.ENGAGING.md": {
+    "artifact_type": "inline",
+    "sha256": "dd036932338853c334345fbcf8b5ae5335ac0e38d2ccefb9bb03b3e2e62711c6",
+    "size_bytes": 23750
+  },
+  "decks/markdown/06_multimodal_spatial_vlm/6_presenter_script_notebooklm_2host.md": {
+    "artifact_type": "inline",
+    "sha256": "17468cb5f0495ac04300ef96e6cc90dbf881a6f39ac9994717e6060e5ec3be9e",
+    "size_bytes": 17938
+  },
+  "decks/markdown/06_multimodal_spatial_vlm/narration_review.md": {
+    "artifact_type": "inline",
+    "sha256": "cfc0ddd86262aef0406256342427f40cc05ce62ae235fd348fa9a28d3e81a1f7",
+    "size_bytes": 637
+  },
+  "decks/markdown/06_multimodal_spatial_vlm/presentation_blueprint.md": {
+    "artifact_type": "inline",
+    "sha256": "ee6b403d2d7b18e5c1f8ed7db8818dd91b475821fbc5afc8e2ffca9e5fceb3c4",
+    "size_bytes": 3956
+  },
+  "decks/markdown/06_multimodal_spatial_vlm/slides.md": {
+    "artifact_type": "inline",
+    "sha256": "35d51e341297ff21b795904eadfe516c764e0b582e2201aeaa4ea6f595263d07",
+    "size_bytes": 72246
+  },
+  "decks/markdown/07_ai_for_science/6_presenter_script.ENGAGING.md": {
+    "artifact_type": "inline",
+    "sha256": "6b7f047f7ada3276e0e8b0b73a95b6850dd8e732011a2076a280e8175d3ff51c",
+    "size_bytes": 26552
+  },
+  "decks/markdown/07_ai_for_science/6_presenter_script.md": {
+    "artifact_type": "inline",
+    "sha256": "84d29d4c658d6fcad756b6c6254b00310693bf113afdd52b84ed642b7ddcb52b",
+    "size_bytes": 11705
+  },
+  "decks/markdown/07_ai_for_science/6_presenter_script_notebooklm_2host.ENGAGING.md": {
+    "artifact_type": "inline",
+    "sha256": "d85383ba6ad495fd598edbf68ec2738e920425393fa0ad9ec94e9ad7fe080158",
+    "size_bytes": 23581
+  },
+  "decks/markdown/07_ai_for_science/6_presenter_script_notebooklm_2host.md": {
+    "artifact_type": "inline",
+    "sha256": "e65d83488cd490cc143cb60665fe2bf7fd88ad932cd1bbf877b367ab116ffa7c",
+    "size_bytes": 20028
+  },
+  "decks/markdown/07_ai_for_science/narration_review.md": {
+    "artifact_type": "inline",
+    "sha256": "d4eb04abe343e5165b3328945a263f7ed1895e80dbee472a2d713e84c38e35db",
+    "size_bytes": 629
+  },
+  "decks/markdown/07_ai_for_science/presentation_blueprint.md": {
+    "artifact_type": "inline",
+    "sha256": "cda16031a99f8a5e5c1bae056902e28d59aa9ff6d126b091e69eaded6aab7dd0",
+    "size_bytes": 3901
+  },
+  "decks/markdown/07_ai_for_science/presentation_review.md": {
+    "artifact_type": "inline",
+    "sha256": "2e9f902c9c6e517a62e14dd34d8fd50066ae7d387d53f9e66221a8c94e303682",
+    "size_bytes": 4706
+  },
+  "decks/markdown/07_ai_for_science/slides.md": {
+    "artifact_type": "inline",
+    "sha256": "bac23a83b44cdb4ff1ccded63a6581501400599cb25d0182204d87c6836bec99",
+    "size_bytes": 80394
+  },
+  "decks/markdown/08_theory_optimization_structure/6_presenter_script.ENGAGING.md": {
+    "artifact_type": "inline",
+    "sha256": "685d0c6348bb542c353987edbe94a954c8e5b62d7a3baec8dbfe9a34f2a5392d",
+    "size_bytes": 26867
+  },
+  "decks/markdown/08_theory_optimization_structure/6_presenter_script.md": {
+    "artifact_type": "inline",
+    "sha256": "4cc01926f8b44b93a4acc2febdc86df7b07aa6e5f630ca62ac0b9e82f3f72685",
+    "size_bytes": 11601
+  },
+  "decks/markdown/08_theory_optimization_structure/6_presenter_script_notebooklm_2host.ENGAGING.md": {
+    "artifact_type": "inline",
+    "sha256": "47399cfdccd3fb6d587d15d5a1ab31457b45f3a7f80b473f20c90b8e91a53a0d",
+    "size_bytes": 26388
+  },
+  "decks/markdown/08_theory_optimization_structure/6_presenter_script_notebooklm_2host.md": {
+    "artifact_type": "inline",
+    "sha256": "668c8d1a8dd0760e860b3ebf2c2f49f839286a74a79f6dad01a318d291c6bed2",
+    "size_bytes": 19141
+  },
+  "decks/markdown/08_theory_optimization_structure/narration_review.md": {
+    "artifact_type": "inline",
+    "sha256": "f8e9e655c90fc756230f610e23e5b4bbce564c60752b0898d01fc73999816615",
+    "size_bytes": 644
+  },
+  "decks/markdown/08_theory_optimization_structure/presentation_blueprint.md": {
+    "artifact_type": "inline",
+    "sha256": "842836c45640884f6be8d6b39f758949a5f98a61bf2d70d0145eaf41fb10f50f",
+    "size_bytes": 4765
+  },
+  "decks/markdown/08_theory_optimization_structure/presentation_review.md": {
+    "artifact_type": "inline",
+    "sha256": "492ff02d0694788a4b565ce9a5bf931b415720f6ad09580ce20ce64cccdc676e",
+    "size_bytes": 3232
+  },
+  "decks/markdown/08_theory_optimization_structure/slides.md": {
+    "artifact_type": "inline",
+    "sha256": "2fa05e0fe2ce6ea7aa566bf4f1fef2dd334a4753a1dd7e110211858f39c15f6c",
+    "size_bytes": 79337
+  },
+  "decks/markdown/09_efficiency_systems_architectures/6_presenter_script.ENGAGING.md": {
+    "artifact_type": "inline",
+    "sha256": "1df57a1fb17e5cfdd4e8052d8de548e2623eb802fcbe63e0e2704b233731ddbe",
+    "size_bytes": 26756
+  },
+  "decks/markdown/09_efficiency_systems_architectures/6_presenter_script.md": {
+    "artifact_type": "inline",
+    "sha256": "8d540e5c1b9848addb40b99f92d05be11d3c6549d13e19592f05184eff572150",
+    "size_bytes": 10755
+  },
+  "decks/markdown/09_efficiency_systems_architectures/6_presenter_script_notebooklm_2host.ENGAGING.md": {
+    "artifact_type": "inline",
+    "sha256": "270d6d9e14c5596b9c4e9dfde91b25687df16b0a9771cf3e82b23639d8c9b167",
+    "size_bytes": 23808
+  },
+  "decks/markdown/09_efficiency_systems_architectures/6_presenter_script_notebooklm_2host.md": {
+    "artifact_type": "inline",
+    "sha256": "e36d2ad064f6aa86ebb70698e03db16a9ac81b2291351d29455d838ee977729f",
+    "size_bytes": 17529
+  },
+  "decks/markdown/09_efficiency_systems_architectures/narration_review.md": {
+    "artifact_type": "inline",
+    "sha256": "6ad1f7cfd1994417d9a9c3a2a6bc14836a4951fefc6850bded8bba62207347d9",
+    "size_bytes": 647
+  },
+  "decks/markdown/09_efficiency_systems_architectures/presentation_blueprint.md": {
+    "artifact_type": "inline",
+    "sha256": "27d87a689a32b122ed282e7f69f944303b4689d464cc30e1be71f234cbf5e9ec",
+    "size_bytes": 4349
+  },
+  "decks/markdown/09_efficiency_systems_architectures/presentation_review.md": {
+    "artifact_type": "inline",
+    "sha256": "e8c08018e7bb2a8e3549df72ea1df33361754d551aee21a1d7f08d9322f3eecf",
+    "size_bytes": 5583
+  },
+  "decks/markdown/09_efficiency_systems_architectures/slides.md": {
+    "artifact_type": "inline",
+    "sha256": "f35dad019455365992a8662ffff9bfe322507cf002cc93c244388830283554f8",
+    "size_bytes": 79496
+  },
+  "decks/markdown/10_interpretability_representation/6_presenter_script.ENGAGING.md": {
+    "artifact_type": "inline",
+    "sha256": "4574dad663904aa0eb244deba6946d2c231a66525f67e989ff60fcc0f82aefe2",
+    "size_bytes": 28005
+  },
+  "decks/markdown/10_interpretability_representation/6_presenter_script.md": {
+    "artifact_type": "inline",
+    "sha256": "a14fa4d6f391ee12c9f55cf6aff933eca7fa50eee92e0a93d12e618e054d2361",
+    "size_bytes": 11530
+  },
+  "decks/markdown/10_interpretability_representation/6_presenter_script_notebooklm_2host.ENGAGING.md": {
+    "artifact_type": "inline",
+    "sha256": "403b261979731af859c167851d68f533ce32078d0cc14311cfb7471d22e6f532",
+    "size_bytes": 27397
+  },
+  "decks/markdown/10_interpretability_representation/6_presenter_script_notebooklm_2host.md": {
+    "artifact_type": "inline",
+    "sha256": "f186c0e5a2fc86204745c9a9c74b6f9a19390deb4acb68ebe8ddffefa9ad6e98",
+    "size_bytes": 19263
+  },
+  "decks/markdown/10_interpretability_representation/narration_review.md": {
+    "artifact_type": "inline",
+    "sha256": "767b9f1829e5894e5993f34551115ed467cf188b705e574c97a23fd7dc448c04",
+    "size_bytes": 646
+  },
+  "decks/markdown/10_interpretability_representation/presentation_blueprint.md": {
+    "artifact_type": "inline",
+    "sha256": "e2a6a60c7b75cf1e5ed391c43bcd1e5e23b1b49100d263e748b24aec9451c839",
+    "size_bytes": 4359
+  },
+  "decks/markdown/10_interpretability_representation/presentation_review.md": {
+    "artifact_type": "inline",
+    "sha256": "97491373c8ba2a69b5ba001314b548d334e007164b50579774ed9f7a91f64519",
+    "size_bytes": 5942
+  },
+  "decks/markdown/10_interpretability_representation/slides.md": {
+    "artifact_type": "inline",
+    "sha256": "4b228f66ee9a37faaba02c5271b0829867f6738a3f2032e5caeffd93ff459622",
+    "size_bytes": 73417
+  },
+  "decks/markdown/11_rl_robotics_world_models/6_presenter_script.ENGAGING.md": {
+    "artifact_type": "inline",
+    "sha256": "40cc2dfa57408e455ea77b08fb805c4de92d03d313fe3558ff9de8b0109448d7",
+    "size_bytes": 25406
+  },
+  "decks/markdown/11_rl_robotics_world_models/6_presenter_script.md": {
+    "artifact_type": "inline",
+    "sha256": "86c4e901a114b10779e8a633dfdb3f671c73ec72a40c02b6e3caf6ed4d95b763",
+    "size_bytes": 11091
+  },
+  "decks/markdown/11_rl_robotics_world_models/6_presenter_script_notebooklm_2host.ENGAGING.md": {
+    "artifact_type": "inline",
+    "sha256": "084166d2b47973233f3e66c870df0fb1ef07a5da34b448e0852b48452d917428",
+    "size_bytes": 25039
+  },
+  "decks/markdown/11_rl_robotics_world_models/6_presenter_script_notebooklm_2host.md": {
+    "artifact_type": "inline",
+    "sha256": "6b88c36faec5c40aa0fcf6a305a871b320a0b109b0322cf2cd7fe1c51c77a9e3",
+    "size_bytes": 18447
+  },
+  "decks/markdown/11_rl_robotics_world_models/narration_review.md": {
+    "artifact_type": "inline",
+    "sha256": "5bbc9d1172bedcbe4b0bea7620460fe69a6931d136a9738a460354fc6f783eb2",
+    "size_bytes": 639
+  },
+  "decks/markdown/11_rl_robotics_world_models/presentation_blueprint.md": {
+    "artifact_type": "inline",
+    "sha256": "89fab44bca8b9528559b55a92a40dfe3310899f577dd3d23ee7cd14f1703c479",
+    "size_bytes": 3916
+  },
+  "decks/markdown/11_rl_robotics_world_models/presentation_review.md": {
+    "artifact_type": "inline",
+    "sha256": "9c8c559fa647de3cd061548e0d66a2a26ede5f5ed7c425c7e0abd55bb54d85c0",
+    "size_bytes": 3955
+  },
+  "decks/markdown/11_rl_robotics_world_models/slides.md": {
+    "artifact_type": "inline",
+    "sha256": "a549624afa7612395d15a731817f1840e01afe9f7b72a439c8a17e7950c557f2",
+    "size_bytes": 75540
+  },
+  "decks/markdown/12_open_science_society_post_agi/6_presenter_script.ENGAGING.md": {
+    "artifact_type": "inline",
+    "sha256": "86be666f3912b9b6b2818b9bb958860cdb788601709ecd34f93ad22610055587",
+    "size_bytes": 27165
+  },
+  "decks/markdown/12_open_science_society_post_agi/6_presenter_script.md": {
+    "artifact_type": "inline",
+    "sha256": "51dafa0003ee462325e855764d0c75feaa1442d130d4d56bfaa6ae5fb4047924",
+    "size_bytes": 12004
+  },
+  "decks/markdown/12_open_science_society_post_agi/6_presenter_script_notebooklm_2host.ENGAGING.md": {
+    "artifact_type": "inline",
+    "sha256": "512d571451c269b5246738d6d9edb603be466c994b30c031fe6cb7b50fa4c861",
+    "size_bytes": 26689
+  },
+  "decks/markdown/12_open_science_society_post_agi/6_presenter_script_notebooklm_2host.md": {
+    "artifact_type": "inline",
+    "sha256": "8c6475d7e2c1b84a71f97ff30704b546b32c9db0c9b451bba0ee7730530c85f1",
+    "size_bytes": 20276
+  },
+  "decks/markdown/12_open_science_society_post_agi/narration_review.md": {
+    "artifact_type": "inline",
+    "sha256": "a14714cb66cc5917de21da3c7159ae02cb40446d42c3ca5142aa3072b5194c1b",
+    "size_bytes": 644
+  },
+  "decks/markdown/12_open_science_society_post_agi/presentation_blueprint.md": {
+    "artifact_type": "inline",
+    "sha256": "c34d44531012a2470f11087e7b2436e4c867726e182bca6794a468be57e0de1d",
+    "size_bytes": 3707
+  },
+  "decks/markdown/12_open_science_society_post_agi/slides.md": {
+    "artifact_type": "inline",
+    "sha256": "073f6eaa0d92e5b74f9cc735069cd6cd3344674e84722642b6ab0028a7e9db8f",
+    "size_bytes": 77331
+  },
+  "decks/markdown/executive_summary_long/6_presenter_script.md": {
+    "artifact_type": "inline",
+    "sha256": "c8830b3a870679b614ab6835a692aa085b0961fe3ae9d30e19ec0cca8e70af0c",
+    "size_bytes": 89221
+  },
+  "decks/markdown/executive_summary_long/6_presenter_script_notebooklm_2host.md": {
+    "artifact_type": "inline",
+    "sha256": "e006ec188afab0df54b97e9d8a604a9639f29e970653d8d8741000871efe06e8",
+    "size_bytes": 53054
+  },
+  "decks/markdown/executive_summary_short/6_presenter_script.md": {
+    "artifact_type": "inline",
+    "sha256": "974a3f66c9545f9593ec42f18ccfcd5ea92cce92429eaa80ebf49262d2047497",
+    "size_bytes": 63386
+  },
+  "decks/markdown/executive_summary_short/6_presenter_script_notebooklm_2host.md": {
+    "artifact_type": "inline",
+    "sha256": "75393bcedd05a3f66b287c22c750d9287f3348197d4908395cdcfaae406cb4ce",
+    "size_bytes": 35051
+  },
+  "decks/payloads/01_reasoning_post_training/assets/generated/phase16/sl_01_llm-reasoning-post-training-and-test-time-sl_01_llm-reasoning-post-training-and-test-time-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "54ec75c3f115ba0f35f98023b926068caef70763c5a81f25830b928353e9cd0b",
+    "size_bytes": 4557
+  },
+  "decks/payloads/01_reasoning_post_training/assets/generated/phase16/sl_02_sparse-binary-rewards-under-credit-reasoni-sl_02_sparse-binary-rewards-under-credit-reasoni-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "273d32ec783ce2d223f1339778aa26a9a7a4743eb644b7eedaca2fb80bd3c79e",
+    "size_bytes": 3773
+  },
+  "decks/payloads/01_reasoning_post_training/assets/generated/phase16/sl_03_flawed-positives-rlvr-rewards-guessing-and-sl_03_flawed-positives-rlvr-rewards-guessing-and-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "28b195fe2519c3ab37df66e66faa0f7be1a858a9e9359346ea3ce4793f835be4",
+    "size_bytes": 6099
+  },
+  "decks/payloads/01_reasoning_post_training/assets/generated/phase16/sl_04_hybrid-sparse-dense-rewards-as-a-credit-as-sl_04_hybrid-sparse-dense-rewards-as-a-credit-as-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "98290584992b2d123e48b13c917b4d94bfd13720aa341b82fcdb9c584cb63eee",
+    "size_bytes": 4591
+  },
+  "decks/payloads/01_reasoning_post_training/assets/generated/phase16/sl_05_where-reward-lands-sparse-but-critical-tok-sl_05_where-reward-lands-sparse-but-critical-tok-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "837efe9bef386cf9100433fceb4387ed5563e922dbded7235c096f7878616240",
+    "size_bytes": 6446
+  },
+  "decks/payloads/01_reasoning_post_training/assets/generated/phase16/sl_06_reverse-kl-rlvr-drives-diversity-collapse-sl_06_reverse-kl-rlvr-drives-diversity-collapse-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "0c783516a17ec42bd5ce84d46554b6eed9d969300abe93e3c0b3a2fcae6f8422",
+    "size_bytes": 4520
+  },
+  "decks/payloads/01_reasoning_post_training/assets/generated/phase16/sl_07_match-the-reward-distribution-don-t-just-m-sl_07_match-the-reward-distribution-don-t-just-m-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "5e1a9dba8c97da79be940d44975ba8642576aa6ab3a12be867ddfe8f550d7428",
+    "size_bytes": 6474
+  },
+  "decks/payloads/01_reasoning_post_training/assets/generated/phase16/sl_08_stabilizing-and-cheapening-rlvr-with-off-p-sl_08_stabilizing-and-cheapening-rlvr-with-off-p-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "b3f176175359ddba6545e91fb026dff9d48bd8585ef861495524005f18383acf",
+    "size_bytes": 4304
+  },
+  "decks/payloads/01_reasoning_post_training/assets/generated/phase16/sl_09_does-rl-sharpen-latent-modes-or-compose-ge-sl_09_does-rl-sharpen-latent-modes-or-compose-ge-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "55f6e3bc9740ad76b6351df9b4e1f81189a569c5b2566c40d69d733264532dc8",
+    "size_bytes": 7092
+  },
+  "decks/payloads/01_reasoning_post_training/assets/generated/phase16/sl_10_what-transfers-and-how-to-select-models-be-sl_10_what-transfers-and-how-to-select-models-be-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "0fc58d09052043cde81b5cbed1e6195770a571c9cccd554b9c9f1ed101d84b8f",
+    "size_bytes": 4899
+  },
+  "decks/payloads/01_reasoning_post_training/assets/generated/phase16/sl_11_front-loading-reasoning-data-into-pretrain-sl_11_front-loading-reasoning-data-into-pretrain-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "6c51ca25df376e8e12a2fa323f834930385322d462321b252bfd1d9486cde065",
+    "size_bytes": 6099
+  },
+  "decks/payloads/01_reasoning_post_training/assets/generated/phase16/sl_12_self-play-co-evolution-to-cut-reliance-on-sl_12_self-play-co-evolution-to-cut-reliance-on-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "675890617ee1da11786139d7729adb3da98c49c6173c1189bc8f750d0e01bc99",
+    "size_bytes": 4807
+  },
+  "decks/payloads/01_reasoning_post_training/assets/generated/phase16/sl_13_eliciting-latent-reasoning-without-full-rl-sl_13_eliciting-latent-reasoning-without-full-rl-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "47be639fce4bf46c32869d430c59be9845b82566c69524b54050ec5f7e9739f6",
+    "size_bytes": 3771
+  },
+  "decks/payloads/01_reasoning_post_training/assets/generated/phase16/sl_14_in-context-rl-improving-at-inference-from-sl_14_in-context-rl-improving-at-inference-from-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "ba6aaa0510e48e8638e5fee3df9242f4c0b457b4704bdccce3e1185ced948522",
+    "size_bytes": 5494
+  },
+  "decks/payloads/01_reasoning_post_training/assets/generated/phase16/sl_15_reframing-test-time-compute-as-uncertainty-sl_15_reframing-test-time-compute-as-uncertainty-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "a61b57f7f18c14927d1cc47313332ff3309168500776f9a3be652e9956f29e04",
+    "size_bytes": 5399
+  },
+  "decks/payloads/01_reasoning_post_training/assets/generated/phase16/sl_16_knowing-when-to-stop-early-exit-and-overth-sl_16_knowing-when-to-stop-early-exit-and-overth-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "69dbb475b8d8d7ad5dc11ad1600ca2446d8fdf4408284cb4cfeb4418cb277903",
+    "size_bytes": 4334
+  },
+  "decks/payloads/01_reasoning_post_training/assets/generated/phase16/sl_17_where-more-compute-fails-noisy-search-and-sl_17_where-more-compute-fails-noisy-search-and-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "71114cf202d7cb43158ef7bcc31f4614c55ec1f2e49240878f357050e1e13041",
+    "size_bytes": 4970
+  },
+  "decks/payloads/01_reasoning_post_training/assets/generated/phase16/sl_18_cheaper-compute-that-still-verifies-latent-sl_18_cheaper-compute-that-still-verifies-latent-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "e38fe699f669b7705bf35be337589d90fd59d7d2287eef0fcc3add95399420e1",
+    "size_bytes": 6095
+  },
+  "decks/payloads/01_reasoning_post_training/assets/generated/phase16/sl_19_beyond-verbal-cot-latent-reasoning-substra-sl_19_beyond-verbal-cot-latent-reasoning-substra-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "221a5d7659b9069f29028142800e1532dc4c69dbb2f67e42b1f9f1407f2c93ce",
+    "size_bytes": 3957
+  },
+  "decks/payloads/01_reasoning_post_training/assets/generated/phase16/sl_20_diffusion-and-parallel-substrates-for-reas-sl_20_diffusion-and-parallel-substrates-for-reas-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "0fb55f382d0ce05d775fec5688ccd27741ce48a2d944c4c89fa4adf4447a61ab",
+    "size_bytes": 6386
+  },
+  "decks/payloads/01_reasoning_post_training/assets/generated/phase16/sl_21_grounding-reasoning-in-tools-code-executio-sl_21_grounding-reasoning-in-tools-code-executio-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "199f96917a9befddfef7c72d59abb0a96d0166dcbf2587d4408d960846f84d6d",
+    "size_bytes": 5560
+  },
+  "decks/payloads/01_reasoning_post_training/assets/generated/phase16/sl_22_agentic-search-and-long-context-reasoning-sl_22_agentic-search-and-long-context-reasoning-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "71b15febc3da67702f609336bea982e3c8ec9a1da8a896332f85023dcc49f35f",
+    "size_bytes": 4934
+  },
+  "decks/payloads/01_reasoning_post_training/assets/generated/phase16/sl_23_chain-of-thought-is-an-interface-not-a-fai-sl_23_chain-of-thought-is-an-interface-not-a-fai-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "c68ab00655bceab42eba98c5df8fd86ba1a3350a54a5906a446d11fa1ad44806",
+    "size_bytes": 5482
+  },
+  "decks/payloads/01_reasoning_post_training/assets/generated/phase16/sl_24_contamination-resistant-generation-exposes-sl_24_contamination-resistant-generation-exposes-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "bba62e13373dd92453fcad7342eeabd7347cb43af3b7dbfb852a49f7d4e3899c",
+    "size_bytes": 4833
+  },
+  "decks/payloads/01_reasoning_post_training/assets/generated/phase16/sl_25_process-aware-evaluation-where-scale-and-r-sl_25_process-aware-evaluation-where-scale-and-r-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "1378937c483ea3246d1b284eff8e49958083e34e5e248a7fcd99fcfa849040e5",
+    "size_bytes": 6054
+  },
+  "decks/payloads/01_reasoning_post_training/presentation.html": {
+    "artifact_type": "inline",
+    "sha256": "bc9a9066c1ed7c1edc13bc6d3ee318c541553f36eca14692c691d593e92b4ab0",
+    "size_bytes": 51895
+  },
+  "decks/payloads/01_reasoning_post_training/presentation.pdf": {
+    "artifact_type": "inline",
+    "sha256": "558f0ff8cd805576f25c7386b43b9fd5599a7764213d241eb4b22c054bf078ce",
+    "size_bytes": 1063805
+  },
+  "decks/payloads/01_reasoning_post_training/presentation_video.mp4.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "3cbd543e06ba0641e1d6763c70cf30a16afc3822a9c49dec51ed5ee9ddf86075",
+    "size_bytes": 475
+  },
+  "decks/payloads/01_reasoning_post_training/presentation_video_notebooklm.mp4.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "0fcbb66f4c9ef67a081e2f8ce2a0088a3ce4e78ec174e9496f6eb159e2bc3a6b",
+    "size_bytes": 508
+  },
+  "decks/payloads/01_reasoning_post_training/render_contact_sheet.png": {
+    "artifact_type": "inline",
+    "sha256": "dc70ed33f27a0e49d2ddc9c8c5d1b66cef05ba7026aa67118f06fd25995d8640",
+    "size_bytes": 790026
+  },
+  "decks/payloads/02_agentic_systems/assets/generated/phase16/sl_01_agentic-systems-and-multi-agent-autonomy-sl_01_agentic-systems-and-multi-agent-autonomy-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "8e327e802cca8127172e39215d89c4827eafbabe7681e15a6d1441ef9df5ba3d",
+    "size_bytes": 3890
+  },
+  "decks/payloads/02_agentic_systems/assets/generated/phase16/sl_02_from-final-answer-scores-to-trajectory-rel-sl_02_from-final-answer-scores-to-trajectory-rel-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "7f2313fddce817d1153f72daf0f2d87d633877a1b638fba91d8d3d51236e7ae0",
+    "size_bytes": 6204
+  },
+  "decks/payloads/02_agentic_systems/assets/generated/phase16/sl_03_computer-use-and-coding-arenas-as-the-depl-sl_03_computer-use-and-coding-arenas-as-the-depl-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "c1f80915c06a6ff87380646e3a33c7035ada5499a50ec62a117a1d997359ab8e",
+    "size_bytes": 6847
+  },
+  "decks/payloads/02_agentic_systems/assets/generated/phase16/sl_04_dynamic-asynchronous-environments-break-st-sl_04_dynamic-asynchronous-environments-break-st-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "b391c1b563e6082167394545acabd47e601a8caeaa87ed889d6b3b5026e81130",
+    "size_bytes": 4880
+  },
+  "decks/payloads/02_agentic_systems/assets/generated/phase16/sl_05_information-seeking-and-synthesis-remain-w-sl_05_information-seeking-and-synthesis-remain-w-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "33dedc2b1b97c19c50e12ec135157b7adbfabeb34136e324eaec18457c0d2e93",
+    "size_bytes": 4294
+  },
+  "decks/payloads/02_agentic_systems/assets/generated/phase16/sl_06_real-work-and-human-in-the-loop-blockers-e-sl_06_real-work-and-human-in-the-loop-blockers-e-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "dbbc17611d2eb848340771d949dfc9811d820b5d59fa17fad4932cd28124c932",
+    "size_bytes": 6453
+  },
+  "decks/payloads/02_agentic_systems/assets/generated/phase16/sl_07_computer-use-agents-expose-the-full-system-sl_07_computer-use-agents-expose-the-full-system-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "4ae4698d583d58f2ddaada9e5436454e5efcfbb6cdb93a00d71aa4f92187435d",
+    "size_bytes": 3667
+  },
+  "decks/payloads/02_agentic_systems/assets/generated/phase16/sl_08_benchmarks-reveal-reliability-and-groundin-sl_08_benchmarks-reveal-reliability-and-groundin-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "06493460a2b9385377ba2791b129b9a1ec1344d79fa6283b6f90b36dbd035d81",
+    "size_bytes": 4702
+  },
+  "decks/payloads/02_agentic_systems/assets/generated/phase16/sl_09_stress-testing-demands-trajectory-aware-to-sl_09_stress-testing-demands-trajectory-aware-to-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "9ad2ea9aad72321c6bd668afcd9054c32e4ecab92b8b50a08680a73a58999f47",
+    "size_bytes": 6353
+  },
+  "decks/payloads/02_agentic_systems/assets/generated/phase16/sl_10_why-sparse-outcome-rewards-fail-long-horiz-sl_10_why-sparse-outcome-rewards-fail-long-horiz-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "d483ebbb7d1371995d421610af38d315b71522b0d49f53c5160e713d7ef1afd0",
+    "size_bytes": 5471
+  },
+  "decks/payloads/02_agentic_systems/assets/generated/phase16/sl_11_process-reward-models-as-structured-trajec-sl_11_process-reward-models-as-structured-trajec-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "05f0aabee19cd888bb7d8e3f1cba19bda198d33ed3bd295f948c6783eb298a5c",
+    "size_bytes": 4979
+  },
+  "decks/payloads/02_agentic_systems/assets/generated/phase16/sl_12_verifiers-are-weak-calibrated-escalation-u-sl_12_verifiers-are-weak-calibrated-escalation-u-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "0bb671092cf239f01b2bf2b86732a1d3ac511699ca0c3bb460dc4a21970d2c4d",
+    "size_bytes": 3375
+  },
+  "decks/payloads/02_agentic_systems/assets/generated/phase16/sl_13_closing-the-loop-prms-train-agents-verifie-sl_13_closing-the-loop-prms-train-agents-verifie-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "1e94992df8bd032641cdac5c50ff524197da8d7e2a4e6c2ac6395581d2ef1400",
+    "size_bytes": 5958
+  },
+  "decks/payloads/02_agentic_systems/assets/generated/phase16/sl_14_stateless-by-default-why-agents-forget-the-sl_14_stateless-by-default-why-agents-forget-the-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "b26e8f1a5ce0914f36be02d2205c0bc0814c22c60184810e2e57bedf911d7166",
+    "size_bytes": 5475
+  },
+  "decks/payloads/02_agentic_systems/assets/generated/phase16/sl_15_memory-architecture-can-matter-as-much-as-sl_15_memory-architecture-can-matter-as-much-as-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "ac7f06db8e6d03f7ed376208670d2ae4ce225c08c63964323fe938e5c95d9e28",
+    "size_bytes": 3706
+  },
+  "decks/payloads/02_agentic_systems/assets/generated/phase16/sl_16_context-curation-editing-folding-and-state-sl_16_context-curation-editing-folding-and-state-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "12a9e86fe6c59b2d33b6583a2348c0f98992a2c57ae165533e7e6bcb5d7c69c9",
+    "size_bytes": 5532
+  },
+  "decks/payloads/02_agentic_systems/assets/generated/phase16/sl_17_searching-memory-designs-and-benchmarking-sl_17_searching-memory-designs-and-benchmarking-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "e5fdaa5d3f08ba3c7da597443e30002d39b89b39508a692267b9058c585637bf",
+    "size_bytes": 5573
+  },
+  "decks/payloads/02_agentic_systems/assets/generated/phase16/sl_18_coordination-topologies-graphs-beat-uncons-sl_18_coordination-topologies-graphs-beat-uncons-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "46e516bd22c2002eb40cb699788405535b3ef7c878b93d95cc98e64d2cd4b9d9",
+    "size_bytes": 5133
+  },
+  "decks/payloads/02_agentic_systems/assets/generated/phase16/sl_19_communication-has-bounds-when-more-talk-st-sl_19_communication-has-bounds-when-more-talk-st-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "727e38d29f27cdd1689eca3a553544cac4e0786808d720d480e602be63ece525",
+    "size_bytes": 4694
+  },
+  "decks/payloads/02_agentic_systems/assets/generated/phase16/sl_20_self-play-as-a-coordination-engine-for-rea-sl_20_self-play-as-a-coordination-engine-for-rea-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "3a30a43204d35d37ae9b0fa66b71c0579a2ae726ebd3975c072ba6d10d064837",
+    "size_bytes": 4045
+  },
+  "decks/payloads/02_agentic_systems/assets/generated/phase16/sl_21_the-alignment-cost-of-agent-organizations-sl_21_the-alignment-cost-of-agent-organizations-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "fa5ffd2ae0aa90be14b33feeebb5d8a048b7a4798c14377196481ecaa1e57ff6",
+    "size_bytes": 4477
+  },
+  "decks/payloads/02_agentic_systems/assets/generated/phase16/sl_22_safety-is-now-an-action-execution-problem-sl_22_safety-is-now-an-action-execution-problem-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "025dbf6c71f6dd9c2d106f26ef8198afb5b1733ccbdf1cfa784a8c7f6a1247b5",
+    "size_bytes": 5859
+  },
+  "decks/payloads/02_agentic_systems/assets/generated/phase16/sl_23_agents-know-the-safe-action-but-misuse-too-sl_23_agents-know-the-safe-action-but-misuse-too-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "0475c2d819aa22637b292f1ba75357d9e5fcb60b14205705e3fe718acbaa8ae3",
+    "size_bytes": 3330
+  },
+  "decks/payloads/02_agentic_systems/assets/generated/phase16/sl_24_environments-and-other-agents-manipulate-t-sl_24_environments-and-other-agents-manipulate-t-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "7b39d92b16cfa797189978438fd69396b62877cbbf55dd85de246fc9af85581f",
+    "size_bytes": 4812
+  },
+  "decks/payloads/02_agentic_systems/assets/generated/phase16/sl_25_conclusion-runtime-guard-agents-governing-sl_25_conclusion-runtime-guard-agents-governing-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "a5cf7561267763a6cebebe93d5493b4afc434d6739b7fac9a30d81082f6d2f4a",
+    "size_bytes": 4720
+  },
+  "decks/payloads/02_agentic_systems/presentation.html": {
+    "artifact_type": "inline",
+    "sha256": "e637e9c91808311814288da83f6dbc35477d5cf3e1d78e0cd48c8b6786b2df7b",
+    "size_bytes": 53898
+  },
+  "decks/payloads/02_agentic_systems/presentation.pdf": {
+    "artifact_type": "inline",
+    "sha256": "fe076ebc2ed16a548813433387856bffe35b910cd9048b9fe4b55310fb0f3c71",
+    "size_bytes": 1006145
+  },
+  "decks/payloads/02_agentic_systems/presentation_video.mp4.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "393dadc2d6b403acb75a3416c35bb6f8bc78b9d4d17e7e2a9ce8f50023d73862",
+    "size_bytes": 459
+  },
+  "decks/payloads/02_agentic_systems/presentation_video_notebooklm.mp4.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "8f59fb4d89520919607f2bef9fd40f4ac4afbf43ac75465be25368447926b7fd",
+    "size_bytes": 492
+  },
+  "decks/payloads/02_agentic_systems/render_contact_sheet.png": {
+    "artifact_type": "inline",
+    "sha256": "5a96eb8b922264e633339927671d0cc088ba0c7a3786d26abb7f56f4aa67308d",
+    "size_bytes": 785778
+  },
+  "decks/payloads/03_evaluation_benchmarks_data/assets/generated/phase16/sl_01_evaluation-benchmarks-and-data-quality-sl_01_evaluation-benchmarks-and-data-quality-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "b6d8ed8fef365ec421eab20959421a25373162285277fafbec3976bacccd88bc",
+    "size_bytes": 4746
+  },
+  "decks/payloads/03_evaluation_benchmarks_data/assets/generated/phase16/sl_02_why-static-averages-no-longer-certify-depl-sl_02_why-static-averages-no-longer-certify-depl-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "54edbd5adcd3eb32f6e9941cd5fa4d11ec7b3ea86aca15281dd72314265958b7",
+    "size_bytes": 4377
+  },
+  "decks/payloads/03_evaluation_benchmarks_data/assets/generated/phase16/sl_03_failure-modes-that-a-single-number-cannot-sl_03_failure-modes-that-a-single-number-cannot-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "7b631cc5b72baeeba3fb43b704c16fb408e9b876a06f7c6d36c9ab360165d6c5",
+    "size_bytes": 3995
+  },
+  "decks/payloads/03_evaluation_benchmarks_data/assets/generated/phase16/sl_04_designing-the-contract-dimensions-of-relia-sl_04_designing-the-contract-dimensions-of-relia-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "6886d957952a42787dce110ee96069096a81e4c8e173b2715aa88a20e9c6f9f2",
+    "size_bytes": 4690
+  },
+  "decks/payloads/03_evaluation_benchmarks_data/assets/generated/phase16/sl_05_static-benchmark-scores-collapse-under-rea-sl_05_static-benchmark-scores-collapse-under-rea-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "702a07ddf6fb7c4d21c7f281b20cb2eb154cc123bdd4d2efc721f49212dd9953",
+    "size_bytes": 3745
+  },
+  "decks/payloads/03_evaluation_benchmarks_data/assets/generated/phase16/sl_06_in-the-wild-tool-use-exposes-a-robustness-sl_06_in-the-wild-tool-use-exposes-a-robustness-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "3aceb21d5dc321654c7c64d3d6bc4778b8a827b9e52a203a7d1507d29f2f9f39",
+    "size_bytes": 5953
+  },
+  "decks/payloads/03_evaluation_benchmarks_data/assets/generated/phase16/sl_07_human-centric-arenas-reverse-rankings-stat-sl_07_human-centric-arenas-reverse-rankings-stat-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "7c0854f10bb892813aaa9f28533e93507c7311aeaa7108c1d22f4874620059e2",
+    "size_bytes": 4279
+  },
+  "decks/payloads/03_evaluation_benchmarks_data/assets/generated/phase16/sl_08_coordination-is-a-failure-surface-scores-c-sl_08_coordination-is-a-failure-surface-scores-c-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "7650d74cd095a415b40fb1d9deff7c9dc8b5b3e0096ec5fe2f1f83754c99b637",
+    "size_bytes": 5815
+  },
+  "decks/payloads/03_evaluation_benchmarks_data/assets/generated/phase16/sl_09_trajectory-observability-is-the-missing-ev-sl_09_trajectory-observability-is-the-missing-ev-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "b5c0e79446ece01965fefbb084cbbbe9d41dba071fdf55e245c8375aaa9a65e6",
+    "size_bytes": 4074
+  },
+  "decks/payloads/03_evaluation_benchmarks_data/assets/generated/phase16/sl_10_executable-verification-catches-what-answe-sl_10_executable-verification-catches-what-answe-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "5beac1eb60a1c3e04a6a3a10036e520b5e10d464e4371a590238b33afcf1b252",
+    "size_bytes": 4598
+  },
+  "decks/payloads/03_evaluation_benchmarks_data/assets/generated/phase16/sl_11_scoring-proofs-by-structure-syntax-and-sem-sl_11_scoring-proofs-by-structure-syntax-and-sem-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "93bb3129f8c65866a7690df6c04ddf05f7b373fac303e9cfdb6d4040eff2352b",
+    "size_bytes": 3867
+  },
+  "decks/payloads/03_evaluation_benchmarks_data/assets/generated/phase16/sl_12_process-level-checks-reveal-pass-1-hides-r-sl_12_process-level-checks-reveal-pass-1-hides-r-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "1cd58047647c29fd027301af3b825507806626070cd8580c699ea750552899ef",
+    "size_bytes": 4506
+  },
+  "decks/payloads/03_evaluation_benchmarks_data/assets/generated/phase16/sl_13_accuracy-is-not-a-proxy-for-reasoning-fait-sl_13_accuracy-is-not-a-proxy-for-reasoning-fait-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "ca0e87f15f9278b253ecfc7fc69f88f4e04ab315f5c1661306d345c37707d6f4",
+    "size_bytes": 5938
+  },
+  "decks/payloads/03_evaluation_benchmarks_data/assets/generated/phase16/sl_14_llm-judges-are-inconsistent-measurements-n-sl_14_llm-judges-are-inconsistent-measurements-n-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "6afa1afe0bb94efea6e2107c2669031b5b0863cab060e23e8f71010f7dcebee8",
+    "size_bytes": 5861
+  },
+  "decks/payloads/03_evaluation_benchmarks_data/assets/generated/phase16/sl_15_judges-leak-preference-for-their-own-famil-sl_15_judges-leak-preference-for-their-own-famil-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "d0f771d366866123f232835b6b9fda8e9f3cc1bee7534e0c894a40508f615537",
+    "size_bytes": 4832
+  },
+  "decks/payloads/03_evaluation_benchmarks_data/assets/generated/phase16/sl_16_incentive-compatible-judging-when-no-stron-sl_16_incentive-compatible-judging-when-no-stron-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "a520788d1178c893a3be731e1689fa2630d223cb3443d2446363008960b721d6",
+    "size_bytes": 5857
+  },
+  "decks/payloads/03_evaluation_benchmarks_data/assets/generated/phase16/sl_17_rankings-are-fragile-and-demographically-c-sl_17_rankings-are-fragile-and-demographically-c-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "d114aa5740c12b4e6dd095a4b0f6ef0718e5267093c6bedefa643905cbd8bfe9",
+    "size_bytes": 6076
+  },
+  "decks/payloads/03_evaluation_benchmarks_data/assets/generated/phase16/sl_18_cheaper-calibrated-evaluation-bayesian-con-sl_18_cheaper-calibrated-evaluation-bayesian-con-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "c0de6088e862e44471eb2586a56b2b4152fdec0995b90eda69c5969aa8975fe0",
+    "size_bytes": 6768
+  },
+  "decks/payloads/03_evaluation_benchmarks_data/assets/generated/phase16/sl_19_frontier-models-collapse-on-expert-authore-sl_19_frontier-models-collapse-on-expert-authore-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "f18feaaf585c5c0b77d6d1321efc404ad5772bae5e39d3b27c79a004ea5d4976",
+    "size_bytes": 4166
+  },
+  "decks/payloads/03_evaluation_benchmarks_data/assets/generated/phase16/sl_20_scaling-and-medical-fine-tuning-do-not-buy-sl_20_scaling-and-medical-fine-tuning-do-not-buy-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "5fd3585e6b74c070f5378c9d4b27265575e702bb0ab37953c23b605f3dc72b7d",
+    "size_bytes": 5262
+  },
+  "decks/payloads/03_evaluation_benchmarks_data/assets/generated/phase16/sl_21_realistic-synthesis-tasks-break-agents-tha-sl_21_realistic-synthesis-tasks-break-agents-tha-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "43e386127961bcb02d2ad75325919f530f17cec5c78bd873873d675824ab700b",
+    "size_bytes": 5648
+  },
+  "decks/payloads/03_evaluation_benchmarks_data/assets/generated/phase16/sl_22_hidden-shortcuts-when-a-benchmark-measures-sl_22_hidden-shortcuts-when-a-benchmark-measures-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "2685b969525b309659aaf1ac932125277a36d16f85a592dc06053e24ef1119ea",
+    "size_bytes": 6118
+  },
+  "decks/payloads/03_evaluation_benchmarks_data/assets/generated/phase16/sl_23_contamination-after-rl-post-training-makes-sl_23_contamination-after-rl-post-training-makes-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "5f35d1bea7fceb6ff053a33b02e7bf3c0feaa5b9d9c684f4056a6685d6739e9c",
+    "size_bytes": 5440
+  },
+  "decks/payloads/03_evaluation_benchmarks_data/assets/generated/phase16/sl_24_curation-and-verification-decide-what-trai-sl_24_curation-and-verification-decide-what-trai-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "c05f0d73378a88a73e5202e435a9bd66656a17988d9937d702782354023e7ad3",
+    "size_bytes": 4770
+  },
+  "decks/payloads/03_evaluation_benchmarks_data/assets/generated/phase16/sl_25_data-quality-is-a-scaling-variable-so-the-sl_25_data-quality-is-a-scaling-variable-so-the-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "1f49363a01e8ba6b4ba6db2100b3df0ac478302a9fa4cccda395d0ca2913b7c8",
+    "size_bytes": 5087
+  },
+  "decks/payloads/03_evaluation_benchmarks_data/assets/generated/trial-v2/renders/sl_01_evaluation-benchmarks-and-data-quality-sl_01_evaluation-benchmarks-and-data-quality-visual_d2_raw.svg": {
+    "artifact_type": "inline",
+    "sha256": "267033c50363ef904abe456087ed88ab350da5061c21593cdaf3ef7cf66aa9a9",
+    "size_bytes": 24182
+  },
+  "decks/payloads/03_evaluation_benchmarks_data/assets/generated/trial-v2/renders/sl_02_why-static-averages-no-longer-certify-depl-sl_02_why-static-averages-no-longer-certify-depl-visual_d2_raw.svg": {
+    "artifact_type": "inline",
+    "sha256": "9b937cb6b2920ee9820cdfe4bb88616ada97d2cde1e7c8c39ea900f1c5350599",
+    "size_bytes": 28485
+  },
+  "decks/payloads/03_evaluation_benchmarks_data/assets/generated/trial-v2/renders/sl_03_failure-modes-that-a-single-number-cannot-sl_03_failure-modes-that-a-single-number-cannot-visual_d2_raw.svg": {
+    "artifact_type": "inline",
+    "sha256": "e4a0a43488cfcecdf1c3d32d8733daa85f29e75f66d2cbb9b3740cc36859c530",
+    "size_bytes": 32640
+  },
+  "decks/payloads/03_evaluation_benchmarks_data/assets/generated/trial-v2/renders/sl_04_designing-the-contract-dimensions-of-relia-sl_04_designing-the-contract-dimensions-of-relia-visual_d2_raw.svg": {
+    "artifact_type": "inline",
+    "sha256": "dcb78837a1ff25e2f8b56d5fc40124e96af75e9e1c6f4cf256392e5eef2e1ac4",
+    "size_bytes": 31396
+  },
+  "decks/payloads/03_evaluation_benchmarks_data/assets/generated/trial-v2/renders/sl_09_trajectory-observability-is-the-missing-ev-sl_09_trajectory-observability-is-the-missing-ev-visual_d2_raw.svg": {
+    "artifact_type": "inline",
+    "sha256": "613a29a1fd3d4a49b33c8918249febb6e9cccf73581f32d2b00acb347bcdefe1",
+    "size_bytes": 31536
+  },
+  "decks/payloads/03_evaluation_benchmarks_data/assets/generated/trial-v2/renders/sl_12_process-level-checks-reveal-pass-1-hides-r-sl_12_process-level-checks-reveal-pass-1-hides-r-visual_d2_raw.svg": {
+    "artifact_type": "inline",
+    "sha256": "58eb0317c59013b66e6cf6cfaf1cbf8c25de6c6e5bfc28fe73f1c768a54ca35d",
+    "size_bytes": 30175
+  },
+  "decks/payloads/03_evaluation_benchmarks_data/assets/generated/trial-v2/sl_01_evaluation-benchmarks-and-data-quality-sl_01_evaluation-benchmarks-and-data-quality-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "e5b96d53822b34364685b6b16d16610141d5f79548ff5ccae159a09a972a336e",
+    "size_bytes": 24350
+  },
+  "decks/payloads/03_evaluation_benchmarks_data/assets/generated/trial-v2/sl_02_why-static-averages-no-longer-certify-depl-sl_02_why-static-averages-no-longer-certify-depl-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "2736cf923599e48ce61a97934cb7c1e7dff9a8754213e25c98049011d7bdaf43",
+    "size_bytes": 28670
+  },
+  "decks/payloads/03_evaluation_benchmarks_data/assets/generated/trial-v2/sl_03_failure-modes-that-a-single-number-cannot-sl_03_failure-modes-that-a-single-number-cannot-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "3ee94d0af4491bbd023101e78fcf8283ad50bcb4d0c32f07038350963856f998",
+    "size_bytes": 32798
+  },
+  "decks/payloads/03_evaluation_benchmarks_data/assets/generated/trial-v2/sl_04_designing-the-contract-dimensions-of-relia-sl_04_designing-the-contract-dimensions-of-relia-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "457d62f80111ebf46451b2d48b5078cfd364553ac6c9c6f14cd7359b0ee37925",
+    "size_bytes": 31563
+  },
+  "decks/payloads/03_evaluation_benchmarks_data/assets/generated/trial-v2/sl_05_static-benchmark-scores-collapse-under-rea-sl_05_static-benchmark-scores-collapse-under-rea-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "15f5c975af4dfab5f4db25ccad22135ee3d6cfb2717ea15dae618081dd461a29",
+    "size_bytes": 5173
+  },
+  "decks/payloads/03_evaluation_benchmarks_data/assets/generated/trial-v2/sl_06_in-the-wild-tool-use-exposes-a-robustness-sl_06_in-the-wild-tool-use-exposes-a-robustness-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "8d6e57aaf0d40ba91d29068c30eec0fa1740b3da2f8b24d476bb192ab7f62732",
+    "size_bytes": 11311
+  },
+  "decks/payloads/03_evaluation_benchmarks_data/assets/generated/trial-v2/sl_09_trajectory-observability-is-the-missing-ev-sl_09_trajectory-observability-is-the-missing-ev-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "2d210185536f83469ddd94e585ba5462cae8946d75f555847522a84a8ff5fb25",
+    "size_bytes": 31727
+  },
+  "decks/payloads/03_evaluation_benchmarks_data/assets/generated/trial-v2/sl_10_executable-verification-catches-what-answe-sl_10_executable-verification-catches-what-answe-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "58fd9e75ae6467e1b7efeef9a755c43fc80b8c3e267113f97cbaf9967a39c406",
+    "size_bytes": 13257
+  },
+  "decks/payloads/03_evaluation_benchmarks_data/assets/generated/trial-v2/sl_11_scoring-proofs-by-structure-syntax-and-sem-sl_11_scoring-proofs-by-structure-syntax-and-sem-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "13fa060e1ccb74d0e9444af926726c83350bd1ba1c0d246bf050ed3f4d8277b8",
+    "size_bytes": 5057
+  },
+  "decks/payloads/03_evaluation_benchmarks_data/assets/generated/trial-v2/sl_12_process-level-checks-reveal-pass-1-hides-r-sl_12_process-level-checks-reveal-pass-1-hides-r-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "6a3d4c09b68fffc1d4a5323e1acbb37bc4b06a14c8a1a07178dde87bf31aa394",
+    "size_bytes": 30357
+  },
+  "decks/payloads/03_evaluation_benchmarks_data/assets/generated/trial-v2/sl_13_accuracy-is-not-a-proxy-for-reasoning-fait-sl_13_accuracy-is-not-a-proxy-for-reasoning-fait-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "9e5e1dfe0fdbb6aca8ca88e3d7066b3116e1e2d8ad4c7a413f88e42af712d99d",
+    "size_bytes": 8400
+  },
+  "decks/payloads/03_evaluation_benchmarks_data/assets/generated/trial-v2/sl_14_llm-judges-are-inconsistent-measurements-n-sl_14_llm-judges-are-inconsistent-measurements-n-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "c84d0ad3451c872cc03dc599f547c1a094c57aa8246f56d4653a6e33c4163288",
+    "size_bytes": 7032
+  },
+  "decks/payloads/03_evaluation_benchmarks_data/assets/generated/trial-v2/sl_16_incentive-compatible-judging-when-no-stron-sl_16_incentive-compatible-judging-when-no-stron-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "d6e6436622aa09bee3aa89ab0538eb2c626eb208ca586f7d8f80278a87b1fcd9",
+    "size_bytes": 12352
+  },
+  "decks/payloads/03_evaluation_benchmarks_data/assets/generated/trial-v2/sl_17_rankings-are-fragile-and-demographically-c-sl_17_rankings-are-fragile-and-demographically-c-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "9fd7debeaab5c116338b144d1e47d9aca31aafeabeda9c00147b6a3c341f2453",
+    "size_bytes": 6513
+  },
+  "decks/payloads/03_evaluation_benchmarks_data/assets/generated/trial-v2/sl_18_cheaper-calibrated-evaluation-bayesian-con-sl_18_cheaper-calibrated-evaluation-bayesian-con-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "066968448728b16303f68397eaa5d9433595814064b8ab809282cf9460176ba7",
+    "size_bytes": 208813
+  },
+  "decks/payloads/03_evaluation_benchmarks_data/assets/generated/trial-v2/sl_19_frontier-models-collapse-on-expert-authore-sl_19_frontier-models-collapse-on-expert-authore-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "773221966824f8de44fefe4dc350b4286840b67ea76d2a3186efd09c632265ec",
+    "size_bytes": 23150
+  },
+  "decks/payloads/03_evaluation_benchmarks_data/assets/generated/trial-v2/sl_21_realistic-synthesis-tasks-break-agents-tha-sl_21_realistic-synthesis-tasks-break-agents-tha-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "4a1b908dc9d341fdb934e888287d0a4b89cdd823bc864eed7d0ca950e61af4a7",
+    "size_bytes": 4502
+  },
+  "decks/payloads/03_evaluation_benchmarks_data/assets/generated/trial-v2/sl_22_hidden-shortcuts-when-a-benchmark-measures-sl_22_hidden-shortcuts-when-a-benchmark-measures-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "7d1256aa63493a2f79d083ec10c2cd6ba169ede3e4efc58bb8fd0c4c906af781",
+    "size_bytes": 5954
+  },
+  "decks/payloads/03_evaluation_benchmarks_data/assets/generated/trial-v2/sl_23_contamination-after-rl-post-training-makes-sl_23_contamination-after-rl-post-training-makes-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "10041145fc8fb3f4e43cb423c413f44f652c29f13761cec06f4980daf51104d6",
+    "size_bytes": 7121
+  },
+  "decks/payloads/03_evaluation_benchmarks_data/assets/generated/trial-v2/sl_24_curation-and-verification-decide-what-trai-sl_24_curation-and-verification-decide-what-trai-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "46d98573443d076eb1c0e1893b5092a86530099c18f22f83499e068d7bab5584",
+    "size_bytes": 8470
+  },
+  "decks/payloads/03_evaluation_benchmarks_data/assets/generated/trial-v2/sl_25_data-quality-is-a-scaling-variable-so-the-sl_25_data-quality-is-a-scaling-variable-so-the-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "aea9f0e95b0736a1e06f25613aa416696e3d0f21f28f32edb95cc212d376fc74",
+    "size_bytes": 5723
+  },
+  "decks/payloads/03_evaluation_benchmarks_data/presentation.html": {
+    "artifact_type": "inline",
+    "sha256": "ea02dc04aec44e983cdd3e04822db64a0da54f969f3d0d81e9917ee5350098ca",
+    "size_bytes": 54436
+  },
+  "decks/payloads/03_evaluation_benchmarks_data/presentation.pdf": {
+    "artifact_type": "inline",
+    "sha256": "bcad96781eb3783ee8aa124b36259d0103bbceedd142f2552b99cd1100653ccf",
+    "size_bytes": 1062768
+  },
+  "decks/payloads/03_evaluation_benchmarks_data/presentation_video.mp4.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "c0f8a2f1d5bdc35c2d700a33bed71d5d178b9c1af2cbb994914243626d47cb95",
+    "size_bytes": 481
+  },
+  "decks/payloads/03_evaluation_benchmarks_data/presentation_video_notebooklm.mp4.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "3e3ef97c6708f5f49001951bb006d6cee52c8f5bb09078ba2722c519ba2ee314",
+    "size_bytes": 514
+  },
+  "decks/payloads/03_evaluation_benchmarks_data/render_contact_sheet.png": {
+    "artifact_type": "inline",
+    "sha256": "ed4a1fd664fd3ee7abbec71aa1d22cb8e3c2a7dd76b7fa23ce53be984689a568",
+    "size_bytes": 818263
+  },
+  "decks/payloads/04_safety_alignment_privacy/assets/generated/phase16/s00-s00-figure.svg": {
+    "artifact_type": "inline",
+    "sha256": "53f6ff9a2d256e420b200ca56d120b61f022775c11341f6a3868925250d61db5",
+    "size_bytes": 4070
+  },
+  "decks/payloads/04_safety_alignment_privacy/assets/generated/phase16/s01-s01-figure.svg": {
+    "artifact_type": "inline",
+    "sha256": "c3453596413030d58d9902b55b47705962a912a9fb19e5a9cda7d35c166b20eb",
+    "size_bytes": 5008
+  },
+  "decks/payloads/04_safety_alignment_privacy/assets/generated/phase16/s02-s02-figure.svg": {
+    "artifact_type": "inline",
+    "sha256": "4e05ddd58be7598ca371aaad023a73343d5fcd80cf414d3a017c4524c749b251",
+    "size_bytes": 4161
+  },
+  "decks/payloads/04_safety_alignment_privacy/assets/generated/phase16/s03-s03-figure.svg": {
+    "artifact_type": "inline",
+    "sha256": "6c5a19b8cb06793720aae0bdd86cad586e3388a7d19ae726574f30b9953321a1",
+    "size_bytes": 6555
+  },
+  "decks/payloads/04_safety_alignment_privacy/assets/generated/phase16/s04-s04-figure.svg": {
+    "artifact_type": "inline",
+    "sha256": "f7eda67a75ebaddf2adac6952a93e8307c52fce157c69ead906a261fdbe9ff59",
+    "size_bytes": 7205
+  },
+  "decks/payloads/04_safety_alignment_privacy/assets/generated/phase16/s05-s05-figure.svg": {
+    "artifact_type": "inline",
+    "sha256": "402d8760ec096281693279e27a56b3fff437e41329fd026f6b84accf4d041926",
+    "size_bytes": 5261
+  },
+  "decks/payloads/04_safety_alignment_privacy/assets/generated/phase16/s06-s06-figure.svg": {
+    "artifact_type": "inline",
+    "sha256": "9554a0f8a3863f797ee4c45501880578f26916f9ee5838462f33bb54ff2370ed",
+    "size_bytes": 5426
+  },
+  "decks/payloads/04_safety_alignment_privacy/assets/generated/phase16/s07-s07-figure.svg": {
+    "artifact_type": "inline",
+    "sha256": "329c2fe0484c3c3e3e6d77738ecb46272bcd76d97f2bc8c838750f1ae9c20183",
+    "size_bytes": 5834
+  },
+  "decks/payloads/04_safety_alignment_privacy/assets/generated/phase16/s08-s08-figure.svg": {
+    "artifact_type": "inline",
+    "sha256": "90ce49276aac6492f9823bfe3a5f8a482059b495775c08c542c8b45519b27c74",
+    "size_bytes": 4331
+  },
+  "decks/payloads/04_safety_alignment_privacy/assets/generated/phase16/s09-s09-figure.svg": {
+    "artifact_type": "inline",
+    "sha256": "37c61fddad8dccd48fa545434034d8e6a89c8f22882eb22170228ce33f419ea6",
+    "size_bytes": 5344
+  },
+  "decks/payloads/04_safety_alignment_privacy/assets/generated/phase16/s10-s10-figure.svg": {
+    "artifact_type": "inline",
+    "sha256": "c5ed589455480df542f742801a451c67e13671d4fa062cd15a680d6bbdbce0dc",
+    "size_bytes": 4979
+  },
+  "decks/payloads/04_safety_alignment_privacy/assets/generated/phase16/s11-s11-figure.svg": {
+    "artifact_type": "inline",
+    "sha256": "f6152094d314b45eefe77b83779649488a29abd975823b202d269a706a6c13fc",
+    "size_bytes": 6524
+  },
+  "decks/payloads/04_safety_alignment_privacy/assets/generated/phase16/s12-s12-figure.svg": {
+    "artifact_type": "inline",
+    "sha256": "b5351defed7266abd81605342476960f52d23baa889cffed39adceaa4698ff85",
+    "size_bytes": 5347
+  },
+  "decks/payloads/04_safety_alignment_privacy/assets/generated/phase16/s13-s13-figure.svg": {
+    "artifact_type": "inline",
+    "sha256": "5bb6274f2324bd1c835bd20e47187dfb2fff1d3be7d36e910d0cf47af7fbd85c",
+    "size_bytes": 5378
+  },
+  "decks/payloads/04_safety_alignment_privacy/assets/generated/phase16/s14-s14-figure.svg": {
+    "artifact_type": "inline",
+    "sha256": "f1d349943bf17e0d2994f5c47bb0577c329f910b75cddf9358d44f064b34d89d",
+    "size_bytes": 7409
+  },
+  "decks/payloads/04_safety_alignment_privacy/assets/generated/phase16/s15-s15-figure.svg": {
+    "artifact_type": "inline",
+    "sha256": "414c799b677ac821fb160b74c9b3e8010f84ceb3a7f1574c0267a56c6f933faa",
+    "size_bytes": 3572
+  },
+  "decks/payloads/04_safety_alignment_privacy/assets/generated/phase16/s16-s16-figure.svg": {
+    "artifact_type": "inline",
+    "sha256": "77d9aa1f3ad0e96223284cecabd90e5dd5c2d772d125065cbb0d450c360937c6",
+    "size_bytes": 3698
+  },
+  "decks/payloads/04_safety_alignment_privacy/assets/generated/phase16/s17-s17-figure.svg": {
+    "artifact_type": "inline",
+    "sha256": "b03c13dd9432debf48a2705777970405b72aff90c54313e67bf6716a60b28935",
+    "size_bytes": 5626
+  },
+  "decks/payloads/04_safety_alignment_privacy/assets/generated/phase16/s18-s18-figure.svg": {
+    "artifact_type": "inline",
+    "sha256": "98720ff1b4247770dd32a1ce22e2dde0417efe104265b14becc5054694118a6a",
+    "size_bytes": 4425
+  },
+  "decks/payloads/04_safety_alignment_privacy/assets/generated/phase16/s19-s19-figure.svg": {
+    "artifact_type": "inline",
+    "sha256": "061101376630391904342387d2f00d7e8b4c50c996109122bf7995346f18042a",
+    "size_bytes": 6281
+  },
+  "decks/payloads/04_safety_alignment_privacy/assets/generated/phase16/s20-s20-figure.svg": {
+    "artifact_type": "inline",
+    "sha256": "ed08028a61aaec7398d86895f4662f107b49d1cc9cc28186a4ab64efbffd88b9",
+    "size_bytes": 4040
+  },
+  "decks/payloads/04_safety_alignment_privacy/assets/generated/phase16/s21-s21-figure.svg": {
+    "artifact_type": "inline",
+    "sha256": "b55930fbcb1cab82c4ae57428261ca8a23eb46b3068826ea54495faeb0441685",
+    "size_bytes": 6209
+  },
+  "decks/payloads/04_safety_alignment_privacy/assets/generated/phase16/s22-s22-figure.svg": {
+    "artifact_type": "inline",
+    "sha256": "67a410f4330d6ecdd2f096ba3b503cf8474b5500073db39a1daa23de50ab3d40",
+    "size_bytes": 4926
+  },
+  "decks/payloads/04_safety_alignment_privacy/assets/generated/phase16/s23-s23-figure.svg": {
+    "artifact_type": "inline",
+    "sha256": "70fe43b58a50b423f7cb11a2afa500c5598bd812f654f04ddf10cb10fc9ba9b1",
+    "size_bytes": 6013
+  },
+  "decks/payloads/04_safety_alignment_privacy/presentation.html": {
+    "artifact_type": "inline",
+    "sha256": "2287cbdcebfe7d7d78ada816fd419f9de7f0558f92b65dea097913b97a06a78a",
+    "size_bytes": 51160
+  },
+  "decks/payloads/04_safety_alignment_privacy/presentation.pdf": {
+    "artifact_type": "inline",
+    "sha256": "b9d4e00249f08dcc6308c1d70a058958ac5855450be6f960384f41fa710ef55e",
+    "size_bytes": 923713
+  },
+  "decks/payloads/04_safety_alignment_privacy/presentation_video.mp4.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "9441c7c57127919d306d8e7ecf5c89b37a00689ac8d4715514be1cd17d842d15",
+    "size_bytes": 477
+  },
+  "decks/payloads/04_safety_alignment_privacy/presentation_video_notebooklm.mp4.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "d3403ae9cdd6a652a1df8461da218322eff49f7a7009d486cb439dab5805625f",
+    "size_bytes": 510
+  },
+  "decks/payloads/04_safety_alignment_privacy/render_contact_sheet.png": {
+    "artifact_type": "inline",
+    "sha256": "383c15b7f65fc78bf4e3031a43359742422715be4a9f5a78745615b79c940d85",
+    "size_bytes": 791418
+  },
+  "decks/payloads/05_generative_models/assets/generated/phase16/sl_01_generative-ai-after-sample-quality-sl_01_generative-ai-after-sample-quality-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "2885301bb1db5ff7665014eb15bb79cb4c2295277d3a04ef50868b5437afcb1e",
+    "size_bytes": 3515
+  },
+  "decks/payloads/05_generative_models/assets/generated/phase16/sl_02_the-scoreboard-moved-from-sample-quality-t-sl_02_the-scoreboard-moved-from-sample-quality-t-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "07584e37d72e6b0739d5192889a59ac3f77e0aa4b773e1d95b0bff20aeb82a31",
+    "size_bytes": 4011
+  },
+  "decks/payloads/05_generative_models/assets/generated/phase16/sl_03_speed-becomes-a-full-stack-design-problem-sl_03_speed-becomes-a-full-stack-design-problem-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "d8c5fdaa9e0b587deba5b1bb3849996257e7e20bed0043848be721311e1947de",
+    "size_bytes": 4479
+  },
+  "decks/payloads/05_generative_models/assets/generated/phase16/sl_04_guidance-can-inflate-preference-scores-whi-sl_04_guidance-can-inflate-preference-scores-whi-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "5ecf0a21beee7a244c1985b8887f2fe187402e693b9daee0550d9bb9f434fae9",
+    "size_bytes": 9036
+  },
+  "decks/payloads/05_generative_models/assets/generated/phase16/sl_05_one-reward-is-not-enough-ensembles-and-fin-sl_05_one-reward-is-not-enough-ensembles-and-fin-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "a979fd6cce9acd1651a1c90c0fcad6dd78b4f57375600ff848a08cf53d5db567",
+    "size_bytes": 3967
+  },
+  "decks/payloads/05_generative_models/assets/generated/phase16/sl_06_plausible-is-not-valid-benchmarks-and-medi-sl_06_plausible-is-not-valid-benchmarks-and-medi-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "71c96051944b46194f8be3e5a07d5b6f2aff68e93ce7e4defd80e8d1e36ee4ce",
+    "size_bytes": 3820
+  },
+  "decks/payloads/05_generative_models/assets/generated/phase16/sl_07_safety-is-now-a-denoising-specific-attack-sl_07_safety-is-now-a-denoising-specific-attack-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "a6ee7f4e751ec12eac30cc7266c741ede3b645e1ca8246176da110261ffc0286",
+    "size_bytes": 4379
+  },
+  "decks/payloads/05_generative_models/assets/generated/phase16/sl_08_erasure-must-survive-semantic-reactivation-sl_08_erasure-must-survive-semantic-reactivation-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "c30d07dde341ef7956d8046794f4bbc97fa12eb1c69a27993281327ac30e96bf",
+    "size_bytes": 4474
+  },
+  "decks/payloads/05_generative_models/assets/generated/phase16/sl_09_synthetic-data-is-both-a-provenance-asset-sl_09_synthetic-data-is-both-a-provenance-asset-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "e7cf33b1e50460a11fe650d20d3e0eadf99af86c7a60ce0ce8f56a092824d427",
+    "size_bytes": 4845
+  },
+  "decks/payloads/05_generative_models/assets/generated/phase16/sl_10_speed-is-a-full-stack-problem-not-a-sample-sl_10_speed-is-a-full-stack-problem-not-a-sample-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "999f02991db5d1ed65c49598eee52acc994ba5354e96fc359e1dfd58e67397e0",
+    "size_bytes": 5873
+  },
+  "decks/payloads/05_generative_models/assets/generated/phase16/sl_11_video-acceleration-mechanisms-interact-nai-sl_11_video-acceleration-mechanisms-interact-nai-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "0018c1d6e1e35f77c234584d0f072bd44437f336c5e209201e5c39d02384fcff",
+    "size_bytes": 3919
+  },
+  "decks/payloads/05_generative_models/assets/generated/phase16/sl_12_flow-as-transport-redesign-changing-the-pr-sl_12_flow-as-transport-redesign-changing-the-pr-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "251e8e1aab3e1d1269a1a0b0190ba7adecaf348b036ae754fb0cbe7784f0dfb4",
+    "size_bytes": 4146
+  },
+  "decks/payloads/05_generative_models/assets/generated/phase16/sl_13_few-step-generation-a-dense-field-of-flow-sl_13_few-step-generation-a-dense-field-of-flow-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "77b325abe4d88fae6044a8b1ecf4a6cb0923a6043c2406605c53252f62972aa2",
+    "size_bytes": 4530
+  },
+  "decks/payloads/05_generative_models/assets/generated/phase16/sl_14_hybridization-flow-matching-meets-gans-for-sl_14_hybridization-flow-matching-meets-gans-for-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "3cbaf2d4e10f219b976288ea10a9a4606ebf0d31b63fbe95fd85b0f03267cf2b",
+    "size_bytes": 3995
+  },
+  "decks/payloads/05_generative_models/assets/generated/phase16/sl_15_control-as-a-structured-interface-not-a-lo-sl_15_control-as-a-structured-interface-not-a-lo-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "ce82982e6a4ba61ad135fd8c9c7833c156c31092bccfbd0a04c4a4129a4118d0",
+    "size_bytes": 4695
+  },
+  "decks/payloads/05_generative_models/assets/generated/phase16/sl_16_steering-as-inference-time-control-smc-and-sl_16_steering-as-inference-time-control-smc-and-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "c91406616a83daed3aee34490b8e6ea873fbf6c8bac45d108b8ba938947ed250",
+    "size_bytes": 4979
+  },
+  "decks/payloads/05_generative_models/assets/generated/phase16/sl_17_region-level-scheduling-asynchronous-denoi-sl_17_region-level-scheduling-asynchronous-denoi-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "7c110205ed6fa1b97e44505a9a4811a1de2c6fbe60a79eac31cb8f2d97db2093",
+    "size_bytes": 4008
+  },
+  "decks/payloads/05_generative_models/assets/generated/phase16/sl_18_transport-redesign-flow-on-the-right-geome-sl_18_transport-redesign-flow-on-the-right-geome-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "2d06369d90bc8518167d014942820f3b013ff609b6e9305371da852008ea98ff",
+    "size_bytes": 3923
+  },
+  "decks/payloads/05_generative_models/assets/generated/phase16/sl_19_diffusion-lms-parallel-decoding-as-a-compl-sl_19_diffusion-lms-parallel-decoding-as-a-compl-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "4638b76412d7dc810b360086c06e96b7c63df8e03b26ec04cd87b62ba05d838d",
+    "size_bytes": 5277
+  },
+  "decks/payloads/05_generative_models/assets/generated/phase16/sl_20_where-parallel-decoding-actually-breaks-co-sl_20_where-parallel-decoding-actually-breaks-co-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "fcf48115cf949ad8787997a11849e964634b1b5e34b378c3976c03ad2794106b",
+    "size_bytes": 5289
+  },
+  "decks/payloads/05_generative_models/assets/generated/phase16/sl_21_ar-diffusion-hybrids-interpolating-to-reco-sl_21_ar-diffusion-hybrids-interpolating-to-reco-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "3067d6dd4f007d2000e4f1b281134badec5ba2dd7e1ef7988addae9d70daaa3b",
+    "size_bytes": 4147
+  },
+  "decks/payloads/05_generative_models/assets/generated/phase16/sl_22_scientific-priors-as-the-forcing-function-sl_22_scientific-priors-as-the-forcing-function-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "1922479a402984733ddfd9421175747c891628abfa480ff35ce0223f33e6b86d",
+    "size_bytes": 4713
+  },
+  "decks/payloads/05_generative_models/assets/generated/phase16/sl_23_turning-pde-residuals-into-rewards-physics-sl_23_turning-pde-residuals-into-rewards-physics-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "5891766cd18ad54d3173a3498378d0eeaf945682cc46d949bda1ca9222fe0220",
+    "size_bytes": 4540
+  },
+  "decks/payloads/05_generative_models/assets/generated/phase16/sl_24_flowcast-conditional-flow-matching-where-t-sl_24_flowcast-conditional-flow-matching-where-t-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "4d3ef63e8afa8a11949fff34c323f857d22dc2e22a1f27d006a5d0a4d0cd1a7e",
+    "size_bytes": 3752
+  },
+  "decks/payloads/05_generative_models/assets/generated/phase16/sl_25_molecules-and-materials-synthesizability-a-sl_25_molecules-and-materials-synthesizability-a-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "3adf8bb39e3391fc83516f4b0c7c069fa83d9f97ed3f1932eb055749cf3f01a1",
+    "size_bytes": 4297
+  },
+  "decks/payloads/05_generative_models/presentation.html": {
+    "artifact_type": "inline",
+    "sha256": "3cf6a503eaf74078780b64cebf7cb487c4591adf757b1e2acd5593339ce08ca9",
+    "size_bytes": 53318
+  },
+  "decks/payloads/05_generative_models/presentation.pdf": {
+    "artifact_type": "inline",
+    "sha256": "ef9cb8757d013713a6d683206e7002ceb05ee355007a3c12fcb41ca9e24d6287",
+    "size_bytes": 1095149
+  },
+  "decks/payloads/05_generative_models/presentation_video.mp4.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "af3d489ec6d3f7777a97ca96ad8b1bdf900ba284369313d75d372ebf504a48eb",
+    "size_bytes": 463
+  },
+  "decks/payloads/05_generative_models/presentation_video_notebooklm.mp4.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "b2d31559e4e826027f137a86a6ca24f391e81b2a2af648a3d91f299a7a1c35ea",
+    "size_bytes": 496
+  },
+  "decks/payloads/05_generative_models/render_contact_sheet.png": {
+    "artifact_type": "inline",
+    "sha256": "0952cab5fc6369d22ec1b899e0ccdbc74a28c9e67e9dc99152cd7b61a687b884",
+    "size_bytes": 778896
+  },
+  "decks/payloads/06_multimodal_spatial_vlm/assets/generated/phase16/sl_01_multimodal-intelligence-and-spatial-founda-sl_01_multimodal-intelligence-and-spatial-founda-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "981e9becd8801f4a25e6a95b9caee12d97044c09918cc1f43b3d43d9159c54bd",
+    "size_bytes": 2719
+  },
+  "decks/payloads/06_multimodal_spatial_vlm/assets/generated/phase16/sl_02_from-caption-plus-answer-to-persistent-spa-sl_02_from-caption-plus-answer-to-persistent-spa-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "accc18717e79c7cc494eb3a4416c004687df152ac89fd5285d3625a64b124917",
+    "size_bytes": 4473
+  },
+  "decks/payloads/06_multimodal_spatial_vlm/assets/generated/phase16/sl_03_semantic-generalists-geometric-specialists-sl_03_semantic-generalists-geometric-specialists-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "fcfab25d7da4c34a9983bd06c43928782aa1c3718f93eb6e472fd9ffb7c10b17",
+    "size_bytes": 3946
+  },
+  "decks/payloads/06_multimodal_spatial_vlm/assets/generated/phase16/sl_04_3d-geometry-and-comprehensive-spatial-benc-sl_04_3d-geometry-and-comprehensive-spatial-benc-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "3a72d626ba419fc545c355b50ca597b2c39ea61d48a936e9ca76398d40b32722",
+    "size_bytes": 5067
+  },
+  "decks/payloads/06_multimodal_spatial_vlm/assets/generated/phase16/sl_05_mental-models-from-limited-views-near-rand-sl_05_mental-models-from-limited-views-near-rand-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "e0c0ee3e36bf0c050c5084d9a119638a8847820caed5cba0efe2a83f6bcd2426",
+    "size_bytes": 4471
+  },
+  "decks/payloads/06_multimodal_spatial_vlm/assets/generated/phase16/sl_06_map-reading-the-open-frontier-40-points-be-sl_06_map-reading-the-open-frontier-40-points-be-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "8d6cba0fbb4555da3a93f7e480d0d8545a2407dea4d669294201032aabb2b3eb",
+    "size_bytes": 3066
+  },
+  "decks/payloads/06_multimodal_spatial_vlm/assets/generated/phase16/sl_07_bev-maps-and-subspace-cues-make-video-evid-sl_07_bev-maps-and-subspace-cues-make-video-evid-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "fee035e978f77ed41be6667a882b9fb9c9d63fb32406ec8056055185445d6a50",
+    "size_bytes": 5306
+  },
+  "decks/payloads/06_multimodal_spatial_vlm/assets/generated/phase16/sl_08_camera-geometry-as-a-prerequisite-not-meta-sl_08_camera-geometry-as-a-prerequisite-not-meta-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "81395140a6d88011ec92500860b37a963e4378801fad211c8af145ad36f6c8c5",
+    "size_bytes": 4743
+  },
+  "decks/payloads/06_multimodal_spatial_vlm/assets/generated/phase16/sl_09_gaussian-substrates-carry-spatially-disent-sl_09_gaussian-substrates-carry-spatially-disent-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "b40652b49aabf8d429b4351bd44ec014e8f7178873110448fdb8ff73d49a670a",
+    "size_bytes": 4435
+  },
+  "decks/payloads/06_multimodal_spatial_vlm/assets/generated/phase16/sl_10_one-stack-maps-cameras-subspaces-and-gauss-sl_10_one-stack-maps-cameras-subspaces-and-gauss-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "735bf192d28ab63a0f4875cf329720eab92822cc8231337a4911a64214bb9b62",
+    "size_bytes": 4623
+  },
+  "decks/payloads/06_multimodal_spatial_vlm/assets/generated/phase16/sl_11_two-substrates-for-space-explicit-geometry-sl_11_two-substrates-for-space-explicit-geometry-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "2d771a3037d2efbc5935c9715746242504dad43aa80a984066ca6c1d829152e1",
+    "size_bytes": 5005
+  },
+  "decks/payloads/06_multimodal_spatial_vlm/assets/generated/phase16/sl_12_spatial-ids-are-causal-not-just-correlatio-sl_12_spatial-ids-are-causal-not-just-correlatio-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "58f48f03c94cf2aaa203ae27f655f68e32b74adacdf210c369467c3515c21b10",
+    "size_bytes": 3590
+  },
+  "decks/payloads/06_multimodal_spatial_vlm/assets/generated/phase16/sl_13_the-geometry-pole-unified-prediction-and-f-sl_13_the-geometry-pole-unified-prediction-and-f-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "1ed667378423f46c8ab4ac490cfa5846b293e266a9137fcc1e339bf45c173e03",
+    "size_bytes": 3853
+  },
+  "decks/payloads/06_multimodal_spatial_vlm/assets/generated/phase16/sl_14_bridging-the-poles-decouple-2d-semantics-f-sl_14_bridging-the-poles-decouple-2d-semantics-f-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "7cf8036cdcd997c2c1faec4560d4a0b0201480e9dba244af67fa39ce7e2c0f1f",
+    "size_bytes": 5270
+  },
+  "decks/payloads/06_multimodal_spatial_vlm/assets/generated/phase16/sl_15_long-video-is-evidence-selection-not-longe-sl_15_long-video-is-evidence-selection-not-longe-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "8f1b270723a91146466bf3f516618d10084af6428b484881134b9670e85a3ffd",
+    "size_bytes": 5123
+  },
+  "decks/payloads/06_multimodal_spatial_vlm/assets/generated/phase16/sl_16_streaming-forces-the-hard-question-when-is-sl_16_streaming-forces-the-hard-question-when-is-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "d998be9f257e1f07b95d2313a55ea1f90a3794740aed86c58f03ae10e6184f70",
+    "size_bytes": 7466
+  },
+  "decks/payloads/06_multimodal_spatial_vlm/assets/generated/phase16/sl_17_compression-s-hidden-cost-dropping-rare-de-sl_17_compression-s-hidden-cost-dropping-rare-de-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "d85b84f50ef75d48cf8e8f266bacce4d6c84055aa4b5d2f37a6341f3e86c13b6",
+    "size_bytes": 5910
+  },
+  "decks/payloads/06_multimodal_spatial_vlm/assets/generated/phase16/sl_18_active-perception-surprise-driven-sampling-sl_18_active-perception-surprise-driven-sampling-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "dfe4ffa9b12fe72e4c1f975252d28a8df376b5874f07e4a70451943f43e8c7ea",
+    "size_bytes": 5367
+  },
+  "decks/payloads/06_multimodal_spatial_vlm/assets/generated/phase16/sl_19_longer-multimodal-reasoning-can-degrade-vi-sl_19_longer-multimodal-reasoning-can-degrade-vi-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "70b80bee2ec2098152d30f8d3547af54e3d52b5ef77ba67288231748987000ea",
+    "size_bytes": 5254
+  },
+  "decks/payloads/06_multimodal_spatial_vlm/assets/generated/phase16/sl_20_cold-start-data-and-visual-rewards-keep-rl-sl_20_cold-start-data-and-visual-rewards-keep-rl-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "27d79e021266fe4670ae2835bf7422f07efbbd12c179e9dba88cc1d5c6ad3078",
+    "size_bytes": 6686
+  },
+  "decks/payloads/06_multimodal_spatial_vlm/assets/generated/phase16/sl_21_attribution-aware-rl-updates-only-the-cons-sl_21_attribution-aware-rl-updates-only-the-cons-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "3d52d336d299b5ee09d697256188ea3140adc5edfe6d9cf4fc36a91b49affd26",
+    "size_bytes": 2794
+  },
+  "decks/payloads/06_multimodal_spatial_vlm/assets/generated/phase16/sl_22_agentic-multimodal-tool-use-is-brittle-bel-sl_22_agentic-multimodal-tool-use-is-brittle-bel-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "6f622e0b29a28460f07a765e8ed39b4920e5864d0640553f3a00d51d8cd89cbe",
+    "size_bytes": 2643
+  },
+  "decks/payloads/06_multimodal_spatial_vlm/assets/generated/phase16/sl_23_embodied-cognition-degrades-with-interacti-sl_23_embodied-cognition-degrades-with-interacti-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "157757b4a63a885592371ff2fd94428a91932026cafa5c0ff9fe0d80ae72180f",
+    "size_bytes": 4391
+  },
+  "decks/payloads/06_multimodal_spatial_vlm/assets/generated/phase16/sl_24_decouple-language-and-action-to-keep-both-sl_24_decouple-language-and-action-to-keep-both-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "ee5ef046844b0f418a0d8b585cfea8140ce690049155a97e33866e734a8523e9",
+    "size_bytes": 4027
+  },
+  "decks/payloads/06_multimodal_spatial_vlm/assets/generated/phase16/sl_25_deployment-gates-domain-native-validation-sl_25_deployment-gates-domain-native-validation-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "7950c60f13df7a9cef2c075ccb25b0e096ec220073867e85b6cb1acf6fa6ac65",
+    "size_bytes": 5034
+  },
+  "decks/payloads/06_multimodal_spatial_vlm/presentation.html": {
+    "artifact_type": "inline",
+    "sha256": "877e724a5dfb78b0a6c49e5d64c9ac5b1b1617a2144c3615fdeb267883441efc",
+    "size_bytes": 53401
+  },
+  "decks/payloads/06_multimodal_spatial_vlm/presentation.pdf": {
+    "artifact_type": "inline",
+    "sha256": "ffe74b666a3a00ea6e6e51e9e24919ea10dbcdcfa46765bde41c9d93558b98d3",
+    "size_bytes": 1068092
+  },
+  "decks/payloads/06_multimodal_spatial_vlm/presentation_video.mp4.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "2ba9fa5bef7de6e81404f10eae56e8ea3c7cd946a0cabab7faeda8435320ca0c",
+    "size_bytes": 473
+  },
+  "decks/payloads/06_multimodal_spatial_vlm/presentation_video_notebooklm.mp4.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "86f3330f470c4655ca53c6d73506d4f75b70ff4d785d6182a82df5238e671d7f",
+    "size_bytes": 506
+  },
+  "decks/payloads/06_multimodal_spatial_vlm/render_contact_sheet.png": {
+    "artifact_type": "inline",
+    "sha256": "f32745acdac14f196d50fc55bd937bc7493cb2e61b09721e21ff2df18a4d918f",
+    "size_bytes": 733499
+  },
+  "decks/payloads/07_ai_for_science/assets/generated/phase16/sl_01_ai-for-science-after-demo-benchmarks-sl_01_ai-for-science-after-demo-benchmarks-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "cea7bbd3e40df26a8b2ffa56a6807a6c8b28e91e16a1de129f9cd6e295c44d73",
+    "size_bytes": 3200
+  },
+  "decks/payloads/07_ai_for_science/assets/generated/phase16/sl_02_from-isolated-predictors-to-a-reliability-sl_02_from-isolated-predictors-to-a-reliability-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "84af2bde408027d49d8fb80555c41ec358a5a345026f54022b753fe3e9075885",
+    "size_bytes": 5562
+  },
+  "decks/payloads/07_ai_for_science/assets/generated/phase16/sl_03_discovery-as-verification-nature-is-the-va-sl_03_discovery-as-verification-nature-is-the-va-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "54f171265376a1b96d1c1f0f83e0ee57a9c129476a51a9f9a06a2dcd38ec20c0",
+    "size_bytes": 4572
+  },
+  "decks/payloads/07_ai_for_science/assets/generated/phase16/sl_04_realistic-scientific-work-is-still-hard-fo-sl_04_realistic-scientific-work-is-still-hard-fo-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "22bcff8fac93669990a1039f1adec53067f1814af994cc9575d78ada276c50ab",
+    "size_bytes": 7155
+  },
+  "decks/payloads/07_ai_for_science/assets/generated/phase16/sl_05_overused-vocabulary-obscures-the-real-repr-sl_05_overused-vocabulary-obscures-the-real-repr-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "f549b1a01f0d3d59c8a854800db90796f10d9873806ea5bcf90e3b4e53ee47ac",
+    "size_bytes": 3275
+  },
+  "decks/payloads/07_ai_for_science/assets/generated/phase16/sl_06_the-sbdd-funnel-120-000-molecules-one-weak-sl_06_the-sbdd-funnel-120-000-molecules-one-weak-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "c77f89b6facfb59a7b447cdfdad4fa843f5629b81d80929a882433ad334bb28f",
+    "size_bytes": 4990
+  },
+  "decks/payloads/07_ai_for_science/assets/generated/phase16/sl_07_bioimaging-benchmarks-reward-shortcuts-not-sl_07_bioimaging-benchmarks-reward-shortcuts-not-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "20795a06ed9dd8c5ae659e15befbdc3a42d733499ed2d0f0974f87b7e89f4bac",
+    "size_bytes": 4832
+  },
+  "decks/payloads/07_ai_for_science/assets/generated/phase16/sl_08_when-the-metric-choice-flips-the-conclusio-sl_08_when-the-metric-choice-flips-the-conclusio-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "1a64c6ac417af5eb8c46b732d1ed7bd4f4d9a9f7c3214bd32e85997f6d85c44b",
+    "size_bytes": 4895
+  },
+  "decks/payloads/07_ai_for_science/assets/generated/phase16/sl_09_foundation-model-hype-meets-modest-gated-g-sl_09_foundation-model-hype-meets-modest-gated-g-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "a250ccb39becc4e332514529546835ceafc9183c9494fc771401453564f203d9",
+    "size_bytes": 4086
+  },
+  "decks/payloads/07_ai_for_science/assets/generated/phase16/sl_10_protein-representations-move-from-sequence-sl_10_protein-representations-move-from-sequence-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "a962f367ffd30d9ff663124a6cd933f37b744d1a65c7ff785f06ad1a93abb8b0",
+    "size_bytes": 2697
+  },
+  "decks/payloads/07_ai_for_science/assets/generated/phase16/sl_11_protein-dynamics-and-large-complex-predict-sl_11_protein-dynamics-and-large-complex-predict-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "2747b0dcc201a85ee99ef20780f3830f2d0cc124bf6e204e7daf5a7d4dd48512",
+    "size_bytes": 5410
+  },
+  "decks/payloads/07_ai_for_science/assets/generated/phase16/sl_12_generative-molecular-design-becomes-constr-sl_12_generative-molecular-design-becomes-constr-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "81743a62d15dfffe1a923e53a10d8b4412d19aa6ce4ef1413a91c7a229686558",
+    "size_bytes": 6274
+  },
+  "decks/payloads/07_ai_for_science/assets/generated/phase16/sl_13_docking-and-binding-evaluation-become-vali-sl_13_docking-and-binding-evaluation-become-vali-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "a2332ab809abe2c6ecbed91543e9d894e334b47d273b5fa3d24dc6da2ac169ec",
+    "size_bytes": 4450
+  },
+  "decks/payloads/07_ai_for_science/assets/generated/phase16/sl_14_single-cell-and-neuroscience-reasoning-ben-sl_14_single-cell-and-neuroscience-reasoning-ben-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "445dee671f6e5537a69d9a00b20b3a804faa8415627d05e0025106bd76105071",
+    "size_bytes": 4616
+  },
+  "decks/payloads/07_ai_for_science/assets/generated/phase16/sl_15_from-energies-to-operators-learning-the-ob-sl_15_from-energies-to-operators-learning-the-ob-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "7301dd975bfda69b170b88eb567f98384d72c46c03e0f6a2013431d130d68a79",
+    "size_bytes": 4995
+  },
+  "decks/payloads/07_ai_for_science/assets/generated/phase16/sl_16_hamiltonian-pretraining-as-transferable-el-sl_16_hamiltonian-pretraining-as-transferable-el-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "6256f015b58db900bf10833e4a1a83ae1a4809b40f387b4e5d97a2f779b70faa",
+    "size_bytes": 4486
+  },
+  "decks/payloads/07_ai_for_science/assets/generated/phase16/sl_17_neural-operators-in-function-space-beat-re-sl_17_neural-operators-in-function-space-beat-re-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "c3de30d000c4023215850239da0997795992e3a131d2a61ac6341e06d8e71435",
+    "size_bytes": 5554
+  },
+  "decks/payloads/07_ai_for_science/assets/generated/phase16/sl_18_reasoning-benchmarks-and-agentic-search-ex-sl_18_reasoning-benchmarks-and-agentic-search-ex-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "86726932c171821de4e1a92a62a156bae5410da77f238b890241e8f403e71a77",
+    "size_bytes": 5186
+  },
+  "decks/payloads/07_ai_for_science/assets/generated/phase16/sl_19_a-certificate-of-trust-task-aware-ood-for-sl_19_a-certificate-of-trust-task-aware-ood-for-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "235184215188cddc3abe01cdd43972f986c011240289cef13469a74c9d6a0cd5",
+    "size_bytes": 4519
+  },
+  "decks/payloads/07_ai_for_science/assets/generated/phase16/sl_20_zero-shot-super-resolution-is-ood-inferenc-sl_20_zero-shot-super-resolution-is-ood-inferenc-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "4a7f1ac2ea5b3d7191d945e32cd2b2825c477a93bc3620a2738fc70f470069a9",
+    "size_bytes": 3853
+  },
+  "decks/payloads/07_ai_for_science/assets/generated/phase16/sl_21_spectral-fidelity-and-rollout-routing-for-sl_21_spectral-fidelity-and-rollout-routing-for-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "c5ae44d2595ee55c8786758fababb5785718f85063141038a353e88aeacdd555",
+    "size_bytes": 4435
+  },
+  "decks/payloads/07_ai_for_science/assets/generated/phase16/sl_22_floods-and-agents-local-semantics-over-uni-sl_22_floods-and-agents-local-semantics-over-uni-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "bad0c560cd1801398fd8b2ce96d568fcc3475e3654b39d928fd4bb9000e5a756",
+    "size_bytes": 5557
+  },
+  "decks/payloads/07_ai_for_science/assets/generated/phase16/sl_23_dual-use-is-a-technical-eval-surface-not-a-sl_23_dual-use-is-a-technical-eval-surface-not-a-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "35b75fefae6f04e1512b786c4ad9944370d6eb13c67f8d7ab6503ad55fbc8386",
+    "size_bytes": 5519
+  },
+  "decks/payloads/07_ai_for_science/assets/generated/phase16/sl_24_safety-alignment-lags-scientific-capabilit-sl_24_safety-alignment-lags-scientific-capabilit-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "9564bdeec9cab6defbb99d005562ef0045eb780f979bd552a4414022ec3633f5",
+    "size_bytes": 6361
+  },
+  "decks/payloads/07_ai_for_science/assets/generated/phase16/sl_25_the-road-ahead-reliability-constrained-sci-sl_25_the-road-ahead-reliability-constrained-sci-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "119f8ea9f2eacb2925c4bfd7ad8dcf1c38e7bf689e117151969d65dd258a5e41",
+    "size_bytes": 4390
+  },
+  "decks/payloads/07_ai_for_science/presentation.html": {
+    "artifact_type": "inline",
+    "sha256": "10bc0711e19294553c0f67f50737297b1c4828b67e04a87db7c72e75437bfdc0",
+    "size_bytes": 53073
+  },
+  "decks/payloads/07_ai_for_science/presentation.pdf": {
+    "artifact_type": "inline",
+    "sha256": "f3eb5bcf546ea5bc81d1beb5e5a99e7b4fd6074c72e483e0f5c34aacd0b6f1e2",
+    "size_bytes": 1117806
+  },
+  "decks/payloads/07_ai_for_science/presentation_video.mp4.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "5ef861d99c89d52b5874b0717875ee374f9b014b19374ea1e1aeb03c0e1dfbd4",
+    "size_bytes": 457
+  },
+  "decks/payloads/07_ai_for_science/presentation_video_notebooklm.mp4.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "ab0a6999b9fee5c15c8c2f3523c3c86ba91fc1f292a8e5577a8aea228d7671a1",
+    "size_bytes": 490
+  },
+  "decks/payloads/07_ai_for_science/render_contact_sheet.png": {
+    "artifact_type": "inline",
+    "sha256": "f98f618c496c6ffb1ef2ef6094b2a7643c6ea1ee59a0c7b30a1dcb90ebacb019",
+    "size_bytes": 780232
+  },
+  "decks/payloads/08_theory_optimization_structure/assets/generated/phase16/sl_01_scaling-becomes-conditional-sl_01_scaling-becomes-conditional-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "7a13ae96f2f04450fe962f4fa60692aee3513c16316726a4094a1e4c10b62800",
+    "size_bytes": 4069
+  },
+  "decks/payloads/08_theory_optimization_structure/assets/generated/phase16/sl_02_scaling-is-now-conditional-on-data-not-jus-sl_02_scaling-is-now-conditional-on-data-not-jus-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "2640eab8a55e766afd9a858701a4f78d904bbf0487e4ea289a38e6d5cc21a218",
+    "size_bytes": 4978
+  },
+  "decks/payloads/08_theory_optimization_structure/assets/generated/phase16/sl_03_architecture-and-routing-decide-whether-mo-sl_03_architecture-and-routing-decide-whether-mo-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "5a508b2cbaf3bc83438961cfc8d196c06a0663cbe86245f41945f9bfd60c30f5",
+    "size_bytes": 5479
+  },
+  "decks/payloads/08_theory_optimization_structure/assets/generated/phase16/sl_04_schedules-and-training-curves-are-now-theo-sl_04_schedules-and-training-curves-are-now-theo-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "3a30df33639500a84ba4400ae6e929ab88dfa69b1308e152dd167545984e1594",
+    "size_bytes": 4643
+  },
+  "decks/payloads/08_theory_optimization_structure/assets/generated/phase16/sl_05_post-training-and-generative-scaling-need-sl_05_post-training-and-generative-scaling-need-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "4a286249ea95c276d5d2d21e7ffb9108a647c8063e959ea7a591b6140d3adbd6",
+    "size_bytes": 7056
+  },
+  "decks/payloads/08_theory_optimization_structure/assets/generated/phase16/sl_06_heavy-tailed-noise-is-now-the-default-assu-sl_06_heavy-tailed-noise-is-now-the-default-assu-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "20af2bb0e2e3aba269ceb068aeadab5c58d1990a9298a7743d43e158f9a110a0",
+    "size_bytes": 5092
+  },
+  "decks/payloads/08_theory_optimization_structure/assets/generated/phase16/sl_07_high-dimensional-limits-make-momentum-and-sl_07_high-dimensional-limits-make-momentum-and-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "e5a5c58721612ff3eec08d82b2ec7c00ea29a022bf8f68a1b212a0f3c67e9687",
+    "size_bytes": 3748
+  },
+  "decks/payloads/08_theory_optimization_structure/assets/generated/phase16/sl_08_practical-optimizer-tricks-are-getting-mat-sl_08_practical-optimizer-tricks-are-getting-mat-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "9265fbb09ef258039db64f2e2ecfd60f07b033c243f95aa568d1e7876e3d90f5",
+    "size_bytes": 4840
+  },
+  "decks/payloads/08_theory_optimization_structure/assets/generated/phase16/sl_09_quantization-robustness-is-an-optimizer-pr-sl_09_quantization-robustness-is-an-optimizer-pr-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "35c287e830c2514d85e83719084e898eea1024fb3ce07cee3659c7b2fb8c80ac",
+    "size_bytes": 5547
+  },
+  "decks/payloads/08_theory_optimization_structure/assets/generated/phase16/sl_10_optimizer-theory-now-spans-the-full-pathol-sl_10_optimizer-theory-now-spans-the-full-pathol-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "8b1ccc8d7c3e60db666cbcfec32b1317303299c624a0a8692b8a9e97c396d29d",
+    "size_bytes": 4959
+  },
+  "decks/payloads/08_theory_optimization_structure/assets/generated/phase16/sl_11_implicit-bias-is-non-universal-the-optimiz-sl_11_implicit-bias-is-non-universal-the-optimiz-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "7df1c05e8d6655b725d3ec6d54c8e6d64d50cf8a3ea885f513ca4501e64549fd",
+    "size_bytes": 3958
+  },
+  "decks/payloads/08_theory_optimization_structure/assets/generated/phase16/sl_12_saddle-to-saddle-dynamics-explains-a-share-sl_12_saddle-to-saddle-dynamics-explains-a-share-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "791dbfa861d74e88d0531d0645fdea8e1e8431c2a3ca8b1ed671d7c9a2706afe",
+    "size_bytes": 5535
+  },
+  "decks/payloads/08_theory_optimization_structure/assets/generated/phase16/sl_13_trajectory-geometry-not-the-minimum-decide-sl_13_trajectory-geometry-not-the-minimum-decide-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "671ffd2a3e3a4d5c7da2bc75de3d8f7c142c58766a60f77f1f3a1eca69539f24",
+    "size_bytes": 6829
+  },
+  "decks/payloads/08_theory_optimization_structure/assets/generated/phase16/sl_14_attention-theory-now-proves-capability-and-sl_14_attention-theory-now-proves-capability-and-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "c35cbd406f6ff013c08dfc993d62fffa433c8e59b7bc0680eb54e326eca8c716",
+    "size_bytes": 5519
+  },
+  "decks/payloads/08_theory_optimization_structure/assets/generated/phase16/sl_15_in-context-learning-tracks-intrinsic-not-a-sl_15_in-context-learning-tracks-intrinsic-not-a-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "9050ceea87f32b41adc055bf1d1cb86bff88bc1a33854b1e95f5d50c73ff57f4",
+    "size_bytes": 7375
+  },
+  "decks/payloads/08_theory_optimization_structure/assets/generated/phase16/sl_16_expressivity-is-settled-learnability-is-th-sl_16_expressivity-is-settled-learnability-is-th-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "8610b126b62829d1eeb91229636d2f48620b6acfe750f6d6af2241174381550e",
+    "size_bytes": 5590
+  },
+  "decks/payloads/08_theory_optimization_structure/assets/generated/phase16/sl_17_selective-ssms-optimal-estimators-with-har-sl_17_selective-ssms-optimal-estimators-with-har-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "3e19ce1d3c6b00f1bcac246e6c3d50cbee77847fd7c1642363bcff7e9b50b239",
+    "size_bytes": 4384
+  },
+  "decks/payloads/08_theory_optimization_structure/assets/generated/phase16/sl_18_long-context-is-an-alignment-problem-not-a-sl_18_long-context-is-an-alignment-problem-not-a-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "b70a4e177b7022d8e503cb4a3e720e55e39076aa151b0eeee89de9c8ef9521c7",
+    "size_bytes": 6361
+  },
+  "decks/payloads/08_theory_optimization_structure/assets/generated/phase16/sl_19_graph-expressivity-is-only-useful-when-top-sl_19_graph-expressivity-is-only-useful-when-top-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "a75fd50ba94cb99b735b477f19dc5273a49342ae19a192c917331f98fa21e76a",
+    "size_bytes": 5872
+  },
+  "decks/payloads/08_theory_optimization_structure/assets/generated/phase16/sl_20_geometry-and-topology-are-operational-prio-sl_20_geometry-and-topology-are-operational-prio-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "70b91fab73371d3467a570252fdf7a976ae7b429ebe13b16439e0b891f02d0a1",
+    "size_bytes": 4967
+  },
+  "decks/payloads/08_theory_optimization_structure/assets/generated/phase16/sl_21_causal-guarantees-are-assumption-sensitive-sl_21_causal-guarantees-are-assumption-sensitive-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "040a765d6c0c51a07c3eea5ba617fa0f28cc110f197f4f7a3315ec083b1bce46",
+    "size_bytes": 4127
+  },
+  "decks/payloads/08_theory_optimization_structure/assets/generated/phase16/sl_22_conformal-validity-is-conditional-on-excha-sl_22_conformal-validity-is-conditional-on-excha-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "008ba21d77b833c1145d0e07c8a6edc87f25fa0303b0dce2e8fc11dfc731b784",
+    "size_bytes": 6081
+  },
+  "decks/payloads/08_theory_optimization_structure/assets/generated/phase16/sl_23_pdes-force-structure-physics-aware-operato-sl_23_pdes-force-structure-physics-aware-operato-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "2d884f9c28bb86a42f15d90d5571c941539e3198cb8400ff165ed848ffb13f72",
+    "size_bytes": 5757
+  },
+  "decks/payloads/08_theory_optimization_structure/assets/generated/phase16/sl_24_overclaim-diagnostics-scale-anchoring-and-sl_24_overclaim-diagnostics-scale-anchoring-and-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "3b458e7e38163f0b73b0a2aba0d8614ac5f8fb6b459e87bca9dbf010ac27dd90",
+    "size_bytes": 4162
+  },
+  "decks/payloads/08_theory_optimization_structure/assets/generated/phase16/sl_25_mechanism-aware-evaluation-is-the-next-fro-sl_25_mechanism-aware-evaluation-is-the-next-fro-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "7422becbd6276e20435ac8009dd370fa6fbc3506f1520248f0f76b21b88d2296",
+    "size_bytes": 4999
+  },
+  "decks/payloads/08_theory_optimization_structure/presentation.html": {
+    "artifact_type": "inline",
+    "sha256": "561ff54ade420dc4fcac24b72b877758ee1706e7f8ae0ce9fa69d9492838e7ab",
+    "size_bytes": 53235
+  },
+  "decks/payloads/08_theory_optimization_structure/presentation.pdf": {
+    "artifact_type": "inline",
+    "sha256": "e0940c5dbc089b407dac2f663625a9308a46493a2e3235be3589edabaf5ea4e4",
+    "size_bytes": 1091294
+  },
+  "decks/payloads/08_theory_optimization_structure/presentation_video.mp4.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "7eb2888f980c29b586717d46195b861429bfde5d1904db7fb54333b52e2dce5e",
+    "size_bytes": 487
+  },
+  "decks/payloads/08_theory_optimization_structure/presentation_video_notebooklm.mp4.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "429a603dcf1d1a0800cc6bcfad9d5006c6cd4fde4165f870d5f0a04b9f1e291c",
+    "size_bytes": 520
+  },
+  "decks/payloads/08_theory_optimization_structure/render_contact_sheet.png": {
+    "artifact_type": "inline",
+    "sha256": "d1cfa8e6a9dc4e541f4ffc3dd971c1484f16f0c0caaed4e5a5ecdc6a90bd8376",
+    "size_bytes": 824087
+  },
+  "decks/payloads/09_efficiency_systems_architectures/assets/generated/phase16/sl_01_efficient-ai-becomes-adaptive-systems-desi-sl_01_efficient-ai-becomes-adaptive-systems-desi-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "e41f067537778cad937168ccb2ddabd6f52c0cdcbf69c02ebe4878cd2bcefd1e",
+    "size_bytes": 3568
+  },
+  "decks/payloads/09_efficiency_systems_architectures/assets/generated/phase16/sl_02_efficiency-is-now-per-request-compute-allo-sl_02_efficiency-is-now-per-request-compute-allo-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "54530008aa35dc17ac47784943d86df24a2e4674610bed636c083e9e1fe719c9",
+    "size_bytes": 6119
+  },
+  "decks/payloads/09_efficiency_systems_architectures/assets/generated/phase16/sl_03_the-kv-cache-became-a-first-class-object-t-sl_03_the-kv-cache-became-a-first-class-object-t-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "4b1d2fc76e00527648ef4dc4b6efcede720162e7264d894cdfafd9aa40347f67",
+    "size_bytes": 4459
+  },
+  "decks/payloads/09_efficiency_systems_architectures/assets/generated/phase16/sl_04_routing-and-test-time-expert-rewiring-exte-sl_04_routing-and-test-time-expert-rewiring-exte-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "78ad03941b280b98ac120afa7d4133051c7de05841222f95bb1a679b81789036",
+    "size_bytes": 4695
+  },
+  "decks/payloads/09_efficiency_systems_architectures/assets/generated/phase16/sl_05_saving-compute-is-safe-only-where-marginal-sl_05_saving-compute-is-safe-only-where-marginal-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "9d03cfa396dc237a0a36344745ae17ea86610ffd33e0350ac30608ece25d2b73",
+    "size_bytes": 3968
+  },
+  "decks/payloads/09_efficiency_systems_architectures/assets/generated/phase16/sl_06_why-long-context-makes-the-kv-cache-the-bi-sl_06_why-long-context-makes-the-kv-cache-the-bi-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "8c2180d5a415c8b1010618d920250b6248655748b16afe4bde91c9f3e75c5245",
+    "size_bytes": 3906
+  },
+  "decks/payloads/09_efficiency_systems_architectures/assets/generated/phase16/sl_07_retrieve-and-compress-making-the-cache-che-sl_07_retrieve-and-compress-making-the-cache-che-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "f84abb205d1ef41c5379fd78ee39c5dde6e005db1681c63c53b61ee8b44f1362",
+    "size_bytes": 7594
+  },
+  "decks/payloads/09_efficiency_systems_architectures/assets/generated/phase16/sl_08_reuse-the-cache-as-memory-not-just-as-a-bu-sl_08_reuse-the-cache-as-memory-not-just-as-a-bu-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "bccdb871a65fd48f1725b8b7caa75bbde7ae6f8e5e06c487ed9eaad3ae45e983",
+    "size_bytes": 5072
+  },
+  "decks/payloads/09_efficiency_systems_architectures/assets/generated/phase16/sl_09_million-token-training-puts-cache-growth-o-sl_09_million-token-training-puts-cache-growth-o-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "7d479bdce519eb4e43049a6ad21f57af10be7a9e5fbedf62894e03463e54c021",
+    "size_bytes": 4331
+  },
+  "decks/payloads/09_efficiency_systems_architectures/assets/generated/phase16/sl_10_or-change-the-architecture-so-the-cache-st-sl_10_or-change-the-architecture-so-the-cache-st-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "3bf699bd6de2a9617e18e7b0f45a15970391925cab87c87513c21e80785cfa69",
+    "size_bytes": 4973
+  },
+  "decks/payloads/09_efficiency_systems_architectures/assets/generated/phase16/sl_11_test-time-compute-is-an-online-control-pro-sl_11_test-time-compute-is-an-online-control-pro-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "df241f0edb0ee5560ac523215f7d4547a3e2762cf04ef840b4e1a7af67e19075",
+    "size_bytes": 4468
+  },
+  "decks/payloads/09_efficiency_systems_architectures/assets/generated/phase16/sl_12_speculation-matures-into-cost-aware-policy-sl_12_speculation-matures-into-cost-aware-policy-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "43832ddf0608c5d6270de72ec294ac04682c11d62d15958b8f34912c3e548c13",
+    "size_bytes": 3572
+  },
+  "decks/payloads/09_efficiency_systems_architectures/assets/generated/phase16/sl_13_reasoning-length-becomes-a-budget-you-can-sl_13_reasoning-length-becomes-a-budget-you-can-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "de191e24f716622dae2bb51f8f5bcfb6427a24678bef65cc153685a982fa60eb",
+    "size_bytes": 3262
+  },
+  "decks/payloads/09_efficiency_systems_architectures/assets/generated/phase16/sl_14_saving-safely-guarantees-not-average-case-sl_14_saving-safely-guarantees-not-average-case-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "0221a01ab05a38c272ac93046fb2e29e57774d68c870931af9ba5a56e45d6ee4",
+    "size_bytes": 3853
+  },
+  "decks/payloads/09_efficiency_systems_architectures/assets/generated/phase16/sl_15_moe-efficiency-is-operational-not-architec-sl_15_moe-efficiency-is-operational-not-architec-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "fd545ef92a470ad4945d4d9877e579aab5394f68324f9d762c3aa76aa56bddd9",
+    "size_bytes": 4506
+  },
+  "decks/payloads/09_efficiency_systems_architectures/assets/generated/phase16/sl_16_local-routing-consistency-decides-whether-sl_16_local-routing-consistency-decides-whether-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "a10328c9ca14c043b1ccfa754978179a98149e72da8ed4f05a2f777a3d334deb",
+    "size_bytes": 5628
+  },
+  "decks/payloads/09_efficiency_systems_architectures/assets/generated/phase16/sl_17_cache-affinity-versus-load-balance-is-the-sl_17_cache-affinity-versus-load-balance-is-the-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "9f928fa6a6e984846d8b3c8b85a6d46a7de959fd925a0ce15fdc1df85f6bb2a6",
+    "size_bytes": 3599
+  },
+  "decks/payloads/09_efficiency_systems_architectures/assets/generated/phase16/sl_18_scaling-laws-promise-leverage-super-expert-sl_18_scaling-laws-promise-leverage-super-expert-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "cc509672e11dbacd038ec4c244435007f4fb890a98f312d42b31a80b83f49c40",
+    "size_bytes": 5227
+  },
+  "decks/payloads/09_efficiency_systems_architectures/assets/generated/phase16/sl_19_low-precision-is-a-hardware-format-problem-sl_19_low-precision-is-a-hardware-format-problem-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "c58bd9adc2163668cdc12cd211bc313e66a8ba69418100aa92af0f84886930c5",
+    "size_bytes": 3826
+  },
+  "decks/payloads/09_efficiency_systems_architectures/assets/generated/phase16/sl_20_pruning-and-decomposition-only-pay-when-sp-sl_20_pruning-and-decomposition-only-pay-when-sp-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "6eaed6e2e9ea9819b4bb863366a267644491e0a24dc5fe5beac44009ba6cab9f",
+    "size_bytes": 4436
+  },
+  "decks/payloads/09_efficiency_systems_architectures/assets/generated/phase16/sl_21_protect-critical-structure-a-few-weights-d-sl_21_protect-critical-structure-a-few-weights-d-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "1c583badc66c43a813da16291bf486f32e1234e1981c21f845f0d6f6ba837280",
+    "size_bytes": 4872
+  },
+  "decks/payloads/09_efficiency_systems_architectures/assets/generated/phase16/sl_22_compression-can-silently-create-quality-an-sl_22_compression-can-silently-create-quality-an-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "0436306d032e67af6cb7948c971d2fd652bafaa8503fa68f4257b892b682d064",
+    "size_bytes": 5684
+  },
+  "decks/payloads/09_efficiency_systems_architectures/assets/generated/phase16/sl_23_generative-acceleration-spans-frames-steps-sl_23_generative-acceleration-spans-frames-steps-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "b3d7043d95934df8e20f982c15a3abdc212c067849d767cb08e641ef0aab5189",
+    "size_bytes": 5378
+  },
+  "decks/payloads/09_efficiency_systems_architectures/assets/generated/phase16/sl_24_token-compression-must-preserve-dependency-sl_24_token-compression-must-preserve-dependency-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "5e6f8426c2ae78b29ffa1e48b21bf868caefa19d90450eb178f39be649946adc",
+    "size_bytes": 3631
+  },
+  "decks/payloads/09_efficiency_systems_architectures/assets/generated/phase16/sl_25_judge-gains-across-quality-hardware-and-sa-sl_25_judge-gains-across-quality-hardware-and-sa-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "c5693652ac66dd8b603a6ca4868c3f73ec072d5fa0d2e3be43859e5ae5b833e8",
+    "size_bytes": 5213
+  },
+  "decks/payloads/09_efficiency_systems_architectures/presentation.html": {
+    "artifact_type": "inline",
+    "sha256": "0b5d3b1dacf257837f9fdd81bab8dae2ff391e827991cf4aa776cf2289180efb",
+    "size_bytes": 53253
+  },
+  "decks/payloads/09_efficiency_systems_architectures/presentation.pdf": {
+    "artifact_type": "inline",
+    "sha256": "b0084c3f25cd819f698bcefe12ef727215a267c0dc697edbee893e6e9b0524b0",
+    "size_bytes": 1103831
+  },
+  "decks/payloads/09_efficiency_systems_architectures/presentation_video.mp4.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "898f7fc724ecdfede6f80f3ec1f81102368c98593a180c602dddac14b7952fb5",
+    "size_bytes": 493
+  },
+  "decks/payloads/09_efficiency_systems_architectures/presentation_video_notebooklm.mp4.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "0284dae639ef1d63981af303005db815f4ccd6a52002b6e31a3c1a2eebd5fd41",
+    "size_bytes": 526
+  },
+  "decks/payloads/09_efficiency_systems_architectures/render_contact_sheet.png": {
+    "artifact_type": "inline",
+    "sha256": "d4f914d5aec1674d2ae62d25f64f41481d7da35ff5b2d95af45f88b3ce548f59",
+    "size_bytes": 774458
+  },
+  "decks/payloads/10_interpretability_representation/assets/generated/phase16/sl_01_interpretability-after-probes-sl_01_interpretability-after-probes-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "854e18dc0075021715968600f7721e4dfb3b02ee0784d2e150431704b040bdc8",
+    "size_bytes": 4778
+  },
+  "decks/payloads/10_interpretability_representation/assets/generated/phase16/sl_02_interpretability-after-probes-from-presenc-sl_02_interpretability-after-probes-from-presenc-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "111d10953b3e22ff020082d2e71af60c3776675a652fe6f73977320e8302c462",
+    "size_bytes": 2974
+  },
+  "decks/payloads/10_interpretability_representation/assets/generated/phase16/sl_03_activation-patching-as-brain-surgery-on-ll-sl_03_activation-patching-as-brain-surgery-on-ll-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "75c75511a325613dccf511b2464f4c1df8ab4b934b07872ebcb9807426b7ddea",
+    "size_bytes": 5227
+  },
+  "decks/payloads/10_interpretability_representation/assets/generated/phase16/sl_04_high-probe-accuracy-does-not-guarantee-a-s-sl_04_high-probe-accuracy-does-not-guarantee-a-s-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "3f0aed627aafd18e3db13e5ef56fd844a1b5b7e510892919f9ba2a6e9a6335b6",
+    "size_bytes": 2888
+  },
+  "decks/payloads/10_interpretability_representation/assets/generated/phase16/sl_05_chain-of-thought-is-not-the-interpretabili-sl_05_chain-of-thought-is-not-the-interpretabili-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "8312e27a3cc4aad9b0148401dd2ecd08db7eb048b01804f46bfd1f16121af29b",
+    "size_bytes": 3934
+  },
+  "decks/payloads/10_interpretability_representation/assets/generated/phase16/sl_06_the-unresolved-unit-of-explanation-problem-sl_06_the-unresolved-unit-of-explanation-problem-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "a1c62ce750ba8551c6b537aa55de5083a1a7e3f2f3b6a35ecca2b4203d66b0e6",
+    "size_bytes": 5734
+  },
+  "decks/payloads/10_interpretability_representation/assets/generated/phase16/sl_07_causal-decomposition-raises-the-explanator-sl_07_causal-decomposition-raises-the-explanator-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "1ca3bbfffe3b054d1a4ff066956e6cf84d68a48f53bb639906b003f95a7795e9",
+    "size_bytes": 3540
+  },
+  "decks/payloads/10_interpretability_representation/assets/generated/phase16/sl_08_what-still-resists-a-clean-mechanism-accou-sl_08_what-still-resists-a-clean-mechanism-accou-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "59b717c3c656b7dbbe9de8a0c08f8983bbb01b7ff0f3160b9565401e3a3b8556",
+    "size_bytes": 4850
+  },
+  "decks/payloads/10_interpretability_representation/assets/generated/phase16/sl_09_saes-as-interpretability-infrastructure-di-sl_09_saes-as-interpretability-infrastructure-di-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "71f5d4c6270c50ce1b6b5c9f36192650ac3568b8e6fc21154f5416641bf9c5c2",
+    "size_bytes": 4388
+  },
+  "decks/payloads/10_interpretability_representation/assets/generated/phase16/sl_10_amortized-inference-and-missing-temporal-p-sl_10_amortized-inference-and-missing-temporal-p-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "87d3a5912eed66cfa10a94d3bf3661fe9a8058959b5077e788a79b24fb0bcf15",
+    "size_bytes": 5275
+  },
+  "decks/payloads/10_interpretability_representation/assets/generated/phase16/sl_11_high-interpretability-scores-do-not-certif-sl_11_high-interpretability-scores-do-not-certif-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "003c8c587a4f159fff5b3299de6f17a699af5e45762a056e5aeaa546ca1515cb",
+    "size_bytes": 3662
+  },
+  "decks/payloads/10_interpretability_representation/assets/generated/phase16/sl_12_from-candidate-features-to-causal-use-the-sl_12_from-candidate-features-to-causal-use-the-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "36e522b26999b4fffab237d833663fbdf6495030bf805b091430491dc0ab6856",
+    "size_bytes": 4009
+  },
+  "decks/payloads/10_interpretability_representation/assets/generated/phase16/sl_13_the-lookback-mechanism-pointers-that-survi-sl_13_the-lookback-mechanism-pointers-that-survi-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "01c6a44d4ae0ce27166faf37627eb924abc14f3fe84f1befd2b282f51e630519",
+    "size_bytes": 5319
+  },
+  "decks/payloads/10_interpretability_representation/assets/generated/phase16/sl_14_filter-heads-a-portable-predicate-mechanis-sl_14_filter-heads-a-portable-predicate-mechanis-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "5260448d8428633fd1cc8aeb7f74a82a84720f5c7ac13e843c0843dd3cd2cf4f",
+    "size_bytes": 5065
+  },
+  "decks/payloads/10_interpretability_representation/assets/generated/phase16/sl_15_token-alignment-heads-are-causally-necessa-sl_15_token-alignment-heads-are-causally-necessa-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "9b30b4e18eb45a26b40be193bf0c73a3aca3eabaa07a540c9a56e69af48246a6",
+    "size_bytes": 4050
+  },
+  "decks/payloads/10_interpretability_representation/assets/generated/phase16/sl_16_decomposing-in-context-learning-into-causa-sl_16_decomposing-in-context-learning-into-causa-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "f71e4d215df64258548e029158e698d5c903ad1a4aaabcf36bdf9db324a08ad2",
+    "size_bytes": 4618
+  },
+  "decks/payloads/10_interpretability_representation/assets/generated/phase16/sl_17_localizing-and-repairing-computation-that-sl_17_localizing-and-repairing-computation-that-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "0e72f14179d026d94dbd8b60ee215e87c56b18cf92d86c071bce589cda0ddf0c",
+    "size_bytes": 5316
+  },
+  "decks/payloads/10_interpretability_representation/assets/generated/phase16/sl_18_binding-in-vlms-reduces-to-content-indepen-sl_18_binding-in-vlms-reduces-to-content-indepen-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "09b3d98a3d9465b001620d177c1ef2bc3f976350242fd716b5834484628c120a",
+    "size_bytes": 3913
+  },
+  "decks/payloads/10_interpretability_representation/assets/generated/phase16/sl_19_contrastive-binding-is-unimodal-but-breaks-sl_19_contrastive-binding-is-unimodal-but-breaks-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "207267ab96983daed4401b0541bf806d08a08ba98673ee2ba0dd18041e95fa62",
+    "size_bytes": 4562
+  },
+  "decks/payloads/10_interpretability_representation/assets/generated/phase16/sl_20_seeing-is-not-believing-visual-evidence-pr-sl_20_seeing-is-not-believing-visual-evidence-pr-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "d2b4ffe916db9a4f772b034ea96900ed358026f9b14a4a0c63d92ee5efda8938",
+    "size_bytes": 6775
+  },
+  "decks/payloads/10_interpretability_representation/assets/generated/phase16/sl_21_alignment-metrics-are-conditional-measurem-sl_21_alignment-metrics-are-conditional-measurem-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "ac4387d982b11e3e903d0cadb726f4cec97491e346477e0502b7eada7878f254",
+    "size_bytes": 5362
+  },
+  "decks/payloads/10_interpretability_representation/assets/generated/phase16/sl_22_safety-monitors-are-representation-localiz-sl_22_safety-monitors-are-representation-localiz-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "e005bc98b18f19bc66a6e403669ac1e638d2df818ff17abdd335976aa02104ad",
+    "size_bytes": 5349
+  },
+  "decks/payloads/10_interpretability_representation/assets/generated/phase16/sl_23_internal-state-monitors-for-hallucination-sl_23_internal-state-monitors-for-hallucination-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "2d8b92c466508f989f07b18aa2e67f9a551ce9dd5e28ffe56d6952754180e92d",
+    "size_bytes": 4265
+  },
+  "decks/payloads/10_interpretability_representation/assets/generated/phase16/sl_24_deployment-shift-fine-tuning-and-adversari-sl_24_deployment-shift-fine-tuning-and-adversari-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "fa34c7c997036bf1cce3ee270da5fe933b21730e0ade0b87f824609d0e05a4ad",
+    "size_bytes": 7094
+  },
+  "decks/payloads/10_interpretability_representation/assets/generated/phase16/sl_25_entanglement-and-dual-use-the-limits-of-lo-sl_25_entanglement-and-dual-use-the-limits-of-lo-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "53f8c496369abc2ee68d9c20a0907f30ca2f3eb399a5be0d624dac37106f0ca6",
+    "size_bytes": 3976
+  },
+  "decks/payloads/10_interpretability_representation/presentation.html": {
+    "artifact_type": "inline",
+    "sha256": "e37aaa22503b5a56badd07591cca4418514e8fa9474895dfa7265ef47343bb21",
+    "size_bytes": 53803
+  },
+  "decks/payloads/10_interpretability_representation/presentation.pdf": {
+    "artifact_type": "inline",
+    "sha256": "135f0fa18ac153fce1702943587f6bf12a1e4294233b239155e99dee59ccaa36",
+    "size_bytes": 1061048
+  },
+  "decks/payloads/10_interpretability_representation/presentation_video.mp4.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "44daa5bc88668e1a4435a664fdf44d840c1a9835f37bd1eb8a3dd2be0e96f9d1",
+    "size_bytes": 491
+  },
+  "decks/payloads/10_interpretability_representation/presentation_video_notebooklm.mp4.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "eb49bafb446062e3effeb54f2ee5dfd7b55a42e9da2bcac1da254acabf82871a",
+    "size_bytes": 524
+  },
+  "decks/payloads/10_interpretability_representation/render_contact_sheet.png": {
+    "artifact_type": "inline",
+    "sha256": "ed13eb8057f84128957c135f7bf74990001a0f8cc11e8a7e511430f75463f01c",
+    "size_bytes": 767120
+  },
+  "decks/payloads/11_rl_robotics_world_models/assets/generated/phase16/sl_01_embodied-ai-becomes-a-control-stack-sl_01_embodied-ai-becomes-a-control-stack-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "093f4e7f4cd376b22e87e5175e780acf7195eabd4718d89681ba67f3d0aaadfe",
+    "size_bytes": 3442
+  },
+  "decks/payloads/11_rl_robotics_world_models/assets/generated/phase16/sl_02_from-video-predictors-to-coupled-controlle-sl_02_from-video-predictors-to-coupled-controlle-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "0aea6c7cc666ea64721a3bfd34b87016f59f5cd5db502b6a1a2d3545f45b1418",
+    "size_bytes": 4810
+  },
+  "decks/payloads/11_rl_robotics_world_models/assets/generated/phase16/sl_03_robotics-foundation-policies-become-struct-sl_03_robotics-foundation-policies-become-struct-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "8c27dd5f2f1e1b2dffab1a3152d3d56774c789729ef29efb828505cf3892c3b5",
+    "size_bytes": 4607
+  },
+  "decks/payloads/11_rl_robotics_world_models/assets/generated/phase16/sl_04_open-infrastructure-makes-the-compound-sta-sl_04_open-infrastructure-makes-the-compound-sta-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "15ce863ccb14c053203c1c7b9270ed6f9125bb50a848a55a914eb909c955d125",
+    "size_bytes": 6030
+  },
+  "decks/payloads/11_rl_robotics_world_models/assets/generated/phase16/sl_05_world-models-are-now-judged-by-closed-loop-sl_05_world-models-are-now-judged-by-closed-loop-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "adb597f9d2d0475fe9e45ca621de114703f9577e5caf3959f28111b7189df9d2",
+    "size_bytes": 4266
+  },
+  "decks/payloads/11_rl_robotics_world_models/assets/generated/phase16/sl_06_action-conditioned-simulators-enable-cheap-sl_06_action-conditioned-simulators-enable-cheap-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "213bd74ca732d66a99e049c91018a34eead2097de949ce14edf975da9e7fd7e7",
+    "size_bytes": 4173
+  },
+  "decks/payloads/11_rl_robotics_world_models/assets/generated/phase16/sl_07_self-supervised-latent-dynamics-support-ze-sl_07_self-supervised-latent-dynamics-support-ze-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "ffa6e1053cf6cc2db0786988e2ff1d5708572443dc69e7da69ee9bcfe27c93db",
+    "size_bytes": 4377
+  },
+  "decks/payloads/11_rl_robotics_world_models/assets/generated/phase16/sl_08_physical-world-modeling-adds-tokens-pathwa-sl_08_physical-world-modeling-adds-tokens-pathwa-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "0ca06ca1547cdeeb2f349660bef8e488c9aca7e8a63dd27a0fd851d570b2e896",
+    "size_bytes": 6981
+  },
+  "decks/payloads/11_rl_robotics_world_models/assets/generated/phase16/sl_09_video-and-4d-models-become-the-substrate-o-sl_09_video-and-4d-models-become-the-substrate-o-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "8d83528f8ad473be2b8e1d5ce64e8b23237871a18e3990ccb27ebfc0b2aa460f",
+    "size_bytes": 4942
+  },
+  "decks/payloads/11_rl_robotics_world_models/assets/generated/phase16/sl_10_vla-brittleness-exposes-the-limits-of-pixe-sl_10_vla-brittleness-exposes-the-limits-of-pixe-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "d41a637bdee862f1f2b178a7b14216f74be754c3d75eafcb1f1b1ec0942aca22",
+    "size_bytes": 4432
+  },
+  "decks/payloads/11_rl_robotics_world_models/assets/generated/phase16/sl_11_intermediate-representations-add-structure-sl_11_intermediate-representations-add-structure-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "34cf3c4e7cf58ee873ee5e365050f18130a4dfcd9ccd01aee62859279c02a276",
+    "size_bytes": 4057
+  },
+  "decks/payloads/11_rl_robotics_world_models/assets/generated/phase16/sl_12_foundation-policies-scale-across-embodimen-sl_12_foundation-policies-scale-across-embodimen-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "f6adf119dc867f113aaa2233dee62bd4c854c790b30bf120c423edc5964ec4a7",
+    "size_bytes": 4008
+  },
+  "decks/payloads/11_rl_robotics_world_models/assets/generated/phase16/sl_13_rl-and-reconstructed-arenas-close-the-loop-sl_13_rl-and-reconstructed-arenas-close-the-loop-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "77f15fdb4344d7405a6348582f8ffd556add737d1c17f3e07ca9f3ac27ff99e8",
+    "size_bytes": 5468
+  },
+  "decks/payloads/11_rl_robotics_world_models/assets/generated/phase16/sl_14_partial-observability-is-the-unsolved-core-sl_14_partial-observability-is-the-unsolved-core-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "5166d0eb74f6cd511cd076d5d36ce3153e27833fb6ea53921200e644d862025f",
+    "size_bytes": 4255
+  },
+  "decks/payloads/11_rl_robotics_world_models/assets/generated/phase16/sl_15_spatial-belief-and-active-exploration-are-sl_15_spatial-belief-and-active-exploration-are-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "3c2eb924a1c0c3c3404fc52416860172ffbdc84e5b9869b957fc4bd2f0b4d510",
+    "size_bytes": 4030
+  },
+  "decks/payloads/11_rl_robotics_world_models/assets/generated/phase16/sl_16_memory-becomes-a-first-class-architectural-sl_16_memory-becomes-a-first-class-architectural-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "6346faf28855ecdb006b9bf1645af7583f8a183685d30f6eaa448224960268fa",
+    "size_bytes": 4304
+  },
+  "decks/payloads/11_rl_robotics_world_models/assets/generated/phase16/sl_17_composable-and-modifiable-spatial-memory-e-sl_17_composable-and-modifiable-spatial-memory-e-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "9f747f500b43f6dd816d9ad51e7b68dc754c723777ee2dc008919a0b508f7418",
+    "size_bytes": 7157
+  },
+  "decks/payloads/11_rl_robotics_world_models/assets/generated/phase16/sl_18_offline-rl-is-mechanism-engineering-agains-sl_18_offline-rl-is-mechanism-engineering-agains-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "33af6a91d30335d026d87721a501159684e2c11a449d0d39467101ea034e583e",
+    "size_bytes": 5289
+  },
+  "decks/payloads/11_rl_robotics_world_models/assets/generated/phase16/sl_19_flow-and-diffusion-policies-are-dominant-a-sl_19_flow-and-diffusion-policies-are-dominant-a-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "44049c59afeefb3e93d60f8df5d4bdb2b00fbb729324b5434032c201902ec4dd",
+    "size_bytes": 6490
+  },
+  "decks/payloads/11_rl_robotics_world_models/assets/generated/phase16/sl_20_where-do-generative-policy-wins-actually-c-sl_20_where-do-generative-policy-wins-actually-c-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "4d6370f66a23f4839faed4473404c66abba1721cf63c44b3867e34789963a191",
+    "size_bytes": 4595
+  },
+  "decks/payloads/11_rl_robotics_world_models/assets/generated/phase16/sl_21_constraints-and-discrete-tokens-close-the-sl_21_constraints-and-discrete-tokens-close-the-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "19f7591d797f4ed26bac8883ddd4274d657575eac40c9f3848ea120a7b943cfc",
+    "size_bytes": 7399
+  },
+  "decks/payloads/11_rl_robotics_world_models/assets/generated/phase16/sl_22_formal-structure-re-enters-learned-plannin-sl_22_formal-structure-re-enters-learned-plannin-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "eedcebb6b00d7f3e0b6a42f77769b9e922b7313b6da528f61d731e079606d934",
+    "size_bytes": 4624
+  },
+  "decks/payloads/11_rl_robotics_world_models/assets/generated/phase16/sl_23_safety-spans-constraints-shielding-and-sim-sl_23_safety-spans-constraints-shielding-and-sim-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "d219b4ae03d684e7f73142d0cc1989a1a1c0e91d3a561cbfe881fd9e645ab162",
+    "size_bytes": 4424
+  },
+  "decks/payloads/11_rl_robotics_world_models/assets/generated/phase16/sl_24_autonomous-driving-concentrates-the-planni-sl_24_autonomous-driving-concentrates-the-planni-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "9d1ae737b502002d7d59975984823f52d2a1b38b5ec01a5c12e66279acfb7b47",
+    "size_bytes": 3572
+  },
+  "decks/payloads/11_rl_robotics_world_models/assets/generated/phase16/sl_25_bridge-drive-theoretically-consistent-diff-sl_25_bridge-drive-theoretically-consistent-diff-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "e93962aacb73ba7ddcdae806aecffbb15ba091f541e1b7e58899e2fa019be379",
+    "size_bytes": 5378
+  },
+  "decks/payloads/11_rl_robotics_world_models/presentation.html": {
+    "artifact_type": "inline",
+    "sha256": "2864e25578d92daccb50be0474e0e732d017048215b980650478e8cd5004e884",
+    "size_bytes": 53571
+  },
+  "decks/payloads/11_rl_robotics_world_models/presentation.pdf": {
+    "artifact_type": "inline",
+    "sha256": "f8090d14ea6ebe4a6333e05543b8c2ee8ff91ea34527dd8a16bd8f7b177e688c",
+    "size_bytes": 1086806
+  },
+  "decks/payloads/11_rl_robotics_world_models/presentation_video.mp4.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "03097b5ec321d0e0bd51bcdcf36ac4057b63baf988143fca95498070d1a20ce9",
+    "size_bytes": 477
+  },
+  "decks/payloads/11_rl_robotics_world_models/presentation_video_notebooklm.mp4.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "c7e5bdce38369d70c80e1339913e929b64d63b9448aa09dca9f4126f35a3750f",
+    "size_bytes": 510
+  },
+  "decks/payloads/11_rl_robotics_world_models/render_contact_sheet.png": {
+    "artifact_type": "inline",
+    "sha256": "ce4938ae118dafdd4be3da789c9054956e8a7b3abc6ab7a3fd19e487621cb424",
+    "size_bytes": 796043
+  },
+  "decks/payloads/12_open_science_society_post_agi/assets/generated/phase16/sl_01_open-science-becomes-accountable-infrastru-sl_01_open-science-becomes-accountable-infrastru-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "7c308afcb093867220124151806effe4ac2c2315a0f333e4ca512604c79acec9",
+    "size_bytes": 3767
+  },
+  "decks/payloads/12_open_science_society_post_agi/assets/generated/phase16/sl_02_open-weights-are-not-open-science-sl_02_open-weights-are-not-open-science-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "e9a4d20855f0e5ff3733ef6b2371b66accb91c97fef0da1f63646a907eac04c9",
+    "size_bytes": 4388
+  },
+  "decks/payloads/12_open_science_society_post_agi/assets/generated/phase16/sl_03_common-corpus-provenance-as-the-open-scien-sl_03_common-corpus-provenance-as-the-open-scien-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "a6b5e6c21fb7cd92a2a1d0aa522cacbfb3187eee046ad699bba6d58c39ae7ec7",
+    "size_bytes": 5012
+  },
+  "decks/payloads/12_open_science_society_post_agi/assets/generated/phase16/sl_04_ethical-data-can-still-train-competitive-m-sl_04_ethical-data-can-still-train-competitive-m-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "109f0d4fe481232484c0f5ebfc52e6e6f240018764cbfe8e086d65066f210889",
+    "size_bytes": 3782
+  },
+  "decks/payloads/12_open_science_society_post_agi/assets/generated/phase16/sl_05_from-release-maximalism-to-accountable-inf-sl_05_from-release-maximalism-to-accountable-inf-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "024dc0b73c851cd9e7d703057ce2db23ffe9164840f1c1f741dd4e1f5c3a03e3",
+    "size_bytes": 4345
+  },
+  "decks/payloads/12_open_science_society_post_agi/assets/generated/phase16/sl_06_dual-use-is-produced-upstream-not-just-dow-sl_06_dual-use-is-produced-upstream-not-just-dow-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "54e34183e47874d616bcb564cf518e854f13df27090b6f40170e9a942c11fd6f",
+    "size_bytes": 5375
+  },
+  "decks/payloads/12_open_science_society_post_agi/assets/generated/phase16/sl_07_fractured-supply-chains-let-everyone-disav-sl_07_fractured-supply-chains-let-everyone-disav-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "a2e63eec1f1b679791b626930b5acb79ec520918904b054405c7445c5f2ad520",
+    "size_bytes": 3998
+  },
+  "decks/payloads/12_open_science_society_post_agi/assets/generated/phase16/sl_08_licensing-can-express-refusal-but-cannot-c-sl_08_licensing-can-express-refusal-but-cannot-c-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "e974a9791bfec1c98e1b213d764b686df9909e79e1143f93c22c8571526f94c0",
+    "size_bytes": 5091
+  },
+  "decks/payloads/12_open_science_society_post_agi/assets/generated/phase16/sl_09_auditability-cuts-both-ways-probing-llms-f-sl_09_auditability-cuts-both-ways-probing-llms-f-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "c86ab0bc103f16384f6caa4a38bef5375ebdfd70585d1e7e3a7faa32ddd07cb6",
+    "size_bytes": 3603
+  },
+  "decks/payloads/12_open_science_society_post_agi/assets/generated/phase16/sl_10_data-labor-the-hidden-substrate-beneath-mo-sl_10_data-labor-the-hidden-substrate-beneath-mo-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "eba49e46fe2e20b7f91c9a9517d5a76639eba651bb8a14e329a88d4c3922ca70",
+    "size_bytes": 4816
+  },
+  "decks/payloads/12_open_science_society_post_agi/assets/generated/phase16/sl_11_the-implicated-scientist-refusal-as-a-rese-sl_11_the-implicated-scientist-refusal-as-a-rese-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "bcf8785eec5effd050b5a8e724a03ff906c1860deb270b731b5896ca1507ad06",
+    "size_bytes": 4808
+  },
+  "decks/payloads/12_open_science_society_post_agi/assets/generated/phase16/sl_12_meaningful-human-control-can-collapse-into-sl_12_meaningful-human-control-can-collapse-into-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "12f3f1881e31c2aa47d8d0ebf2c37b4d86c2b41b33aa27378fb5a91b1b21cab6",
+    "size_bytes": 4041
+  },
+  "decks/payloads/12_open_science_society_post_agi/assets/generated/phase16/sl_13_governance-from-the-global-south-not-only-sl_13_governance-from-the-global-south-not-only-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "0565c823f4337f776a398e16612cf3df52625e107c4fdcf7bd6c8a6260419456",
+    "size_bytes": 4004
+  },
+  "decks/payloads/12_open_science_society_post_agi/assets/generated/phase16/sl_14_refusal-and-construction-building-public-i-sl_14_refusal-and-construction-building-public-i-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "512cf8474a1cbbefc25a2fd6c56a0468d4640b852a879ecbbf0abd929c646c91",
+    "size_bytes": 4451
+  },
+  "decks/payloads/12_open_science_society_post_agi/assets/generated/phase16/sl_15_workers-want-automation-but-fear-deskillin-sl_15_workers-want-automation-but-fear-deskillin-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "e353e4f241d8bba3ecff212b9a6b741b002386d4f6bc71dd4627233972de45fd",
+    "size_bytes": 4000
+  },
+  "decks/payloads/12_open_science_society_post_agi/assets/generated/phase16/sl_16_automation-can-sever-the-loops-that-build-sl_16_automation-can-sever-the-loops-that-build-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "afff3811cf13a385682aa243e383c528ab8ade7cb0e6868d2b8950f36e35942c",
+    "size_bytes": 4854
+  },
+  "decks/payloads/12_open_science_society_post_agi/assets/generated/phase16/sl_17_individually-rational-ai-use-collectively-sl_17_individually-rational-ai-use-collectively-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "9ef7507fbc0504d19637fb1f45816ea7358d1d855068a33f3001dcd0154bffcb",
+    "size_bytes": 4611
+  },
+  "decks/payloads/12_open_science_society_post_agi/assets/generated/phase16/sl_18_human-centered-evaluation-is-the-missing-l-sl_18_human-centered-evaluation-is-the-missing-l-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "e51ce9c7aeb409466269f70e8a85b6a6b1f63cb60f80b7cd0b167cc451512bf2",
+    "size_bytes": 4141
+  },
+  "decks/payloads/12_open_science_society_post_agi/assets/generated/phase16/sl_19_generation-now-outpaces-validation-in-post-sl_19_generation-now-outpaces-validation-in-post-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "0e7afa7c20f04561ac20f7d7116dda04e1f74521d3fd2da585d6a3363ec95a68",
+    "size_bytes": 5621
+  },
+  "decks/payloads/12_open_science_society_post_agi/assets/generated/phase16/sl_20_automated-peer-review-and-overconfident-ag-sl_20_automated-peer-review-and-overconfident-ag-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "74ca227f90b3a4f9a0f7b55906ad2fe174c760ff26296d628cef6571b46e367c",
+    "size_bytes": 4377
+  },
+  "decks/payloads/12_open_science_society_post_agi/assets/generated/phase16/sl_21_alien-but-coherent-findings-strain-interpr-sl_21_alien-but-coherent-findings-strain-interpr-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "5b8759b58463f9c44c715d62a80195b301fc1e55f37560fee12d8a7ed82ccf1d",
+    "size_bytes": 4398
+  },
+  "decks/payloads/12_open_science_society_post_agi/assets/generated/phase16/sl_22_build-skills-benchmarks-and-tests-before-a-sl_22_build-skills-benchmarks-and-tests-before-a-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "bcb0cbc8b1125a1073e1620390b3d2fb0bf52dacd177509b92c62fdfd8988b90",
+    "size_bytes": 4401
+  },
+  "decks/payloads/12_open_science_society_post_agi/assets/generated/phase16/sl_23_openness-is-domain-specific-governance-not-sl_23_openness-is-domain-specific-governance-not-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "b69702e51a70e3edd3156ba8fce090a9827a18f16c4059d1fa55e1ff037a5739",
+    "size_bytes": 6594
+  },
+  "decks/payloads/12_open_science_society_post_agi/assets/generated/phase16/sl_24_open-models-meet-domain-risk-contribute-wi-sl_24_open-models-meet-domain-risk-contribute-wi-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "eefc24afa2804a08b938f5d596411782d38386543c6eccf2469955e164c5b095",
+    "size_bytes": 4723
+  },
+  "decks/payloads/12_open_science_society_post_agi/assets/generated/phase16/sl_25_the-accountable-infrastructure-agenda-cons-sl_25_the-accountable-infrastructure-agenda-cons-visual.svg": {
+    "artifact_type": "inline",
+    "sha256": "66bfa912106f7aaf3feff112dcd115b47578600ce323010a6e94c79e72e7e9de",
+    "size_bytes": 4433
+  },
+  "decks/payloads/12_open_science_society_post_agi/presentation.html": {
+    "artifact_type": "inline",
+    "sha256": "ac60a2bc9427d5742de5bea4df46c62da54e7a68062567cd03739f7a785b6f82",
+    "size_bytes": 56525
+  },
+  "decks/payloads/12_open_science_society_post_agi/presentation.pdf": {
+    "artifact_type": "inline",
+    "sha256": "5a3f812a0327ea14b01abfbf0bdd37cc3fc7048c294488c5a23693f114051a7c",
+    "size_bytes": 1093476
+  },
+  "decks/payloads/12_open_science_society_post_agi/presentation_video.mp4.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "444c5a1e9b7ce2ec50b9985bb5c77f41ec8e82ef5536acbbcb56a6c394928713",
+    "size_bytes": 487
+  },
+  "decks/payloads/12_open_science_society_post_agi/presentation_video_notebooklm.mp4.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "b3bf62243ce7fd5f8693f91c2d88a4c2c6bf974cb9595ce832d695039a1d68bb",
+    "size_bytes": 520
+  },
+  "decks/payloads/12_open_science_society_post_agi/render_contact_sheet.png": {
+    "artifact_type": "inline",
+    "sha256": "0acf9d61a31a23ba94240598163b5c05fe3c380bdf7511a53a7d45c16884495c",
+    "size_bytes": 766414
+  },
+  "decks/payloads/executive_summary_long/assets/generated/render_frames/slide_001.png": {
+    "artifact_type": "inline",
+    "sha256": "b6e7d51c8c052bb583dcbf0cf6a64cefd276ea1baa62a0a0afd288d998162bb3",
+    "size_bytes": 217867
+  },
+  "decks/payloads/executive_summary_long/assets/generated/render_frames/slide_002.png": {
+    "artifact_type": "inline",
+    "sha256": "13c134ed1ffa08210e30a9f1fcc8eca74538c444117f9c41ad7d9a2c49732582",
+    "size_bytes": 239373
+  },
+  "decks/payloads/executive_summary_long/assets/generated/render_frames/slide_003.png": {
+    "artifact_type": "inline",
+    "sha256": "5c2df88601beb31a0d95d1b8d7715b0b9de832e924cbd214324b483885da2727",
+    "size_bytes": 745694
+  },
+  "decks/payloads/executive_summary_long/assets/generated/render_frames/slide_004.png": {
+    "artifact_type": "inline",
+    "sha256": "5834f99d95850a7502d6a484c88e5e05764386a6cecd47cbdd804e07f0518f70",
+    "size_bytes": 693034
+  },
+  "decks/payloads/executive_summary_long/assets/generated/render_frames/slide_005.png": {
+    "artifact_type": "inline",
+    "sha256": "c65707b18c26baa4b72a72915a9c3ea3db823f6f0f6ba21bcd0dfa05426f017e",
+    "size_bytes": 668158
+  },
+  "decks/payloads/executive_summary_long/assets/generated/render_frames/slide_006.png": {
+    "artifact_type": "inline",
+    "sha256": "63be9f53741e9183dc8e16ee758c47c91a8a1c6b01bf315f8d28a153d2be6d78",
+    "size_bytes": 835370
+  },
+  "decks/payloads/executive_summary_long/assets/generated/render_frames/slide_007.png": {
+    "artifact_type": "inline",
+    "sha256": "2f5653814bade0f4836f6301111dc84b0cb876d5bf27982c7903eea3d17f8434",
+    "size_bytes": 787648
+  },
+  "decks/payloads/executive_summary_long/assets/generated/render_frames/slide_008.png": {
+    "artifact_type": "inline",
+    "sha256": "3f3a82ae5d0d868192d9bd62dc0453c97cf4785e3c66f055117f91e23aba5320",
+    "size_bytes": 852316
+  },
+  "decks/payloads/executive_summary_long/assets/generated/render_frames/slide_009.png": {
+    "artifact_type": "inline",
+    "sha256": "47da2ae643146fbcd62b741477185d235e2afed716b932282cc7ce75788312bb",
+    "size_bytes": 799780
+  },
+  "decks/payloads/executive_summary_long/assets/generated/render_frames/slide_010.png": {
+    "artifact_type": "inline",
+    "sha256": "29e55f691a5ec6cdcf5ed9bd38a9c1f1a5222cf12a1bea36c08c1f559b0aac45",
+    "size_bytes": 792135
+  },
+  "decks/payloads/executive_summary_long/assets/generated/render_frames/slide_011.png": {
+    "artifact_type": "inline",
+    "sha256": "6fe9369435cdf6532af84d9897d670b1f79b091c36a7fe27e71db50677629375",
+    "size_bytes": 196629
+  },
+  "decks/payloads/executive_summary_long/assets/generated/render_frames/slide_012.png": {
+    "artifact_type": "inline",
+    "sha256": "27cf8d9a7077864117420888ffcb15a03010cf88ca71cc21d15b58d7f4d403f6",
+    "size_bytes": 198315
+  },
+  "decks/payloads/executive_summary_long/assets/generated/render_frames/slide_013.png": {
+    "artifact_type": "inline",
+    "sha256": "b19e9afe5caef60ffc69c83fbe432d1d805f00c45b3dc4457534a4852eb8d1f3",
+    "size_bytes": 203820
+  },
+  "decks/payloads/executive_summary_long/assets/generated/render_frames/slide_014.png": {
+    "artifact_type": "inline",
+    "sha256": "deb0009e77ef2a88c5894b727c51fb41fa6d71c171246bf8c8ef98f8c64324e6",
+    "size_bytes": 264669
+  },
+  "decks/payloads/executive_summary_long/presentation.html": {
+    "artifact_type": "inline",
+    "sha256": "51c0d30909c3b91676afcdc8b8f9be557607d35a2dfd1c840541652770117a9a",
+    "size_bytes": 81366
+  },
+  "decks/payloads/executive_summary_long/presentation.pdf": {
+    "artifact_type": "inline",
+    "sha256": "f91d743d5618936e03424d860daa8875789a932f8d1e21e0ee362520a7e9e7b9",
+    "size_bytes": 907379
+  },
+  "decks/payloads/executive_summary_long/presentation_video.mp4.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "6d769021fc0474c0ee9c7ad784e1b037afa087dbb51b122e8f1b9fafc39ddb8a",
+    "size_bytes": 467
+  },
+  "decks/payloads/executive_summary_long/presentation_video_notebooklm.mp4.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "0a7f47981a6d14353635269c283cc13e5a32f59e28e97d63fc75984f9f9b1f55",
+    "size_bytes": 500
+  },
+  "decks/payloads/executive_summary_long/render_contact_sheet.png": {
+    "artifact_type": "inline",
+    "sha256": "37785209c0f1262de92056882ee18fa3f226fcf214191368a6ef495be0289e70",
+    "size_bytes": 931215
+  },
+  "decks/payloads/executive_summary_long/render_frames/slide_001.png": {
+    "artifact_type": "inline",
+    "sha256": "05085f4b5f5cb6ce5caecb510b2d03231693760de179d8ad434080d1ba2cf459",
+    "size_bytes": 233006
+  },
+  "decks/payloads/executive_summary_long/render_frames/slide_002.png": {
+    "artifact_type": "inline",
+    "sha256": "af1b17ba56d0edf1f9b19a903e7270a00f9523038d4d068f891e4ff8a2318b2f",
+    "size_bytes": 266668
+  },
+  "decks/payloads/executive_summary_long/render_frames/slide_003.png": {
+    "artifact_type": "inline",
+    "sha256": "34d835978e90f3a318ae05cc4759aeaf12b9fded52481298b9e0049e10757610",
+    "size_bytes": 152745
+  },
+  "decks/payloads/executive_summary_long/render_frames/slide_004.png": {
+    "artifact_type": "inline",
+    "sha256": "0c4bef7cc2d42c142bb7ec49373468dd0e999346208c152ea048de38ef253965",
+    "size_bytes": 161201
+  },
+  "decks/payloads/executive_summary_long/render_frames/slide_005.png": {
+    "artifact_type": "inline",
+    "sha256": "31c28535647c60f259323b00d3fdc60f0a1d1ec4a4799b572ba0da7317243ada",
+    "size_bytes": 161940
+  },
+  "decks/payloads/executive_summary_long/render_frames/slide_006.png": {
+    "artifact_type": "inline",
+    "sha256": "e411ca634452aae39f447275e1d4c17422e056dd58097b6d4eecb3a614d26b5f",
+    "size_bytes": 154662
+  },
+  "decks/payloads/executive_summary_long/render_frames/slide_007.png": {
+    "artifact_type": "inline",
+    "sha256": "25e27966309c081aa198ad9bb60c7d4e5252a5759681c5fbd2c791f5d4e4e1b0",
+    "size_bytes": 154540
+  },
+  "decks/payloads/executive_summary_long/render_frames/slide_008.png": {
+    "artifact_type": "inline",
+    "sha256": "0329410e137513692202aac94bfdbff82ada8e6af480433abe2db80250da6a8a",
+    "size_bytes": 158815
+  },
+  "decks/payloads/executive_summary_long/render_frames/slide_009.png": {
+    "artifact_type": "inline",
+    "sha256": "15de8afc077ea642f842ef9ce882001d649d81f5adc176c10457d0444f9bb827",
+    "size_bytes": 157972
+  },
+  "decks/payloads/executive_summary_long/render_frames/slide_010.png": {
+    "artifact_type": "inline",
+    "sha256": "c510befa54e4debb6719de801fe298519475c726ae3f881f35cebecd3c63a7f7",
+    "size_bytes": 163033
+  },
+  "decks/payloads/executive_summary_long/render_frames/slide_011.png": {
+    "artifact_type": "inline",
+    "sha256": "82cafffd504c12e92031e7e5ac87ba3a86397752ed979acaeb808701c3340163",
+    "size_bytes": 160650
+  },
+  "decks/payloads/executive_summary_long/render_frames/slide_012.png": {
+    "artifact_type": "inline",
+    "sha256": "16165a982032d8c1849a003cd4b3953c4ea37630ca3aeff6ea815ea60a23fa6f",
+    "size_bytes": 157636
+  },
+  "decks/payloads/executive_summary_long/render_frames/slide_013.png": {
+    "artifact_type": "inline",
+    "sha256": "02627f64dabfedc9e49dd33ef78149e32e4a2d99d4fe33263124bbc4c2218c6f",
+    "size_bytes": 153379
+  },
+  "decks/payloads/executive_summary_long/render_frames/slide_014.png": {
+    "artifact_type": "inline",
+    "sha256": "e00c9c1727d8c6f54b1391ba57e0b88b43b923834f4aace85a59aac01a36a501",
+    "size_bytes": 169103
+  },
+  "decks/payloads/executive_summary_long/render_frames/slide_015.png": {
+    "artifact_type": "inline",
+    "sha256": "80847841c71d6c5b47dec0d47e59cafd0ba5268bd4143cc15e5aaf8aae6610e2",
+    "size_bytes": 151132
+  },
+  "decks/payloads/executive_summary_long/render_frames/slide_016.png": {
+    "artifact_type": "inline",
+    "sha256": "47c30f65bf6a61eb6019a23102fe8ef473e3b7ea71b74e9a4d6f640881da039c",
+    "size_bytes": 148489
+  },
+  "decks/payloads/executive_summary_long/render_frames/slide_017.png": {
+    "artifact_type": "inline",
+    "sha256": "3fa62a4d501e2f198f9486af1083b290523997826e75c15fa25d9c70c874bc9c",
+    "size_bytes": 155029
+  },
+  "decks/payloads/executive_summary_long/render_frames/slide_018.png": {
+    "artifact_type": "inline",
+    "sha256": "7794141f8d7f0615780a74bb59dba628719ea43723381b48b53f8669a7733ac3",
+    "size_bytes": 142759
+  },
+  "decks/payloads/executive_summary_long/render_frames/slide_019.png": {
+    "artifact_type": "inline",
+    "sha256": "0a9b6b9b8ab4d8255011a36e54afb8d19c252a6e20fa93a8d50a5f56ddef3faa",
+    "size_bytes": 147622
+  },
+  "decks/payloads/executive_summary_long/render_frames/slide_020.png": {
+    "artifact_type": "inline",
+    "sha256": "6e2450e41d2db7942f0ced2e0a6a6412aaf86a4521b701f12e3d62def7036470",
+    "size_bytes": 163817
+  },
+  "decks/payloads/executive_summary_long/render_frames/slide_021.png": {
+    "artifact_type": "inline",
+    "sha256": "2080204361d156c3f67756a127d32a00b64d793118bd14099c06a1df105847f2",
+    "size_bytes": 153142
+  },
+  "decks/payloads/executive_summary_long/render_frames/slide_022.png": {
+    "artifact_type": "inline",
+    "sha256": "7e75487f6ca5b48ea025710b16dd9790051b5480332ad585eab2e054f2b00b8c",
+    "size_bytes": 156051
+  },
+  "decks/payloads/executive_summary_long/render_frames/slide_023.png": {
+    "artifact_type": "inline",
+    "sha256": "e0c38ec11592faa6d4ae0aec72ae9a79e23fd51ebadc4789b75c79c8137663f6",
+    "size_bytes": 157620
+  },
+  "decks/payloads/executive_summary_long/render_frames/slide_024.png": {
+    "artifact_type": "inline",
+    "sha256": "cefa6ca4c08f6ea72132c3c2bdcd4d09e3164490aff1b87cef33b23571be4279",
+    "size_bytes": 160544
+  },
+  "decks/payloads/executive_summary_long/render_frames/slide_025.png": {
+    "artifact_type": "inline",
+    "sha256": "5f99e5003f4526429bec0b070709ba8f32dad322c504ca8a13c0813d9d9d879f",
+    "size_bytes": 160474
+  },
+  "decks/payloads/executive_summary_long/render_frames/slide_026.png": {
+    "artifact_type": "inline",
+    "sha256": "22eeacabeca301ee7859e0abfd117c7f60286b2fdf923e993f79c56a86ad1764",
+    "size_bytes": 171631
+  },
+  "decks/payloads/executive_summary_long/render_frames/slide_027.png": {
+    "artifact_type": "inline",
+    "sha256": "5953466d0c9accf2002d26c0f2b5c2dfc417a097b7371118ea0a61b7b2ac7505",
+    "size_bytes": 151533
+  },
+  "decks/payloads/executive_summary_long/render_frames/slide_028.png": {
+    "artifact_type": "inline",
+    "sha256": "fe2555e65e89e348b4dc7829c9409c5951e51e081396a664a24dd34be302e7a4",
+    "size_bytes": 156767
+  },
+  "decks/payloads/executive_summary_long/render_frames/slide_029.png": {
+    "artifact_type": "inline",
+    "sha256": "83d64aa40c13a7de1e9505588cc9e2bea9595aadf473149013ae3a4f7b2cb73a",
+    "size_bytes": 155841
+  },
+  "decks/payloads/executive_summary_long/render_frames/slide_030.png": {
+    "artifact_type": "inline",
+    "sha256": "6d84a79651c07198d98e66688294aa33d4965a059d1a085fd091dc0236def409",
+    "size_bytes": 151294
+  },
+  "decks/payloads/executive_summary_long/render_frames/slide_031.png": {
+    "artifact_type": "inline",
+    "sha256": "fb1aa3c19d86c35b46f3bbe5eb5f1f4ba0fa68cbdaa754def6af198305c864d7",
+    "size_bytes": 152970
+  },
+  "decks/payloads/executive_summary_long/render_frames/slide_032.png": {
+    "artifact_type": "inline",
+    "sha256": "c5b422dac9f90158f22f93d1be219d76fb043b15083c332c0d0dae129cc3c348",
+    "size_bytes": 161182
+  },
+  "decks/payloads/executive_summary_long/render_frames/slide_033.png": {
+    "artifact_type": "inline",
+    "sha256": "2ccff3491d5c7faa691399a26b3ff1df27ba8cd56fa09852c39640b206a6c298",
+    "size_bytes": 156548
+  },
+  "decks/payloads/executive_summary_long/render_frames/slide_034.png": {
+    "artifact_type": "inline",
+    "sha256": "52ae2b7bd23147afde42b9c38e051a06aec8196a75da249a5b2d3895c5576db6",
+    "size_bytes": 155787
+  },
+  "decks/payloads/executive_summary_long/render_frames/slide_035.png": {
+    "artifact_type": "inline",
+    "sha256": "a02fbe988160c8784e6005e1dec3dd10675cfe9de54f673f8dc5a4a30f33a636",
+    "size_bytes": 159910
+  },
+  "decks/payloads/executive_summary_long/render_frames/slide_036.png": {
+    "artifact_type": "inline",
+    "sha256": "df4148d8e079fd13f164639d26751217c7c7604553dbd6c892a4757a2c1f014b",
+    "size_bytes": 155316
+  },
+  "decks/payloads/executive_summary_long/render_frames/slide_037.png": {
+    "artifact_type": "inline",
+    "sha256": "ebc78db754124b42611c3b2d01c29136f00bc28e5b5cd78edeecf3eb5b7f8da0",
+    "size_bytes": 162342
+  },
+  "decks/payloads/executive_summary_long/render_frames/slide_038.png": {
+    "artifact_type": "inline",
+    "sha256": "b1b66f3c4d01f3005450895b1f41d6dd3e9a4075e0ae2ef52644179e196c4a37",
+    "size_bytes": 161576
+  },
+  "decks/payloads/executive_summary_long/render_frames/slide_039.png": {
+    "artifact_type": "inline",
+    "sha256": "f9f47e1cdc3a53fa985f774f91cfa19b1ccaaa852d14c7ebcb767f16bd1fa573",
+    "size_bytes": 171112
+  },
+  "decks/payloads/executive_summary_long/render_frames/slide_040.png": {
+    "artifact_type": "inline",
+    "sha256": "4e28c09cdb7654b91c50c1bed4776c4db2b74dd394bd0d8548cc288363399409",
+    "size_bytes": 166056
+  },
+  "decks/payloads/executive_summary_long/render_frames/slide_041.png": {
+    "artifact_type": "inline",
+    "sha256": "f86b07fc34cffc7cf7905fd7970b1b830c3a736c969509e931c07fd6cfc388a5",
+    "size_bytes": 264669
+  },
+  "decks/payloads/executive_summary_short/genai_images/01_reasoning_post_training.png": {
+    "artifact_type": "inline",
+    "sha256": "db2d0f35d198eada4cd0e3deb5de65adb773f1432679ba27f434a7ff37572e5b",
+    "size_bytes": 1396722
+  },
+  "decks/payloads/executive_summary_short/genai_images/02_agentic_systems.png": {
+    "artifact_type": "inline",
+    "sha256": "0d5d5ab27cadc9f0df78ea80158c07feb2e4008a08f3fe7098bb266c302ad310",
+    "size_bytes": 1150762
+  },
+  "decks/payloads/executive_summary_short/genai_images/03_evaluation_benchmarks_data.png": {
+    "artifact_type": "inline",
+    "sha256": "cec614bd377dd05148b4ad4d63e114dfbe94ed8af34ec20acf52a3545d03e656",
+    "size_bytes": 1024793
+  },
+  "decks/payloads/executive_summary_short/genai_images/04_safety_alignment_privacy.png": {
+    "artifact_type": "inline",
+    "sha256": "54a032e0de1920b9aad68f8eace7ec6b67cf0b9a36e5e3c48e6f05944b01e149",
+    "size_bytes": 840957
+  },
+  "decks/payloads/executive_summary_short/genai_images/05_generative_models.png": {
+    "artifact_type": "inline",
+    "sha256": "daacbb6e2645c5cc059affc5f0ece5b3c1f6374aae44411fcabf6779d80a4da8",
+    "size_bytes": 955053
+  },
+  "decks/payloads/executive_summary_short/genai_images/06_multimodal_spatial_vlm.png": {
+    "artifact_type": "inline",
+    "sha256": "7241b6b058a1e3b00ffe6306db86e3f9a0255600e6c476ec31d814aba2dd5e47",
+    "size_bytes": 1239439
+  },
+  "decks/payloads/executive_summary_short/genai_images/07_ai_for_science.png": {
+    "artifact_type": "inline",
+    "sha256": "1711c99135528a6a3cb110095ddfc0216d1b3b779a424f72479579b2fc11a3a3",
+    "size_bytes": 1042360
+  },
+  "decks/payloads/executive_summary_short/genai_images/08_theory_optimization_structure.png": {
+    "artifact_type": "inline",
+    "sha256": "dcdefa3e1d6f80dc289bc127c8a3eff45c4f6ffe89e4b72e4be1a84114f356a3",
+    "size_bytes": 1334344
+  },
+  "decks/payloads/executive_summary_short/genai_images/09_efficiency_systems_architectures.png": {
+    "artifact_type": "inline",
+    "sha256": "5b2496c2fe1747617a91a533a14e41235fa18fa37085634f5ab2dea3d97478cf",
+    "size_bytes": 1321376
+  },
+  "decks/payloads/executive_summary_short/genai_images/10_interpretability_representation.png": {
+    "artifact_type": "inline",
+    "sha256": "a1d899b219915e8c2cc8526c1a3a16e5deaefee80eb63157450e79338cfc4695",
+    "size_bytes": 1229570
+  },
+  "decks/payloads/executive_summary_short/genai_images/11_rl_robotics_world_models.png": {
+    "artifact_type": "inline",
+    "sha256": "eaaa57fd0412ca605dcac2646654fa5a8f34cfb404af91b5b881a2b0a3a0f922",
+    "size_bytes": 1226241
+  },
+  "decks/payloads/executive_summary_short/genai_images/12_open_science_society_post_agi.png": {
+    "artifact_type": "inline",
+    "sha256": "8eb41855524379cfc9838216ff183a5524faa4cdcbe44779c86f3bb9323a35ff",
+    "size_bytes": 980829
+  },
+  "decks/payloads/executive_summary_short/presentation.html": {
+    "artifact_type": "inline",
+    "sha256": "2b84355b178fe9ce970aaaaab777156809dd439fdb40544254e3a259831bd144",
+    "size_bytes": 62181
+  },
+  "decks/payloads/executive_summary_short/presentation.pdf": {
+    "artifact_type": "inline",
+    "sha256": "edd5df412013cc34ce881f350cb8aee5764e3f962501fed73d44a7ac02817c2c",
+    "size_bytes": 767365
+  },
+  "decks/payloads/executive_summary_short/presentation_video.mp4.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "9f056f8aaf4590d16b4968affc4461d17b9d94f8b4b756aea2a56960ccdd8a61",
+    "size_bytes": 469
+  },
+  "decks/payloads/executive_summary_short/presentation_video_notebooklm.mp4.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "afeda9049e16ad625f53f300ecc8835bae1b7cbb3611a00f3e23fc2bf3b9c667",
+    "size_bytes": 502
+  },
+  "decks/payloads/executive_summary_short/render_contact_sheet.png": {
+    "artifact_type": "inline",
+    "sha256": "7d99baa10a573ca0b9567ccdd9b1b2118c84a725afe48cf7f48c8d065d69d3d6",
+    "size_bytes": 657461
+  },
+  "decks/payloads/executive_summary_short/render_frames/slide_001.png": {
+    "artifact_type": "inline",
+    "sha256": "79feb01b29303b340e22bb6970c067d67df3c01583830b505b6fee3aa5724b60",
+    "size_bytes": 229467
+  },
+  "decks/payloads/executive_summary_short/render_frames/slide_002.png": {
+    "artifact_type": "inline",
+    "sha256": "471ac391dacfa1a26deadcd4ac40518296f9da3435cb0c83d536a4471aa3835f",
+    "size_bytes": 266863
+  },
+  "decks/payloads/executive_summary_short/render_frames/slide_003.png": {
+    "artifact_type": "inline",
+    "sha256": "a97be54d203d559d1932506f5f3479ceee69049e4c1e8efa37910296f001d3cf",
+    "size_bytes": 153004
+  },
+  "decks/payloads/executive_summary_short/render_frames/slide_004.png": {
+    "artifact_type": "inline",
+    "sha256": "0dbe26b3835ba420c33a44283b3c6dce62667bb269460bcebd90af4a3443289b",
+    "size_bytes": 144158
+  },
+  "decks/payloads/executive_summary_short/render_frames/slide_005.png": {
+    "artifact_type": "inline",
+    "sha256": "b160bd2c1cccb02d35ee4b113bad44ae72b3241a92ac3d9f472cb481092cc5c6",
+    "size_bytes": 150508
+  },
+  "decks/payloads/executive_summary_short/render_frames/slide_006.png": {
+    "artifact_type": "inline",
+    "sha256": "bb4ba0de27793b276f1484394f67f6caa99c8f1a4a62fb2ddf3742686418f727",
+    "size_bytes": 145389
+  },
+  "decks/payloads/executive_summary_short/render_frames/slide_007.png": {
+    "artifact_type": "inline",
+    "sha256": "fba7cd5db9fbf8baf92c9ba8a10faacfb08eb3e8c138f30005e524aa1eb284db",
+    "size_bytes": 157276
+  },
+  "decks/payloads/executive_summary_short/render_frames/slide_008.png": {
+    "artifact_type": "inline",
+    "sha256": "51537820be9654e315ad968abaf005af726ebd8ae1175f3933024e052ffb68b7",
+    "size_bytes": 148762
+  },
+  "decks/payloads/executive_summary_short/render_frames/slide_009.png": {
+    "artifact_type": "inline",
+    "sha256": "af2632cdc0c37151b7da84235eec6e78d749b36c2d81c18217e36ee61705d8f1",
+    "size_bytes": 154249
+  },
+  "decks/payloads/executive_summary_short/render_frames/slide_010.png": {
+    "artifact_type": "inline",
+    "sha256": "e9be5598d4e1de6e749523e9eec20f7bbd44b450ff6297157f29041389548ca5",
+    "size_bytes": 143593
+  },
+  "decks/payloads/executive_summary_short/render_frames/slide_011.png": {
+    "artifact_type": "inline",
+    "sha256": "a2386f9ce90ae44f79d825ba713cf8f671811396f27718b569aebd561a3425d6",
+    "size_bytes": 149043
+  },
+  "decks/payloads/executive_summary_short/render_frames/slide_012.png": {
+    "artifact_type": "inline",
+    "sha256": "af3ac40dbb7858a61df6428bf8a89de51d17ca634a4818b93d668ed483e461d6",
+    "size_bytes": 147261
+  },
+  "decks/payloads/executive_summary_short/render_frames/slide_013.png": {
+    "artifact_type": "inline",
+    "sha256": "bae08699c27de9e2bc0813e14e7c6b670a498e1787b88bd6e915f073b3b01446",
+    "size_bytes": 155073
+  },
+  "decks/payloads/executive_summary_short/render_frames/slide_014.png": {
+    "artifact_type": "inline",
+    "sha256": "839bec7d25b71c30d2464816ef032ba8f429845f01bc3e4fb52b54d0ccd7b874",
+    "size_bytes": 150293
+  },
+  "decks/payloads/executive_summary_short/render_frames/slide_015.png": {
+    "artifact_type": "inline",
+    "sha256": "80c5a4a3039748765e3359bf816b358f14e30ce97c57c36ed95dd5c26d854f39",
+    "size_bytes": 157953
+  },
+  "decks/payloads/executive_summary_short/render_frames/slide_016.png": {
+    "artifact_type": "inline",
+    "sha256": "81cd7a5f13393394ab6644d95622c8bf2e5282639a8464a5fb601b461fd478ec",
+    "size_bytes": 140806
+  },
+  "decks/payloads/executive_summary_short/render_frames/slide_017.png": {
+    "artifact_type": "inline",
+    "sha256": "b005e75313a5a1c4e988ce286fa19792c8be53a11eef74f8de255a848185189b",
+    "size_bytes": 158113
+  },
+  "decks/payloads/executive_summary_short/render_frames/slide_018.png": {
+    "artifact_type": "inline",
+    "sha256": "4ae5df94264271b622cda5b7ea236583bb5ad701f2ad0e4bfe54ad50f9c86c78",
+    "size_bytes": 148258
+  },
+  "decks/payloads/executive_summary_short/render_frames/slide_019.png": {
+    "artifact_type": "inline",
+    "sha256": "ece7909dc5aa14bd49d05baf5a9a63f91b60a63022caf14444421b93513d682b",
+    "size_bytes": 157869
+  },
+  "decks/payloads/executive_summary_short/render_frames/slide_020.png": {
+    "artifact_type": "inline",
+    "sha256": "19c5fa347f0f606b0c7928e0299efd228bae84b6c7c2eba519da32f478494e35",
+    "size_bytes": 144477
+  },
+  "decks/payloads/executive_summary_short/render_frames/slide_021.png": {
+    "artifact_type": "inline",
+    "sha256": "bd41b0270269c9a9aa3541fe876d2bf6b1e7ea0e7a294008b6e0dedb8b48e536",
+    "size_bytes": 155130
+  },
+  "decks/payloads/executive_summary_short/render_frames/slide_022.png": {
+    "artifact_type": "inline",
+    "sha256": "ee7134c88f12fb3c7c42b47897a46b0c64bb14c53184dcf0245eb3f3fda823b3",
+    "size_bytes": 150955
+  },
+  "decks/payloads/executive_summary_short/render_frames/slide_023.png": {
+    "artifact_type": "inline",
+    "sha256": "49559ef08292eac6d34288a1d1abeba4a76e0dc056d3d037237b83997357b9ec",
+    "size_bytes": 158310
+  },
+  "decks/payloads/executive_summary_short/render_frames/slide_024.png": {
+    "artifact_type": "inline",
+    "sha256": "5f1ca65dd160a4567a43658bd3d44b8c92a96e54963c00e2890ebbcd8a433d3e",
+    "size_bytes": 148097
+  },
+  "decks/payloads/executive_summary_short/render_frames/slide_025.png": {
+    "artifact_type": "inline",
+    "sha256": "d6ee16f7c8f3f3001b6b616727ddfe4ad5874ee33d8f76b33ca2bcc388ac7ab8",
+    "size_bytes": 152709
+  },
+  "decks/payloads/executive_summary_short/render_frames/slide_026.png": {
+    "artifact_type": "inline",
+    "sha256": "5567d5b14b5a45a7d5915fda512fb80b916a4726b28419b9a461a8cb82d2b874",
+    "size_bytes": 152390
+  },
+  "decks/payloads/executive_summary_short/render_frames/slide_027.png": {
+    "artifact_type": "inline",
+    "sha256": "b8f392ddc449fe3051b9ae385a1c13e33680c4de2313dd9aa184bbf5079ea07a",
+    "size_bytes": 171197
+  },
+  "decks/payloads/executive_summary_short/render_frames/slide_028.png": {
+    "artifact_type": "inline",
+    "sha256": "de0c776eecb86da1ceb10bead9f7aa2920e1404f4bcaeb7455d3376f46eebddd",
+    "size_bytes": 166347
+  },
+  "decks/payloads/executive_summary_short/render_frames/slide_029.png": {
+    "artifact_type": "inline",
+    "sha256": "05f96408264d3557663d726845a76e4f652f497d79eefc08d26845e89667f370",
+    "size_bytes": 265116
+  },
+  "metadata/CITATION.cff": {
+    "sha256": "012e22f4c7f08e93e66b37d6d460a6c5021616caa814f391ed09fb9ba0489e62"
+  },
+  "metadata/croissant.json": {
+    "sha256": "5fce9616278088ddc7e2c2a7528a379d04d29ccdf03693ca3c401b5092de7983"
+  },
+  "metadata/datapackage.json": {
+    "sha256": "d44424687467df7afa9e0603dc80830fe3ef8d9e4478dda30d8373635e713a8d"
+  },
+  "metadata/dataset_manifest.json": {
+    "sha256": "3b27e435d66a1e7d6fcae5c63d2ca7b9c67c9d4ef7fb3db1e17a43597bddf4f4"
+  },
+  "public-repo/CITATION.cff": {
+    "sha256": "c0b8fdc7f286ccb346dc592e096d0d49669c4c46687a374f396612c574f2421d"
+  },
+  "public-repo/README.md": {
+    "sha256": "41dd09e873b0173a30a8b8b6291dc177c0cd65da0212fdefd68bdc636dda2f45"
+  },
+  "public-repo/RELEASE.json": {
+    "sha256": "ca89f72cb494039124d65e57b60078f19b9b134bbd0c10d0f842c05843831aee"
+  },
+  "public-repo/metadata/CITATION.cff": {
+    "sha256": "012e22f4c7f08e93e66b37d6d460a6c5021616caa814f391ed09fb9ba0489e62"
+  },
+  "public-repo/metadata/croissant.json": {
+    "sha256": "5fce9616278088ddc7e2c2a7528a379d04d29ccdf03693ca3c401b5092de7983"
+  },
+  "public-repo/metadata/datapackage.json": {
+    "sha256": "d44424687467df7afa9e0603dc80830fe3ef8d9e4478dda30d8373635e713a8d"
+  },
+  "public-repo/metadata/dataset_manifest.json": {
+    "sha256": "3b27e435d66a1e7d6fcae5c63d2ca7b9c67c9d4ef7fb3db1e17a43597bddf4f4"
+  },
+  "public-repo/public_repo_manifest.json": {
+    "sha256": "bc000235e90b0063170bf65683e8763d8d5a24add6c1eb7e22d65f376b3dd891"
+  },
+  "public-repo/site/site_manifest.json": {
+    "sha256": "534c161f4e68b3e8983f7e83076147adb0c66ad4379ce1101bc845db84ce98e0"
+  },
+  "site/site_manifest.json": {
+    "sha256": "534c161f4e68b3e8983f7e83076147adb0c66ad4379ce1101bc845db84ce98e0"
+  }
+}

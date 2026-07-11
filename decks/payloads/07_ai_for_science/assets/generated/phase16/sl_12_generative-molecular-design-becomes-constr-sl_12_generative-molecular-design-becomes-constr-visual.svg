@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="1280" height="720" viewBox="0 0 1280 720">
+<defs>
+</defs>
+<rect x="0" y="0" width="1280" height="720" fill="#1a1a2e" />
+<text x="640" y="46" font-size="30" fill="#ffffff" font-weight="bold" text-anchor="middle" dominant-baseline="central">Constrained, synthesis-aware generative pipeline</text>
+<text x="640" y="86" font-size="22" fill="#ffd43b" text-anchor="middle" dominant-baseline="central">SynGA -&gt; synthesizable candidates</text>
+<text x="640" y="116" font-size="22" fill="#ffd43b" text-anchor="middle" dominant-baseline="central">Fragment screening -&gt; binding prediction</text>
+<text x="640" y="146" font-size="22" fill="#ffd43b" text-anchor="middle" dominant-baseline="central">RoseTTAFold2NA prior -&gt; RNA seq-structure co-design</text>
+<rect x="23.159999999999997" y="331.0" width="253.68" height="98.0" rx="12" fill="#a8d8ea" stroke="#ffffff" stroke-width="2" />
+<text x="150" y="372.2" font-size="26" fill="#1a1a2e" font-weight="bold" text-anchor="middle" dominant-baseline="central">SynGA</text>
+<text x="150" y="411.2" font-size="26" fill="#1a1a2e" font-weight="bold" text-anchor="middle" dominant-baseline="central">genetic search</text>
+<rect x="287.03999999999996" y="201.0" width="285.92" height="98.0" rx="12" fill="#51cf66" stroke="#ffffff" stroke-width="2" />
+<text x="430" y="242.2" font-size="26" fill="#1a1a2e" font-weight="bold" text-anchor="middle" dominant-baseline="central">Synthesizability</text>
+<text x="430" y="281.2" font-size="26" fill="#1a1a2e" font-weight="bold" text-anchor="middle" dominant-baseline="central">filter</text>
+<rect x="303.15999999999997" y="461.0" width="253.68" height="98.0" rx="12" fill="#ff6b6b" stroke="#ffffff" stroke-width="2" />
+<text x="430" y="502.2" font-size="26" fill="#ffffff" font-weight="bold" text-anchor="middle" dominant-baseline="central">Fragment-based</text>
+<text x="430" y="541.2" font-size="26" fill="#ffffff" font-weight="bold" text-anchor="middle" dominant-baseline="central">screening</text>
+<rect x="616.96" y="186.0" width="266.08" height="128.0" rx="12" fill="#9775fa" stroke="#ffffff" stroke-width="2" />
+<text x="750" y="224.8" font-size="24" fill="#ffffff" font-weight="bold" text-anchor="middle" dominant-baseline="central">Multimodal</text>
+<text x="750" y="260.8" font-size="24" fill="#ffffff" font-weight="bold" text-anchor="middle" dominant-baseline="central">protein-molecule</text>
+<text x="750" y="296.8" font-size="24" fill="#ffffff" font-weight="bold" text-anchor="middle" dominant-baseline="central">encoder</text>
+<rect x="663.46" y="461.0" width="173.08" height="98.0" rx="12" fill="#4ecdc4" stroke="#ffffff" stroke-width="2" />
+<text x="750" y="502.2" font-size="26" fill="#1a1a2e" font-weight="bold" text-anchor="middle" dominant-baseline="central">RNA joint</text>
+<text x="750" y="541.2" font-size="26" fill="#1a1a2e" font-weight="bold" text-anchor="middle" dominant-baseline="central">diffusion</text>
+<rect x="631.84" y="334.0" width="236.32" height="92.0" rx="12" fill="#ffd43b" stroke="#ffffff" stroke-width="2" />
+<text x="750" y="372.8" font-size="24" fill="#1a1a2e" font-weight="bold" text-anchor="middle" dominant-baseline="central">RoseTTAFold2NA</text>
+<text x="750" y="408.8" font-size="24" fill="#1a1a2e" font-weight="bold" text-anchor="middle" dominant-baseline="central">prior</text>
+<rect x="961.22" y="331.0" width="237.56" height="98.0" rx="12" fill="#e0e0e0" stroke="#ffffff" stroke-width="2" />
+<text x="1080" y="372.2" font-size="26" fill="#1a1a2e" font-weight="bold" text-anchor="middle" dominant-baseline="central">Validated</text>
+<text x="1080" y="411.2" font-size="26" fill="#1a1a2e" font-weight="bold" text-anchor="middle" dominant-baseline="central">candidate set</text>
+<path d="M276.84000000000003,380.0 L287.03999999999996,250.0" stroke="#51cf66" stroke-width="3" fill="none" />
+<path d="M287.03999999999996,250.0 L278.03999999999996,245.0 L278.03999999999996,255.0 Z" fill="#51cf66" />
+<path d="M276.84000000000003,380.0 L303.15999999999997,510.0" stroke="#ff6b6b" stroke-width="3" fill="none" />
+<path d="M303.15999999999997,510.0 L294.15999999999997,505.0 L294.15999999999997,515.0 Z" fill="#ff6b6b" />
+<path d="M572.96,250.0 L616.96,250.0" stroke="#9775fa" stroke-width="3" fill="none" />
+<path d="M616.96,250.0 L607.96,245.0 L607.96,255.0 Z" fill="#9775fa" />
+<path d="M556.8399999999999,510.0 L663.46,510.0" stroke="#4ecdc4" stroke-width="3" fill="none" />
+<path d="M663.46,510.0 L654.46,505.0 L654.46,515.0 Z" fill="#4ecdc4" />
+<path d="M750.0,426.0 L750.0,461.0" stroke="#ffd43b" stroke-width="3" fill="none" />
+<path d="M750.0,461.0 L741.0,456.0 L741.0,466.0 Z" fill="#ffd43b" />
+<path d="M883.04,250.0 L961.22,380.0" stroke="#e0e0e0" stroke-width="3" fill="none" />
+<path d="M961.22,380.0 L952.22,375.0 L952.22,385.0 Z" fill="#e0e0e0" />
+<path d="M836.5400000000001,510.0 L961.22,380.0" stroke="#e0e0e0" stroke-width="3" fill="none" />
+<path d="M961.22,380.0 L952.22,375.0 L952.22,385.0 Z" fill="#e0e0e0" />
+<rect x="0.0" y="586" width="400" height="66" rx="8" fill="#2a2a4a" stroke="#a8d8ea" stroke-width="2" />
+<text x="200" y="611" font-size="18" fill="#ffffff" text-anchor="middle" dominant-baseline="central">Genetic Algorithm for Synthesizable Spaces</text>
+<text x="200" y="637" font-size="18" fill="#ffffff" text-anchor="middle" dominant-baseline="central">Andrei Rekesh, Miruna Cretu et al.</text>
+<rect x="440.0" y="586" width="400" height="66" rx="8" fill="#2a2a4a" stroke="#ff6b6b" stroke-width="2" />
+<text x="640" y="611" font-size="18" fill="#ffffff" text-anchor="middle" dominant-baseline="central">Drugging the Undruggable</text>
+<text x="640" y="637" font-size="18" fill="#ffffff" text-anchor="middle" dominant-baseline="central">Haichuan Tan, Bowen Gao et al.</text>
+<rect x="880.0" y="586" width="400" height="66" rx="8" fill="#2a2a4a" stroke="#4ecdc4" stroke-width="2" />
+<text x="1080" y="611" font-size="18" fill="#ffffff" text-anchor="middle" dominant-baseline="central">Joint Diffusion with Pre-Trained Priors</text>
+<text x="1080" y="637" font-size="18" fill="#ffffff" text-anchor="middle" dominant-baseline="central">Heqin Zhu, Ruifeng Li et al.</text>
+</svg>

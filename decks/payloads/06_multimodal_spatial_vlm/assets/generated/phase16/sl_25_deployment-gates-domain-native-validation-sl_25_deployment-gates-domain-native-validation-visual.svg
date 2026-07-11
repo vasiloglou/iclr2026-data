@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="1280" height="720" viewBox="0 0 1280 720">
+<defs>
+<marker markerWidth="10" markerHeight="10" viewBox="-1 -5 10 10" orient="auto" id="ar">
+<path d="M-1,-5 L8,0 L-1,5 Z" fill="#ffd43b" />
+</marker>
+</defs>
+<rect x="0" y="0" width="1280" height="720" fill="#1a1a2e" />
+<use xlink:href="#ar" />
+<text x="40" y="48" font-size="28" fill="#ffd43b" text-anchor="start" font-family="Helvetica" font-weight="bold">Deployment gates: domain-native validation</text>
+<text x="40" y="84" font-size="22" fill="#a8d8ea" text-anchor="start" font-family="Helvetica" font-weight="normal">domain ontology -&gt; expert validation required</text>
+<text x="40" y="112" font-size="22" fill="#a8d8ea" text-anchor="start" font-family="Helvetica" font-weight="normal">pixels -&gt; actions -&gt; safety metric</text>
+<text x="40" y="140" font-size="22" fill="#a8d8ea" text-anchor="start" font-family="Helvetica" font-weight="normal">evaluation -&gt; integrated into training loop</text>
+<text x="40" y="200" font-size="22" fill="#4ecdc4" text-anchor="start" font-family="Helvetica" font-weight="bold">domain-native validation axis</text>
+<text x="720" y="200" font-size="22" fill="#ff6b6b" text-anchor="start" font-family="Helvetica" font-weight="bold">safety axis (pixels-to-actions)</text>
+<rect x="40" y="230" width="325.6" height="54" rx="10" fill="#16213e" stroke="#51cf66" stroke-width="2.5" />
+<text x="54" y="264" font-size="20" fill="#ffffff" text-anchor="start" font-family="Helvetica" font-weight="normal">FETAL-GAUGE / ultrasound</text>
+<rect x="40" y="320" width="424.8" height="54" rx="10" fill="#16213e" stroke="#51cf66" stroke-width="2.5" />
+<text x="54" y="354" font-size="20" fill="#ffffff" text-anchor="start" font-family="Helvetica" font-weight="normal">chest X-ray, MRI, histopathology</text>
+<rect x="40" y="410" width="400.0" height="54" rx="10" fill="#16213e" stroke="#51cf66" stroke-width="2.5" />
+<text x="54" y="444" font-size="20" fill="#ffffff" text-anchor="start" font-family="Helvetica" font-weight="normal">weather radar / remote sensing</text>
+<rect x="720" y="230" width="313.2" height="54" rx="10" fill="#2a2a4a" stroke="#ff6b6b" stroke-width="2.5" />
+<text x="734" y="264" font-size="20" fill="#ffffff" text-anchor="start" font-family="Helvetica" font-weight="normal">objective decomposition</text>
+<rect x="720" y="308" width="350.4" height="54" rx="10" fill="#2a2a4a" stroke="#9775fa" stroke-width="2.5" />
+<text x="734" y="342" font-size="20" fill="#ffffff" text-anchor="start" font-family="Helvetica" font-weight="normal">distribution-based metrics</text>
+<rect x="720" y="386" width="375.2" height="54" rx="10" fill="#2a2a4a" stroke="#ffd43b" stroke-width="2.5" />
+<text x="734" y="420" font-size="20" fill="#ffffff" text-anchor="start" font-family="Helvetica" font-weight="normal">pixels-to-actions evaluation</text>
+<rect x="720" y="464" width="338.0" height="54" rx="10" fill="#2a2a4a" stroke="#4ecdc4" stroke-width="2.5" />
+<text x="734" y="498" font-size="20" fill="#ffffff" text-anchor="start" font-family="Helvetica" font-weight="normal">training-loop integration</text>
+<path d="M70,284 L70,320" stroke="#a8d8ea" stroke-width="2.5" marker-end="url(#ar)" />
+<path d="M70,374 L70,410" stroke="#a8d8ea" stroke-width="2.5" marker-end="url(#ar)" />
+<path d="M750,284 L750,308" stroke="#ffd43b" stroke-width="2.5" marker-end="url(#ar)" />
+<path d="M750,362 L750,386" stroke="#ffd43b" stroke-width="2.5" marker-end="url(#ar)" />
+<path d="M750,440 L750,464" stroke="#ffd43b" stroke-width="2.5" marker-end="url(#ar)" />
+<path d="M464.8,347 L714,347" stroke="#ff6b6b" stroke-width="2.5" marker-end="url(#ar)" />
+<text x="470" y="332" font-size="20" fill="#e0e0e0" text-anchor="start" font-family="Helvetica" font-weight="normal">deployment gate</text>
+<rect x="40" y="530" width="600" height="100" rx="10" fill="#333344" stroke="#51cf66" stroke-width="2.5" />
+<text x="56" y="562" font-size="24" fill="#51cf66" text-anchor="start" font-family="Helvetica" font-weight="bold">FETAL-GAUGE</text>
+<text x="56" y="590" font-size="20" fill="#ffffff" text-anchor="start" font-family="Helvetica" font-weight="normal">benchmark for vision-language models in fetal</text>
+<text x="56" y="618" font-size="20" fill="#cccccc" text-anchor="start" font-family="Helvetica" font-weight="normal">Hussain Alasmawi, Numan Saeed, Mohammad Yaqub</text>
+<rect x="680" y="530" width="560" height="100" rx="10" fill="#333344" stroke="#9775fa" stroke-width="2.5" />
+<text x="696" y="562" font-size="24" fill="#9775fa" text-anchor="start" font-family="Helvetica" font-weight="bold">AFAA workshop framing</text>
+<text x="696" y="590" font-size="20" fill="#ffffff" text-anchor="start" font-family="Helvetica" font-weight="normal">safety from pixels to actions</text>
+<text x="696" y="618" font-size="20" fill="#cccccc" text-anchor="start" font-family="Helvetica" font-weight="normal">Isabella Albuquerque</text>
+</svg>

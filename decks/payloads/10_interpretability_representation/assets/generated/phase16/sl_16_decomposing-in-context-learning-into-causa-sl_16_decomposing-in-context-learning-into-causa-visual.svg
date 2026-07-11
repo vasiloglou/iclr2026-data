@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="1280" height="720" viewBox="0 0 1280 720">
+<defs>
+<marker markerWidth="10" markerHeight="10" viewBox="-1 -5 10 10" orient="auto" id="d0">
+<path d="M0,-4 L8,0 L0,4" fill="#a8d8ea" />
+</marker>
+</defs>
+<rect x="0" y="0" width="1280" height="720" fill="#1a1a2e" />
+<text x="50" y="48" font-size="30" fill="#ffffff" font-weight="bold">Decomposing in-context learning into causal head roles</text>
+<text x="50" y="86" font-size="22" fill="#ffd43b">TR heads -&gt; task subspace alignment</text>
+<text x="50" y="116" font-size="22" fill="#ffd43b">TL heads -&gt; rotation toward correct label</text>
+<text x="50" y="146" font-size="22" fill="#ffd43b">Denoising heads -&gt; task-oriented information removal</text>
+<use xlink:href="#d0" />
+<rect x="40" y="210" width="220" height="80" rx="10" fill="#2a2a4a" stroke="#a8d8ea" stroke-width="3" />
+<text x="150.0" y="238.0" font-size="26" fill="#ffffff" text-anchor="middle" font-weight="bold">In-context</text>
+<text x="150.0" y="268.0" font-size="20" fill="#a8d8ea" text-anchor="middle">examples</text>
+<rect x="40" y="330" width="220" height="80" rx="10" fill="#2a2a4a" stroke="#a8d8ea" stroke-width="3" />
+<text x="150.0" y="358.0" font-size="26" fill="#ffffff" text-anchor="middle" font-weight="bold">Entangled</text>
+<text x="150.0" y="388.0" font-size="20" fill="#a8d8ea" text-anchor="middle">hidden state</text>
+<rect x="330" y="270" width="250" height="100" rx="10" fill="#2a2a4a" stroke="#9775fa" stroke-width="3" />
+<text x="455.0" y="308.0" font-size="26" fill="#ffffff" text-anchor="middle" font-weight="bold">Task Subspace</text>
+<text x="455.0" y="338.0" font-size="20" fill="#a8d8ea" text-anchor="middle">Logit Attribution</text>
+<rect x="660" y="150" width="300" height="78" rx="10" fill="#2a2a4a" stroke="#51cf66" stroke-width="3" />
+<text x="810.0" y="177.0" font-size="26" fill="#ffffff" text-anchor="middle" font-weight="bold">TR heads</text>
+<text x="810.0" y="207.0" font-size="20" fill="#a8d8ea" text-anchor="middle">task subspace alignment</text>
+<rect x="660" y="280" width="300" height="78" rx="10" fill="#2a2a4a" stroke="#4ecdc4" stroke-width="3" />
+<text x="810.0" y="307.0" font-size="26" fill="#ffffff" text-anchor="middle" font-weight="bold">TL heads</text>
+<text x="810.0" y="337.0" font-size="20" fill="#a8d8ea" text-anchor="middle">label rotation</text>
+<rect x="660" y="410" width="300" height="78" rx="10" fill="#2a2a4a" stroke="#ff6b6b" stroke-width="3" />
+<text x="810.0" y="437.0" font-size="26" fill="#ffffff" text-anchor="middle" font-weight="bold">Denoising heads</text>
+<text x="810.0" y="467.0" font-size="20" fill="#a8d8ea" text-anchor="middle">information removal</text>
+<rect x="1030" y="280" width="210" height="80" rx="10" fill="#2a2a4a" stroke="#ffd43b" stroke-width="3" />
+<text x="1135.0" y="308.0" font-size="26" fill="#ffffff" text-anchor="middle" font-weight="bold">Predicted</text>
+<text x="1135.0" y="338.0" font-size="20" fill="#a8d8ea" text-anchor="middle">label</text>
+<path d="M260,250 L330,300" stroke="#a8d8ea" stroke-width="2.5" />
+<path d="M260,370 L330,340" stroke="#a8d8ea" stroke-width="2.5" />
+<path d="M580,300 L660,200" stroke="#a8d8ea" stroke-width="2.5" />
+<path d="M580,320 L660,319" stroke="#a8d8ea" stroke-width="2.5" />
+<path d="M580,340 L660,440" stroke="#a8d8ea" stroke-width="2.5" />
+<path d="M960,200 L1030,300" stroke="#a8d8ea" stroke-width="2.5" />
+<path d="M960,319 L1030,320" stroke="#a8d8ea" stroke-width="2.5" />
+<path d="M960,440 L1030,340" stroke="#a8d8ea" stroke-width="2.5" />
+<text x="810" y="522" font-size="20" fill="#ff6b6b" text-anchor="middle">ablation degrades ICL accuracy</text>
+<rect x="40" y="540" width="560" height="96" rx="8" fill="#16213e" stroke="#9775fa" stroke-width="2" />
+<text x="56" y="568" font-size="20" fill="#ffffff" font-weight="bold">Localizing Task Recognition and Task Learning</text>
+<text x="56" y="592" font-size="20" fill="#ffffff" font-weight="bold">in In-Context Learning</text>
+<text x="56" y="620" font-size="20" fill="#a8d8ea">Haolin Yang, Hakaze Cho, Naoya Inoue</text>
+<rect x="660" y="540" width="580" height="96" rx="8" fill="#16213e" stroke="#4ecdc4" stroke-width="2" />
+<text x="676" y="568" font-size="20" fill="#ffffff" font-weight="bold">Mechanism of Task-oriented Information</text>
+<text x="676" y="592" font-size="20" fill="#ffffff" font-weight="bold">Removal in In-context Learning</text>
+<text x="676" y="620" font-size="20" fill="#a8d8ea">Hakaze Cho, Haolin Yang, Gouki Minegishi et al.</text>
+</svg>

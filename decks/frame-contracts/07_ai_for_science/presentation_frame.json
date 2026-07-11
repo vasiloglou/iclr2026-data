@@ -1,0 +1,52 @@
+{
+  "analysis_evidence": {
+    "broad_evidence_threads": [
+      "AI for science as domain-grounded workflow infrastructure",
+      "biomolecular design and validation bottlenecks",
+      "physics, PDE, materials, and Earth-system deployment constraints",
+      "scientific-agent reliability and benchmark pressure",
+      "safety, dual-use, and domain-specific evaluation"
+    ],
+    "source_lines": [
+      "analysis/07_ai_for_science.md executive summary",
+      "analysis/07_ai_for_science.md key findings",
+      "analysis/07_ai_for_science.md detailed analysis"
+    ],
+    "specialist_terms_deferred_from_opening": [
+      "force-field embeddings",
+      "BioEmu-CV",
+      "conditional flow matching for nowcasting",
+      "Hamiltonian prediction",
+      "single-cell perturbation modeling"
+    ]
+  },
+  "audience_subtitle": "Reliability-constrained scientific infrastructure",
+  "audience_title": "AI for science after demo benchmarks",
+  "field_thesis": "The ICLR 2026 AI-for-science evidence shows a field moving from isolated predictors toward reliability-constrained scientific infrastructure: domain-grounded workflows where models, priors, benchmarks, agents, and feedback loops must survive physical, biological, and operational validation.",
+  "general_questions": [
+    "What changed when AI-for-science systems moved from prediction demos toward scientific workflows?",
+    "Where do plausible scientific generations fail under wet-lab, physical, or operational validation?",
+    "Which constraints now matter most: geometry, uncertainty, priors, benchmarks, agents, or feedback loops?",
+    "How should scientific utility be evaluated when proxy metrics can mislead?"
+  ],
+  "opening_anchor_policy": {
+    "preferred_opening_evidence": [
+      "analysis executive summary",
+      "field-level validation and benchmark findings",
+      "SBDD experimental stress-test evidence",
+      "Earth/weather and physics deployment warnings",
+      "scientific-agent reliability findings"
+    ],
+    "rules": [
+      "Use the audience_title for the title slide and deck thesis.",
+      "Open with the field-level infrastructure transition before individual domains.",
+      "Introduce biology, materials, physics, and Earth-system examples as evidence of the same reliability problem.",
+      "Defer method-local details until after the audience understands the validation bottleneck."
+    ]
+  },
+  "presentation_id": "07_ai_for_science",
+  "retrieval_title": "AI for science: biology, materials, physics, and Earth",
+  "schema_version": 1,
+  "source_analysis_path": "analysis/07_ai_for_science.md",
+  "topic_id": "07_ai_for_science"
+}

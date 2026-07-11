@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="1280" height="720" viewBox="0 0 1280 720">
+<defs>
+</defs>
+<rect x="0" y="0" width="1280" height="720" fill="#1a1a2e" />
+<text x="40" y="48" font-size="30" fill="#ffffff" font-weight="bold">Flow matching vs diffusion nowcasting</text>
+<text x="40" y="86" font-size="22" fill="#ffd43b">Conditional flow matching -&gt; 1-10 steps</text>
+<text x="40" y="116" font-size="22" fill="#ffd43b">Diffusion baseline -&gt; 50-100 steps</text>
+<text x="40" y="146" font-size="22" fill="#ffd43b">Conditional flow matching -&gt; improved extreme-event skill</text>
+<rect x="40" y="210" width="230" height="110" rx="12" fill="#16213e" stroke="#a8d8ea" stroke-width="2" />
+<text x="58" y="258" font-size="24" fill="#a8d8ea" font-weight="bold">Radar input sequence</text>
+<text x="58" y="294" font-size="20" fill="#e0e0e0">Step-count axis</text>
+<rect x="360" y="175" width="270" height="90" rx="12" fill="#16213e" stroke="#51cf66" stroke-width="3" />
+<text x="378" y="215" font-size="26" fill="#51cf66" font-weight="bold">Conditional flow</text>
+<text x="378" y="247" font-size="26" fill="#51cf66" font-weight="bold">matching</text>
+<rect x="360" y="305" width="270" height="80" rx="12" fill="#16213e" stroke="#ff6b6b" stroke-width="3" />
+<text x="378" y="355" font-size="26" fill="#ff6b6b" font-weight="bold">Diffusion baseline</text>
+<path d="M270,240 L360,220.0" stroke="#51cf66" stroke-width="3" />
+<path d="M360,220.0 L352.6681398776479,225.2195619688115 L351.14755929060794,218.37694932713165 Z" fill="#51cf66" />
+<path d="M270,290 L360,345.0" stroke="#ff6b6b" stroke-width="3" />
+<path d="M360,345.0 L351.09911869068173,343.66796699837107 L354.7542382596929,337.6868622490801 Z" fill="#ff6b6b" />
+<text x="700" y="175" font-size="22" fill="#ffffff" font-weight="bold">Sampling steps</text>
+<rect x="700" y="560" width="80" height="40" fill="#51cf66" />
+<text x="708" y="548" font-size="22" fill="#51cf66">1-10</text>
+<rect x="820" y="280" width="80" height="320" fill="#ff6b6b" />
+<text x="820" y="268" font-size="22" fill="#ff6b6b">50-100</text>
+<path d="M690,600 L930,600" stroke="#cccccc" stroke-width="2" />
+<text x="1000" y="175" font-size="22" fill="#ffffff" font-weight="bold">Extreme-event</text>
+<text x="1000" y="200" font-size="22" fill="#ffffff" font-weight="bold">skill metric</text>
+<rect x="1000" y="350" width="70" height="250" fill="#51cf66" />
+<text x="998" y="338" font-size="20" fill="#51cf66">higher</text>
+<rect x="1110" y="460" width="70" height="140" fill="#ff6b6b" />
+<text x="1110" y="448" font-size="20" fill="#ff6b6b">lower</text>
+<path d="M990,600 L1200,600" stroke="#cccccc" stroke-width="2" />
+<text x="996" y="240" font-size="22" fill="#4ecdc4">Nowcast output</text>
+<path d="M630,220.0 L686,580.0" stroke="#51cf66" stroke-width="3" />
+<path d="M686,580.0 L681.2627221519447,572.3476671145118 L688.1889543442139,571.2702532179366 Z" fill="#51cf66" />
+<path d="M630,345.0 L806,440.0" stroke="#ff6b6b" stroke-width="3" />
+<path d="M806,440.0 L797.0405455066089,439.1466681883032 L800.3700307150428,432.9783587495202 Z" fill="#ff6b6b" />
+<rect x="40" y="540" width="300" height="90" rx="10" fill="#2a2a4a" stroke="#9775fa" stroke-width="2" />
+<text x="56" y="575" font-size="24" fill="#9775fa" font-weight="bold">Flowcast</text>
+<text x="56" y="605" font-size="20" fill="#e0e0e0">Precipitation Nowcasting</text>
+<rect x="360" y="540" width="300" height="90" rx="10" fill="#2a2a4a" stroke="#4ecdc4" stroke-width="2" />
+<text x="376" y="575" font-size="24" fill="#4ecdc4" font-weight="bold">Physics-Constrained</text>
+<text x="376" y="605" font-size="20" fill="#e0e0e0">Fine-Tuning poster</text>
+</svg>

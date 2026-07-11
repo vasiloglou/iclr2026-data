@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="1280" height="720" viewBox="0 0 1280 720">
+<defs>
+<marker markerWidth="10" markerHeight="10" viewBox="-1 -5 10 10" orient="auto" id="ah">
+<path d="M0,-4 L8,0 L0,4" fill="#e0e0e0" />
+</marker>
+</defs>
+<rect x="0" y="0" width="1280" height="720" fill="#1a1a2e" />
+<use xlink:href="#ah" />
+<text x="640" y="42" font-size="28" fill="#ffd43b" text-anchor="middle" font-family="Helvetica" font-weight="bold">Latent descent verifies; acceleration cuts cost</text>
+<text x="640" y="80" font-size="22" fill="#a8d8ea" text-anchor="middle" font-family="Helvetica" font-weight="normal">Reward signal -&gt; gradient step</text>
+<text x="640" y="110" font-size="22" fill="#a8d8ea" text-anchor="middle" font-family="Helvetica" font-weight="normal">Gradient step -&gt; fewer model calls</text>
+<text x="640" y="140" font-size="22" fill="#a8d8ea" text-anchor="middle" font-family="Helvetica" font-weight="normal">Speculative + sparse KV -&gt; faster TTS</text>
+<rect x="60" y="200" width="250" height="70" rx="10" ry="10" fill="#16213e" stroke="#9775fa" stroke-width="2" />
+<text x="185" y="242" font-size="22" fill="#ffffff" text-anchor="middle" font-family="Helvetica" font-weight="normal">Likelihood signal</text>
+<rect x="60" y="300" width="250" height="70" rx="10" ry="10" fill="#16213e" stroke="#ff6b6b" stroke-width="2" />
+<text x="185" y="342" font-size="22" fill="#ffffff" text-anchor="middle" font-family="Helvetica" font-weight="normal">Reward/verifier signal</text>
+<rect x="60" y="400" width="250" height="70" rx="10" ry="10" fill="#16213e" stroke="#4ecdc4" stroke-width="2" />
+<text x="185" y="442" font-size="22" fill="#ffffff" text-anchor="middle" font-family="Helvetica" font-weight="normal">Token logit latent state</text>
+<rect x="400" y="300" width="250" height="90" rx="10" ry="10" fill="#2a2a4a" stroke="#ffd43b" stroke-width="2" />
+<text x="525" y="335" font-size="24" fill="#ffd43b" text-anchor="middle" font-family="Helvetica" font-weight="bold">Gradient descent step</text>
+<text x="525" y="368" font-size="20" fill="#51cf66" text-anchor="middle" font-family="Helvetica" font-weight="normal">+20% math accuracy</text>
+<rect x="760" y="200" width="250" height="70" rx="10" ry="10" fill="#2a2a4a" stroke="#51cf66" stroke-width="2" />
+<text x="885" y="242" font-size="22" fill="#51cf66" text-anchor="middle" font-family="Helvetica" font-weight="normal">Fewer model calls</text>
+<rect x="760" y="320" width="250" height="90" rx="10" ry="10" fill="#2a2a4a" stroke="#51cf66" stroke-width="2" />
+<text x="885" y="360" font-size="24" fill="#ffffff" text-anchor="middle" font-family="Helvetica" font-weight="bold">Verified answer</text>
+<rect x="700" y="460" width="250" height="60" rx="10" ry="10" fill="#16213e" stroke="#4ecdc4" stroke-width="2" />
+<text x="825" y="497" font-size="20" fill="#4ecdc4" text-anchor="middle" font-family="Helvetica" font-weight="normal">Speculative decoding</text>
+<rect x="700" y="530" width="250" height="60" rx="10" ry="10" fill="#16213e" stroke="#4ecdc4" stroke-width="2" />
+<text x="825" y="567" font-size="20" fill="#4ecdc4" text-anchor="middle" font-family="Helvetica" font-weight="normal">Sparse/KV-cache</text>
+<rect x="1000" y="495" width="250" height="90" rx="10" ry="10" fill="#2a2a4a" stroke="#4ecdc4" stroke-width="2" />
+<text x="1125" y="528" font-size="20" fill="#4ecdc4" text-anchor="middle" font-family="Helvetica" font-weight="normal">Asynchronous</text>
+<text x="1125" y="555" font-size="20" fill="#4ecdc4" text-anchor="middle" font-family="Helvetica" font-weight="normal">conformal prediction</text>
+<rect x="60" y="530" width="320" height="100" rx="10" ry="10" fill="#333344" stroke="#9775fa" stroke-width="2" />
+<text x="220" y="562" font-size="22" fill="#ffd43b" text-anchor="middle" font-family="Helvetica" font-weight="bold">grad-Reasoner</text>
+<text x="220" y="590" font-size="20" fill="#e0e0e0" text-anchor="middle" font-family="Helvetica" font-weight="normal">Peihao Wang, Ruisi Cai,</text>
+<text x="220" y="614" font-size="20" fill="#e0e0e0" text-anchor="middle" font-family="Helvetica" font-weight="normal">Zhen Wang et al.</text>
+<rect x="420" y="600" width="0" height="0" rx="10" ry="10" fill="#333344" stroke="#4ecdc4" stroke-width="2" />
+<rect x="1000" y="250" width="250" height="100" rx="10" ry="10" fill="#333344" stroke="#4ecdc4" stroke-width="2" />
+<text x="1125" y="282" font-size="22" fill="#ffd43b" text-anchor="middle" font-family="Helvetica" font-weight="bold">ATTS</text>
+<text x="1125" y="310" font-size="20" fill="#e0e0e0" text-anchor="middle" font-family="Helvetica" font-weight="normal">Yizhao Gao, Shuming Guo,</text>
+<text x="1125" y="334" font-size="20" fill="#e0e0e0" text-anchor="middle" font-family="Helvetica" font-weight="normal">Shijie Cao et al.</text>
+<rect x="400" y="440" width="250" height="100" rx="10" ry="10" fill="#333344" stroke="#ff6b6b" stroke-width="2" />
+<text x="525" y="472" font-size="22" fill="#ffd43b" text-anchor="middle" font-family="Helvetica" font-weight="bold">Optimal Aggregation</text>
+<text x="525" y="500" font-size="20" fill="#e0e0e0" text-anchor="middle" font-family="Helvetica" font-weight="normal">Peng Kuang, Yanli Wang,</text>
+<text x="525" y="524" font-size="20" fill="#e0e0e0" text-anchor="middle" font-family="Helvetica" font-weight="normal">Xiaoyu Han et al.</text>
+<path d="M310,235 L400,320" stroke="#e0e0e0" stroke-width="2" marker-end="#ah" />
+<path d="M310,335 L400,345" stroke="#e0e0e0" stroke-width="2" marker-end="#ah" />
+<path d="M310,435 L400,370" stroke="#e0e0e0" stroke-width="2" marker-end="#ah" />
+<path d="M650,320 L760,250" stroke="#e0e0e0" stroke-width="2" marker-end="#ah" />
+<path d="M650,360 L760,360" stroke="#e0e0e0" stroke-width="2" marker-end="#ah" />
+<path d="M950,490 L1000,540" stroke="#e0e0e0" stroke-width="2" marker-end="#ah" />
+<path d="M950,560 L1000,555" stroke="#e0e0e0" stroke-width="2" marker-end="#ah" />
+<path d="M1125,495 L980,400" stroke="#e0e0e0" stroke-width="2" marker-end="#ah" />
+</svg>

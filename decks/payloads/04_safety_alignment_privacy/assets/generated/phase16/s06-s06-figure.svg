@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="1280" height="720" viewBox="0 0 1280 720">
+<defs>
+</defs>
+<rect x="0" y="0" width="1280" height="720" fill="#1a1a2e" />
+<text x="40" y="50" font-size="24" fill="#ffffff" font-family="sans-serif" font-weight="bold">Universal and transferable adversarial images can bypass safety alignment</text>
+<path d="M40,70 L1240,70" stroke="#9775fa" stroke-width="2" />
+<rect x="40" y="110" width="340" height="200" rx="10" fill="#16213e" stroke="#4ecdc4" stroke-width="2" />
+<text x="60" y="140" font-size="18" fill="#4ecdc4" font-family="sans-serif" font-weight="bold">EVIDENCE BASE</text>
+<text x="60" y="175" font-size="19" fill="#ffffff" font-family="sans-serif" font-weight="bold">UltraBreak transferable jailbreaks</text>
+<text x="60" y="199" font-size="19" fill="#ffffff" font-family="sans-serif" font-weight="bold">transferable jailbreak</text>
+<text x="60" y="223" font-size="19" fill="#ffffff" font-family="sans-serif" font-weight="bold">framework</text>
+<text x="60" y="255" font-size="18" fill="#a8d8ea" font-family="sans-serif" font-weight="normal">Source VLM crafts one</text>
+<text x="60" y="276" font-size="18" fill="#a8d8ea" font-family="sans-serif" font-weight="normal">universal adversarial image</text>
+<rect x="470" y="110" width="340" height="200" rx="10" fill="#16213e" stroke="#ffd43b" stroke-width="2" />
+<text x="490" y="140" font-size="18" fill="#ffd43b" font-family="sans-serif" font-weight="bold">MECHANISM</text>
+<text x="490" y="175" font-size="18" fill="#ffffff" font-family="sans-serif" font-weight="bold">vision-language jailbreak</text>
+<text x="490" y="198" font-size="18" fill="#ffffff" font-family="sans-serif" font-weight="bold">transfer experiments</text>
+<text x="490" y="235" font-size="18" fill="#e0e0e0" font-family="sans-serif" font-weight="normal">UltraBreak evidence</text>
+<text x="490" y="256" font-size="18" fill="#e0e0e0" font-family="sans-serif" font-weight="normal">poster evidence:</text>
+<text x="490" y="277" font-size="18" fill="#e0e0e0" font-family="sans-serif" font-weight="normal">universal and transferable</text>
+<rect x="900" y="110" width="340" height="200" rx="10" fill="#16213e" stroke="#ff6b6b" stroke-width="2" />
+<text x="920" y="140" font-size="18" fill="#ff6b6b" font-family="sans-serif" font-weight="bold">IMPLICATION</text>
+<text x="920" y="180" font-size="18" fill="#ffffff" font-family="sans-serif" font-weight="bold">Bypass safety alignment</text>
+<text x="920" y="203" font-size="18" fill="#ffffff" font-family="sans-serif" font-weight="bold">across target models</text>
+<text x="920" y="250" font-size="18" fill="#a8d8ea" font-family="sans-serif" font-weight="normal">Transfers without</text>
+<text x="920" y="271" font-size="18" fill="#a8d8ea" font-family="sans-serif" font-weight="normal">per-model retuning</text>
+<path d="M380,210 L456,210" stroke="#51cf66" stroke-width="4" />
+<path d="M456,201 L470,210 L456,219 Z" fill="#51cf66" />
+<path d="M810,210 L886,210" stroke="#51cf66" stroke-width="4" />
+<path d="M886,201 L900,210 L886,219 Z" fill="#51cf66" />
+<rect x="40" y="340" width="1200" height="40" rx="8" fill="#2a2a4a" stroke="#9775fa" stroke-width="1" />
+<text x="60" y="366" font-size="19" fill="#ffd43b" font-family="sans-serif" font-weight="bold">evidence guides controls</text>
+<circle cx="200" cy="480" r="38" fill="#9775fa" stroke="#ffffff" stroke-width="2" />
+<text x="174" y="476" font-size="18" fill="#ffffff" font-family="sans-serif">Source</text>
+<text x="182" y="494" font-size="18" fill="#ffffff" font-family="sans-serif">VLM</text>
+<path d="M238,480 L554,420" stroke="#ff6b6b" stroke-width="2" />
+<path d="M554,414 L566,420 L554,426 Z" fill="#ff6b6b" />
+<rect x="568" y="402" width="130" height="36" rx="6" fill="#333344" stroke="#4ecdc4" stroke-width="1" />
+<text x="584" y="425" font-size="18" fill="#a8d8ea" font-family="sans-serif">Target A</text>
+<path d="M238,480 L554,480" stroke="#ff6b6b" stroke-width="2" />
+<path d="M554,474 L566,480 L554,486 Z" fill="#ff6b6b" />
+<rect x="568" y="462" width="130" height="36" rx="6" fill="#333344" stroke="#4ecdc4" stroke-width="1" />
+<text x="584" y="485" font-size="18" fill="#a8d8ea" font-family="sans-serif">Target B</text>
+<path d="M238,480 L554,540" stroke="#ff6b6b" stroke-width="2" />
+<path d="M554,534 L566,540 L554,546 Z" fill="#ff6b6b" />
+<rect x="568" y="522" width="130" height="36" rx="6" fill="#333344" stroke="#4ecdc4" stroke-width="1" />
+<text x="584" y="545" font-size="18" fill="#a8d8ea" font-family="sans-serif">Target C</text>
+<path d="M238,480 L554,600" stroke="#ff6b6b" stroke-width="2" />
+<path d="M554,594 L566,600 L554,606 Z" fill="#ff6b6b" />
+<rect x="568" y="582" width="130" height="36" rx="6" fill="#333344" stroke="#4ecdc4" stroke-width="1" />
+<text x="584" y="605" font-size="18" fill="#a8d8ea" font-family="sans-serif">Target D</text>
+<text x="130" y="600" font-size="18" fill="#51cf66" font-family="sans-serif" font-weight="bold">one universal image transfers</text>
+<rect x="740" y="410" width="500" height="230" rx="10" fill="#2a2a4a" stroke="#a8d8ea" stroke-width="2" />
+<text x="760" y="438" font-size="18" fill="#a8d8ea" font-family="sans-serif" font-weight="bold">Evidence authors</text>
+<text x="760" y="461" font-size="18" fill="#a8d8ea" font-family="sans-serif" font-weight="bold">Kaiyuan Cui et al.</text>
+</svg>

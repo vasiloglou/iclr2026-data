@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="1280" height="720" viewBox="0 0 1280 720">
+<defs>
+</defs>
+<rect x="0" y="0" width="1280" height="720" fill="#1a1a2e" />
+<text x="40" y="46" font-size="28" fill="#ffd43b" text-anchor="start" font-family="Helvetica" font-weight="bold">Generative policies: expressiveness vs inference latency</text>
+<text x="40" y="80" font-size="21" fill="#a8d8ea" text-anchor="start" font-family="Helvetica" font-weight="normal">Block-wise Adaptive Caching -&gt; reduced inference latency</text>
+<text x="40" y="108" font-size="21" fill="#a8d8ea" text-anchor="start" font-family="Helvetica" font-weight="normal">Denoising steps -&gt; control-loop budget pressure</text>
+<text x="40" y="136" font-size="21" fill="#a8d8ea" text-anchor="start" font-family="Helvetica" font-weight="normal">Caching -&gt; deployable generative policy</text>
+<path d="M360,600 L1100,600" stroke="#cccccc" stroke-width="2" />
+<path d="M360,600 L360,220" stroke="#cccccc" stroke-width="2" />
+<text x="1100" y="630" font-size="21" fill="#e0e0e0" text-anchor="end" font-family="Helvetica" font-weight="normal">Inference latency</text>
+<text x="346" y="210" font-size="21" fill="#e0e0e0" text-anchor="start" font-family="Helvetica" font-weight="normal">Expressiveness</text>
+<rect x="40" y="200" width="290" height="70" rx="10" fill="#16213e" stroke="#9775fa" stroke-width="2" />
+<text x="56" y="232" font-size="22" fill="#ffffff" text-anchor="start" font-family="Helvetica" font-weight="normal">Multimodal action distribution</text>
+<text x="56" y="258" font-size="20" fill="#9775fa" text-anchor="start" font-family="Helvetica" font-weight="normal">drives expressiveness</text>
+<rect x="40" y="300" width="290" height="70" rx="10" fill="#16213e" stroke="#ff6b6b" stroke-width="2" />
+<text x="56" y="332" font-size="22" fill="#ffffff" text-anchor="start" font-family="Helvetica" font-weight="normal">Denoising steps</text>
+<text x="56" y="358" font-size="20" fill="#ff6b6b" text-anchor="start" font-family="Helvetica" font-weight="normal">set control-loop budget</text>
+<rect x="40" y="400" width="290" height="70" rx="10" fill="#16213e" stroke="#4ecdc4" stroke-width="2" />
+<text x="56" y="432" font-size="22" fill="#ffffff" text-anchor="start" font-family="Helvetica" font-weight="normal">Control-loop budget</text>
+<text x="56" y="458" font-size="20" fill="#4ecdc4" text-anchor="start" font-family="Helvetica" font-weight="normal">latency ceiling</text>
+<circle cx="560" cy="250" r="11" fill="#ff6b6b" stroke="#ffffff" stroke-width="2" />
+<text x="578" y="248" font-size="22" fill="#ffffff" text-anchor="start" font-family="Helvetica" font-weight="normal">Diffusion policy</text>
+<text x="578" y="272" font-size="20" fill="#ff6b6b" text-anchor="start" font-family="Helvetica" font-weight="normal">high expressiveness</text>
+<circle cx="530" cy="360" r="11" fill="#ffd43b" stroke="#ffffff" stroke-width="2" />
+<text x="548" y="358" font-size="22" fill="#ffffff" text-anchor="start" font-family="Helvetica" font-weight="normal">Flow-matching policy</text>
+<text x="548" y="382" font-size="20" fill="#ffd43b" text-anchor="start" font-family="Helvetica" font-weight="normal">fewer steps</text>
+<circle cx="800" cy="290" r="11" fill="#51cf66" stroke="#ffffff" stroke-width="2" />
+<text x="818" y="288" font-size="22" fill="#ffffff" text-anchor="start" font-family="Helvetica" font-weight="normal">Block-wise Adaptive Caching</text>
+<text x="818" y="312" font-size="20" fill="#51cf66" text-anchor="start" font-family="Helvetica" font-weight="normal">shifts toward deployable</text>
+<path d="M560,290 L800,300" stroke="#51cf66" stroke-width="3" />
+<path d="M800,300 L792.1015415327546,304.3144355182573" stroke="#51cf66" stroke-width="3" />
+<path d="M800,300 L792.4878323851132,295.04345506165384" stroke="#51cf66" stroke-width="3" />
+<text x="600" y="330" font-size="20" fill="#51cf66" text-anchor="start" font-family="Helvetica" font-weight="normal">caching reduces latency</text>
+<rect x="360" y="440" width="200" height="150" rx="8" fill="none" stroke="#51cf66" stroke-width="2" stroke-dasharray="6,5" />
+<text x="372" y="468" font-size="20" fill="#51cf66" text-anchor="start" font-family="Helvetica" font-weight="normal">Deployable region</text>
+<rect x="1050" y="200" width="200" height="60" rx="10" fill="#16213e" stroke="#a8d8ea" stroke-width="2" />
+<text x="1066" y="236" font-size="22" fill="#a8d8ea" text-anchor="start" font-family="Helvetica" font-weight="normal">Stability</text>
+<rect x="1050" y="280" width="200" height="60" rx="10" fill="#16213e" stroke="#a8d8ea" stroke-width="2" />
+<text x="1066" y="316" font-size="22" fill="#a8d8ea" text-anchor="start" font-family="Helvetica" font-weight="normal">Composability</text>
+<rect x="40" y="530" width="560" height="100" rx="10" fill="#2a2a4a" stroke="#51cf66" stroke-width="2" />
+<text x="56" y="562" font-size="24" fill="#51cf66" text-anchor="start" font-family="Helvetica" font-weight="bold">Block-wise Adaptive Caching</text>
+<text x="56" y="592" font-size="20" fill="#e0e0e0" text-anchor="start" font-family="Helvetica" font-weight="normal">Dechen Gao, BOQI ZHAO, Andrew Lee et al.</text>
+<text x="56" y="618" font-size="20" fill="#cccccc" text-anchor="start" font-family="Helvetica" font-weight="normal">faster, more deployable generative policies</text>
+<rect x="640" y="530" width="560" height="100" rx="10" fill="#2a2a4a" stroke="#9775fa" stroke-width="2" />
+<text x="656" y="562" font-size="24" fill="#9775fa" text-anchor="start" font-family="Helvetica" font-weight="bold">ADM-v2</text>
+<text x="656" y="592" font-size="20" fill="#e0e0e0" text-anchor="start" font-family="Helvetica" font-weight="normal">Haoxin Lin, Siyuan Xiao, Yi-Chen Li et al.</text>
+<text x="656" y="618" font-size="20" fill="#cccccc" text-anchor="start" font-family="Helvetica" font-weight="normal">offline RL constraints and expressiveness</text>
+<path d="M330,235 L545,250" stroke="#9775fa" stroke-width="3" />
+<path d="M545,250 L536.9838000392973,254.09152027857985" stroke="#9775fa" stroke-width="3" />
+<path d="M545,250 L537.6296040388486,244.83499628501173" stroke="#9775fa" stroke-width="3" />
+<path d="M330,335 L515,358" stroke="#ff6b6b" stroke-width="3" />
+<path d="M515,358 L506.77452192982315,361.652603252071" stroke="#ff6b6b" stroke-width="3" />
+<path d="M515,358 L507.91931704616576,352.4444686206195" stroke="#ff6b6b" stroke-width="3" />
+</svg>

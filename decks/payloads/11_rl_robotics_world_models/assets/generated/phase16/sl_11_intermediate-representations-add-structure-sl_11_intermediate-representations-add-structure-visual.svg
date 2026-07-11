@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="1280" height="720" viewBox="0 0 1280 720">
+<defs>
+<marker markerWidth="10" markerHeight="10" viewBox="-1 -5 10 10" orient="auto" id="d0">
+<path d="M0,-4 L8,0 L0,4 Z" fill="#ffd43b" />
+</marker>
+</defs>
+<rect x="0" y="0" width="1280" height="720" fill="#1a1a2e" />
+<text x="640" y="44" font-size="30" fill="#ffffff" font-weight="bold" text-anchor="middle" dominant-baseline="central">RoboInter planner-executor stack</text>
+<text x="640" y="80" font-size="22" fill="#a8d8ea" text-anchor="middle" dominant-baseline="central">Intermediate representations -&gt; planner module</text>
+<text x="640" y="110" font-size="22" fill="#a8d8ea" text-anchor="middle" dominant-baseline="central">Planner module -&gt; executor module</text>
+<text x="640" y="140" font-size="22" fill="#a8d8ea" text-anchor="middle" dominant-baseline="central">Explicit intermediate modeling -&gt; cross-disturbance stability</text>
+<use xlink:href="#d0" />
+<rect x="380.48" y="175" width="519.04" height="56.0" rx="12" fill="#a8d8ea" stroke="#ffffff" stroke-width="2" />
+<text x="640" y="212.2" font-size="24" fill="#1a1a2e" font-weight="bold" text-anchor="middle" dominant-baseline="central">Intermediate representation suite</text>
+<rect x="162.32" y="290" width="355.36" height="56.0" rx="12" fill="#4ecdc4" stroke="#ffffff" stroke-width="2" />
+<text x="340" y="327.2" font-size="24" fill="#1a1a2e" font-weight="bold" text-anchor="middle" dominant-baseline="central">Embodied VQA grounding</text>
+<rect x="737.6800000000001" y="290" width="444.64" height="56.0" rx="12" fill="#9775fa" stroke="#ffffff" stroke-width="2" />
+<text x="960" y="327.2" font-size="24" fill="#1a1a2e" font-weight="bold" text-anchor="middle" dominant-baseline="central">Manipulation episodes corpus</text>
+<rect x="521.84" y="320" width="236.32" height="56.0" rx="12" fill="#ffd43b" stroke="#ffffff" stroke-width="2" />
+<text x="640" y="357.2" font-size="24" fill="#1a1a2e" font-weight="bold" text-anchor="middle" dominant-baseline="central">Planner module</text>
+<rect x="514.4" y="440" width="251.2" height="56.0" rx="12" fill="#51cf66" stroke="#ffffff" stroke-width="2" />
+<text x="640" y="477.2" font-size="24" fill="#1a1a2e" font-weight="bold" text-anchor="middle" dominant-baseline="central">Executor module</text>
+<rect x="536.72" y="545" width="206.56" height="56.0" rx="12" fill="#ff6b6b" stroke="#ffffff" stroke-width="2" />
+<text x="640" y="582.2" font-size="24" fill="#1a1a2e" font-weight="bold" text-anchor="middle" dominant-baseline="central">VLA backbone</text>
+<rect x="737.6800000000001" y="545" width="444.64" height="56.0" rx="12" fill="#4ecdc4" stroke="#ffffff" stroke-width="2" />
+<text x="960" y="582.2" font-size="24" fill="#1a1a2e" font-weight="bold" text-anchor="middle" dominant-baseline="central">Cross-disturbance evaluation</text>
+<path d="M640,231.0 L640,318" stroke="#ffd43b" stroke-width="3" marker-end="url(#d0)" />
+<path d="M640,376.0 L640,438" stroke="#ffd43b" stroke-width="3" marker-end="url(#d0)" />
+<path d="M640,496.0 L640,543" stroke="#51cf66" stroke-width="3" marker-end="url(#d0)" />
+<path d="M340,290 L380.48,203.0" stroke="#4ecdc4" stroke-width="3" marker-end="url(#d0)" />
+<path d="M960,290 L899.52,203.0" stroke="#9775fa" stroke-width="3" marker-end="url(#d0)" />
+<path d="M765.6,468.0 L737.6800000000001,573.0" stroke="#4ecdc4" stroke-width="3" marker-end="url(#d0)" />
+<rect x="70" y="175" width="250" height="90" rx="10" fill="#2a2a4a" stroke="#cccccc" stroke-width="2" />
+<text x="195" y="210" font-size="24" fill="#ffffff" font-weight="bold">RoboInter</text>
+<text x="195" y="240" font-size="20" fill="#e0e0e0">Intermediate Representation Suite</text>
+<rect x="960" y="175" width="250" height="90" rx="10" fill="#2a2a4a" stroke="#cccccc" stroke-width="2" />
+<text x="980" y="210" font-size="24" fill="#ffffff" font-weight="bold">DEMSET</text>
+<text x="980" y="240" font-size="20" fill="#e0e0e0">Action Space Design</text>
+</svg>

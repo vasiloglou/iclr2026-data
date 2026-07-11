@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="1280" height="720" viewBox="0 0 1280 720">
+<defs>
+<marker markerWidth="10" markerHeight="10" viewBox="-1 -5 10 10" orient="auto" id="ah">
+<path d="M-1,-4 L8,0 L-1,4 Z" fill="#ffd43b" />
+</marker>
+</defs>
+<rect x="0" y="0" width="1280" height="720" fill="#1a1a2e" />
+<use xlink:href="#ah" />
+<text x="60" y="56" font-size="30" fill="#ffffff" font-weight="bold">AI for science after demo benchmarks</text>
+<text x="60" y="96" font-size="22" fill="#a8d8ea">Lila and AI -&gt; AI for science after</text>
+<text x="60" y="126" font-size="22" fill="#a8d8ea">AstaBench: Rigorous Benchmarking -&gt; AI for science after</text>
+<rect x="60" y="200" width="430" height="110" rx="12" fill="#2a2a4a" stroke="#51cf66" stroke-width="3" />
+<text x="78" y="240" font-size="26" fill="#51cf66" font-weight="bold">Lila and AI Science Factories</text>
+<text x="78" y="272" font-size="20" fill="#e0e0e0">Discovery as verification;</text>
+<text x="78" y="296" font-size="20" fill="#e0e0e0">nature as the verifier</text>
+<rect x="60" y="360" width="430" height="150" rx="12" fill="#2a2a4a" stroke="#ff6b6b" stroke-width="3" />
+<text x="78" y="398" font-size="26" fill="#ff6b6b" font-weight="bold">AstaBench: Rigorous Benchmarking</text>
+<text x="78" y="430" font-size="20" fill="#e0e0e0">Yunze Wu, Dayuan Fu, Weiye Si,</text>
+<text x="78" y="454" font-size="20" fill="#e0e0e0">Zhen Huang, Mohan Jiang et al.</text>
+<text x="78" y="486" font-size="20" fill="#ffd43b">Realistic science remains hard</text>
+<rect x="540" y="280" width="200" height="150" rx="12" fill="#2a2a4a" stroke="#ffd43b" stroke-width="3" />
+<text x="562" y="330" font-size="28" fill="#ffd43b" font-weight="bold">AI for science</text>
+<text x="562" y="366" font-size="28" fill="#ffd43b" font-weight="bold">after demo</text>
+<text x="562" y="402" font-size="28" fill="#ffd43b" font-weight="bold">benchmarks</text>
+<rect x="820" y="200" width="420" height="110" rx="12" fill="#2a2a4a" stroke="#9775fa" stroke-width="3" />
+<text x="838" y="240" font-size="26" fill="#9775fa" font-weight="bold">Panel: Core Ingredients for</text>
+<text x="838" y="270" font-size="26" fill="#9775fa" font-weight="bold">Meaningful Biological</text>
+<text x="838" y="298" font-size="22" fill="#e0e0e0">Representations</text>
+<rect x="820" y="360" width="420" height="150" rx="12" fill="#2a2a4a" stroke="#4ecdc4" stroke-width="3" />
+<text x="838" y="398" font-size="26" fill="#4ecdc4" font-weight="bold">Genome-wide DNA Methylation</text>
+<text x="838" y="428" font-size="22" fill="#e0e0e0">Prediction (New Paradigm)</text>
+<text x="838" y="462" font-size="20" fill="#ffd43b">Temporal/interventional data;</text>
+<text x="838" y="486" font-size="20" fill="#ffd43b">clinical evaluation</text>
+<path d="M490,255 L540,320" stroke="#51cf66" stroke-width="3" marker-end="url(#ah)" />
+<path d="M490,420 L540,380" stroke="#ff6b6b" stroke-width="3" marker-end="url(#ah)" />
+<path d="M740,320 L820,260" stroke="#9775fa" stroke-width="3" marker-end="url(#ah)" />
+<path d="M740,380 L820,420" stroke="#4ecdc4" stroke-width="3" marker-end="url(#ah)" />
+</svg>

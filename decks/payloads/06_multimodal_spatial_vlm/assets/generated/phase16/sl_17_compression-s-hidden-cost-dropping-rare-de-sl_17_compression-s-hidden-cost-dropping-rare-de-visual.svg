@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="1280" height="720" viewBox="0 0 1280 720">
+<defs>
+<marker markerWidth="16.0" markerHeight="8.0" viewBox="-1 -0.5 2 1.0" orient="auto" id="d0">
+<path d="M-1,-0.5 L1,0 L-1,0.5 Z" fill="#ff6b6b" />
+</marker>
+<marker markerWidth="16.0" markerHeight="8.0" viewBox="-1 -0.5 2 1.0" orient="auto" id="d1">
+<path d="M-1,-0.5 L1,0 L-1,0.5 Z" fill="#51cf66" />
+</marker>
+<marker markerWidth="16.0" markerHeight="8.0" viewBox="-1 -0.5 2 1.0" orient="auto" id="d2">
+<path d="M-1,-0.5 L1,0 L-1,0.5 Z" fill="#ffd43b" />
+</marker>
+</defs>
+<rect x="0" y="0" width="1280" height="720" fill="#1a1a2e" />
+<text x="40" y="48" font-size="30" fill="#ffffff" font-weight="bold">Compression methods vs. cue retention</text>
+<text x="40" y="80" font-size="21" fill="#a8d8ea">Uniform sampling -&gt; drops rare decisive cue</text>
+<text x="40" y="108" font-size="21" fill="#a8d8ea">Query-aware pruning -&gt; preserves query-relevant cue</text>
+<text x="40" y="136" font-size="21" fill="#a8d8ea">Average accuracy metric -&gt; hides rare-cue failure</text>
+<use xlink:href="#d0" />
+<use xlink:href="#d1" />
+<use xlink:href="#d2" />
+<rect x="335.0" y="185" width="190" height="56" rx="8" fill="#2a2a4a" stroke="#4ecdc4" />
+<text x="430" y="209" font-size="20" fill="#e0e0e0" text-anchor="middle">Small</text>
+<text x="430" y="232" font-size="20" fill="#e0e0e0" text-anchor="middle">object cue</text>
+<rect x="545.0" y="185" width="190" height="56" rx="8" fill="#2a2a4a" stroke="#4ecdc4" />
+<text x="640" y="209" font-size="20" fill="#e0e0e0" text-anchor="middle">Brief</text>
+<text x="640" y="232" font-size="20" fill="#e0e0e0" text-anchor="middle">temporal event</text>
+<rect x="755.0" y="185" width="190" height="56" rx="8" fill="#2a2a4a" stroke="#4ecdc4" />
+<text x="850" y="209" font-size="20" fill="#e0e0e0" text-anchor="middle">Spatial</text>
+<text x="850" y="232" font-size="20" fill="#e0e0e0" text-anchor="middle">anchor frame</text>
+<rect x="965.0" y="185" width="190" height="56" rx="8" fill="#2a2a4a" stroke="#4ecdc4" />
+<text x="1060" y="209" font-size="20" fill="#e0e0e0" text-anchor="middle">Rare</text>
+<text x="1060" y="232" font-size="20" fill="#e0e0e0" text-anchor="middle">decisive cue</text>
+<rect x="30" y="270" width="320" height="88" rx="10" fill="#16213e" stroke="#ff6b6b" stroke-width="3" />
+<text x="46" y="302" font-size="24" fill="#ffffff" font-weight="bold">Uniform sampling</text>
+<circle cx="430" cy="314.0" r="22" fill="#2a2a4a" stroke="#ff6b6b" stroke-width="3" />
+<text x="430" y="323.0" font-size="28" fill="#ff6b6b" text-anchor="middle">x</text>
+<circle cx="640" cy="314.0" r="22" fill="#2a2a4a" stroke="#ff6b6b" stroke-width="3" />
+<text x="640" y="323.0" font-size="28" fill="#ff6b6b" text-anchor="middle">x</text>
+<circle cx="850" cy="314.0" r="22" fill="#2a2a4a" stroke="#ffd43b" stroke-width="3" />
+<text x="850" y="323.0" font-size="28" fill="#ffd43b" text-anchor="middle">~</text>
+<circle cx="1060" cy="314.0" r="22" fill="#2a2a4a" stroke="#ff6b6b" stroke-width="3" />
+<text x="1060" y="323.0" font-size="28" fill="#ff6b6b" text-anchor="middle">x</text>
+<rect x="30" y="390" width="320" height="88" rx="10" fill="#16213e" stroke="#51cf66" stroke-width="3" />
+<text x="46" y="422" font-size="24" fill="#ffffff" font-weight="bold">Query-aware pruning</text>
+<text x="46" y="448" font-size="22" fill="#51cf66">(FLoC)</text>
+<text x="46" y="470" font-size="20" fill="#cccccc">Zirui Zhu, Hailun Xu et al.</text>
+<circle cx="430" cy="434.0" r="22" fill="#2a2a4a" stroke="#51cf66" stroke-width="3" />
+<text x="430" y="443.0" font-size="28" fill="#51cf66" text-anchor="middle">+</text>
+<circle cx="640" cy="434.0" r="22" fill="#2a2a4a" stroke="#51cf66" stroke-width="3" />
+<text x="640" y="443.0" font-size="28" fill="#51cf66" text-anchor="middle">+</text>
+<circle cx="850" cy="434.0" r="22" fill="#2a2a4a" stroke="#51cf66" stroke-width="3" />
+<text x="850" y="443.0" font-size="28" fill="#51cf66" text-anchor="middle">+</text>
+<circle cx="1060" cy="434.0" r="22" fill="#2a2a4a" stroke="#ffd43b" stroke-width="3" />
+<text x="1060" y="443.0" font-size="28" fill="#ffd43b" text-anchor="middle">~</text>
+<rect x="30" y="510" width="320" height="88" rx="10" fill="#16213e" stroke="#9775fa" stroke-width="3" />
+<text x="46" y="542" font-size="24" fill="#ffffff" font-weight="bold">Hierarchical compression</text>
+<text x="46" y="568" font-size="22" fill="#9775fa">(FOCUS)</text>
+<text x="46" y="590" font-size="20" fill="#cccccc">Yang Ding, Xin Lai et al.</text>
+<circle cx="430" cy="554.0" r="22" fill="#2a2a4a" stroke="#ffd43b" stroke-width="3" />
+<text x="430" y="563.0" font-size="28" fill="#ffd43b" text-anchor="middle">~</text>
+<circle cx="640" cy="554.0" r="22" fill="#2a2a4a" stroke="#51cf66" stroke-width="3" />
+<text x="640" y="563.0" font-size="28" fill="#51cf66" text-anchor="middle">+</text>
+<circle cx="850" cy="554.0" r="22" fill="#2a2a4a" stroke="#51cf66" stroke-width="3" />
+<text x="850" y="563.0" font-size="28" fill="#51cf66" text-anchor="middle">+</text>
+<circle cx="1060" cy="554.0" r="22" fill="#2a2a4a" stroke="#ff6b6b" stroke-width="3" />
+<text x="1060" y="563.0" font-size="28" fill="#ff6b6b" text-anchor="middle">x</text>
+<rect x="30" y="600" width="700" height="40" rx="8" fill="#333344" stroke="#ffd43b" />
+<text x="46" y="627" font-size="20" fill="#ffd43b">Average accuracy metric  -  IV-Bench: Yuanxin Liu, Kun Ouyang et al.</text>
+<path d="M350,314.0 L959.0,314.0" stroke="#ff6b6b" stroke-width="2" marker-end="url(#d0)" fill="none" />
+<path d="M350,434.0 L329.0,434.0" stroke="#51cf66" stroke-width="2" marker-end="url(#d1)" fill="none" />
+<path d="M730,620.0 L1060.0,604" stroke="#ffd43b" stroke-width="2" marker-end="url(#d2)" fill="none" />
+<text x="760" y="627" font-size="20" fill="#e0e0e0">+ retained   ~ partial   x dropped</text>
+</svg>

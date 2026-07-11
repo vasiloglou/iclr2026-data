@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="1280" height="720" viewBox="0 0 1280 720">
+<defs>
+<marker markerWidth="9.5" markerHeight="9.5" viewBox="-0.5 -0.5 9.5 9.5" orient="auto" id="d0">
+<path d="M0,0 L8,4 L0,8 Z" fill="#ffd43b" />
+</marker>
+</defs>
+<rect x="0" y="0" width="1280" height="720" fill="#1a1a2e" />
+<use xlink:href="#d0" />
+<text x="40" y="48" font-size="28" fill="#ffd43b" font-weight="bold">Sequence to dynamics and large-complex structure</text>
+<text x="40" y="84" font-size="22" fill="#4ecdc4">ATOM -&gt; accelerated MD rollout</text>
+<text x="40" y="114" font-size="22" fill="#4ecdc4">HierAFold -&gt; reduced memory for large complexes</text>
+<text x="40" y="144" font-size="22" fill="#4ecdc4">Pairmixer -&gt; faster representation inference</text>
+<rect x="40" y="200" width="200" height="110" rx="10" fill="#2a2a4a" stroke="#9775fa" stroke-width="3" />
+<text x="140.0" y="234" font-size="26" fill="#ffffff" font-weight="bold" text-anchor="middle" dominant-baseline="central">Protein</text>
+<text x="140.0" y="260" font-size="20" fill="#a8d8ea" text-anchor="middle" dominant-baseline="central">foundation model</text>
+<rect x="290" y="200" width="230" height="110" rx="10" fill="#2a2a4a" stroke="#a8d8ea" stroke-width="3" />
+<text x="405.0" y="234" font-size="26" fill="#ffffff" font-weight="bold" text-anchor="middle" dominant-baseline="central">Learned collective</text>
+<text x="405.0" y="260" font-size="20" fill="#a8d8ea" text-anchor="middle" dominant-baseline="central">variables</text>
+<rect x="570" y="200" width="200" height="110" rx="10" fill="#2a2a4a" stroke="#ff6b6b" stroke-width="3" />
+<text x="670.0" y="234" font-size="26" fill="#ffffff" font-weight="bold" text-anchor="middle" dominant-baseline="central">ATOM neural</text>
+<text x="670.0" y="260" font-size="20" fill="#a8d8ea" text-anchor="middle" dominant-baseline="central">operator</text>
+<rect x="820" y="200" width="220" height="110" rx="10" fill="#2a2a4a" stroke="#51cf66" stroke-width="3" />
+<text x="930.0" y="234" font-size="26" fill="#ffffff" font-weight="bold" text-anchor="middle" dominant-baseline="central">MD trajectory</text>
+<text x="930.0" y="260" font-size="20" fill="#a8d8ea" text-anchor="middle" dominant-baseline="central">rollout</text>
+<rect x="290" y="410" width="250" height="110" rx="10" fill="#2a2a4a" stroke="#ffd43b" stroke-width="3" />
+<text x="415.0" y="444" font-size="26" fill="#ffffff" font-weight="bold" text-anchor="middle" dominant-baseline="central">HierAFold</text>
+<text x="415.0" y="470" font-size="20" fill="#a8d8ea" text-anchor="middle" dominant-baseline="central">hierarchical refinement</text>
+<rect x="570" y="410" width="200" height="110" rx="10" fill="#2a2a4a" stroke="#4ecdc4" stroke-width="3" />
+<text x="670.0" y="444" font-size="26" fill="#ffffff" font-weight="bold" text-anchor="middle" dominant-baseline="central">Pairmixer</text>
+<text x="670.0" y="470" font-size="20" fill="#a8d8ea" text-anchor="middle" dominant-baseline="central">attention</text>
+<rect x="820" y="410" width="220" height="110" rx="10" fill="#2a2a4a" stroke="#9775fa" stroke-width="3" />
+<text x="930.0" y="444" font-size="26" fill="#ffffff" font-weight="bold" text-anchor="middle" dominant-baseline="central">Large complex</text>
+<text x="930.0" y="470" font-size="20" fill="#a8d8ea" text-anchor="middle" dominant-baseline="central">structure</text>
+<path d="M240,255 L288,255" stroke="#ffd43b" stroke-width="3" marker-end="url(#d0)" />
+<path d="M520,255 L568,255" stroke="#ffd43b" stroke-width="3" marker-end="url(#d0)" />
+<path d="M770,255 L818,255" stroke="#ffd43b" stroke-width="3" marker-end="url(#d0)" />
+<path d="M540,465 L568,465" stroke="#ffd43b" stroke-width="3" marker-end="url(#d0)" />
+<path d="M770,465 L818,465" stroke="#ffd43b" stroke-width="3" marker-end="url(#d0)" />
+<path d="M140,310 L140,465" stroke="#ffd43b" stroke-width="3" />
+<path d="M140,465 L288,465" stroke="#ffd43b" stroke-width="3" marker-end="url(#d0)" />
+<rect x="1060" y="200" width="200" height="150" rx="10" fill="#16213e" stroke="#ff6b6b" stroke-width="3" />
+<text x="1160" y="232" font-size="22" fill="#ff6b6b" font-weight="bold" text-anchor="middle" dominant-baseline="central">ATOM</text>
+<text x="1160" y="264" font-size="20" fill="#e0e0e0" text-anchor="middle" dominant-baseline="central">Pretrained neural</text>
+<text x="1160" y="290" font-size="20" fill="#e0e0e0" text-anchor="middle" dominant-baseline="central">operator for MD</text>
+<text x="1160" y="316" font-size="20" fill="#e0e0e0" text-anchor="middle" dominant-baseline="central">Shoghi, Liu, Shen</text>
+<rect x="1060" y="410" width="200" height="150" rx="10" fill="#16213e" stroke="#ffd43b" stroke-width="3" />
+<text x="1160" y="442" font-size="22" fill="#ffd43b" font-weight="bold" text-anchor="middle" dominant-baseline="central">Subunit-Guided</text>
+<text x="1160" y="472" font-size="20" fill="#e0e0e0" text-anchor="middle" dominant-baseline="central">Large complex</text>
+<text x="1160" y="496" font-size="20" fill="#e0e0e0" text-anchor="middle" dominant-baseline="central">prediction</text>
+<text x="1160" y="520" font-size="20" fill="#e0e0e0" text-anchor="middle" dominant-baseline="central">Ouyang-Zhang,</text>
+<text x="1160" y="544" font-size="20" fill="#e0e0e0" text-anchor="middle" dominant-baseline="central">Murugan, Diaz</text>
+</svg>

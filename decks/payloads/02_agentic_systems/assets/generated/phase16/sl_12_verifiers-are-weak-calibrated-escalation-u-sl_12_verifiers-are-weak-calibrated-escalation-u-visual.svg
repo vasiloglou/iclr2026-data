@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="1280" height="720" viewBox="0 0 1280 720">
+<defs>
+<marker markerWidth="16.0" markerHeight="8.0" viewBox="-1 -0.5 2 1.0" orient="auto" id="d0">
+<path d="M-1,-0.5 L1,0 L-1,0.5 Z" fill="#ffd43b" />
+</marker>
+</defs>
+<rect x="0" y="0" width="1280" height="720" fill="#1a1a2e" />
+<text x="40" y="46" font-size="30" fill="#ffffff" font-weight="bold">Calibrated escalation under error budgets</text>
+<text x="40" y="86" font-size="22" fill="#a8d8ea">Weak verifier -&gt; accept/reject when confident</text>
+<text x="40" y="116" font-size="22" fill="#a8d8ea">Uncertain band -&gt; strong verifier</text>
+<text x="40" y="146" font-size="22" fill="#a8d8ea">Strong-verifier calls -&gt; minimized under error constraints</text>
+<use xlink:href="#d0" />
+<rect x="60" y="240" width="348.0" height="90" fill="#ff6b6b" rx="8" />
+<rect x="408.0" y="240" width="464.0" height="90" fill="#ffd43b" rx="8" />
+<rect x="872.0" y="240" width="348.0" height="90" fill="#51cf66" rx="8" />
+<text x="234.0" y="292" font-size="26" fill="#1a1a2e" font-weight="bold" text-anchor="middle">Reject region</text>
+<text x="640.0" y="292" font-size="26" fill="#1a1a2e" font-weight="bold" text-anchor="middle">Escalation band</text>
+<text x="1046.0" y="292" font-size="26" fill="#1a1a2e" font-weight="bold" text-anchor="middle">Accept region</text>
+<path d="M408.0,230 L408.0,340" stroke="#ffffff" stroke-width="2" />
+<path d="M872.0,230 L872.0,340" stroke="#ffffff" stroke-width="2" />
+<text x="408.0" y="222" font-size="20" fill="#e0e0e0" text-anchor="middle">Confidence threshold (low)</text>
+<text x="872.0" y="222" font-size="20" fill="#e0e0e0" text-anchor="middle">Confidence threshold (high)</text>
+<rect x="60" y="380" width="237.56" height="59.0" rx="12" fill="#2a2a4a" stroke="#4ecdc4" stroke-width="2" />
+<text x="178.78" y="420" font-size="26" fill="#ffffff" text-anchor="middle" font-weight="bold">Weak verifier</text>
+<rect x="505.1" y="470" width="269.8" height="59.0" rx="12" fill="#2a2a4a" stroke="#9775fa" stroke-width="2" />
+<text x="640.0" y="510" font-size="26" fill="#ffffff" text-anchor="middle" font-weight="bold">Strong verifier</text>
+<rect x="885.72" y="470" width="334.28" height="59.0" rx="12" fill="#16213e" stroke="#ffd43b" stroke-width="2" />
+<text x="1052.8600000000001" y="510" font-size="26" fill="#ffd43b" text-anchor="middle" font-weight="bold">Cost / error budget</text>
+<path d="M178.78,380 L178.78,332" stroke="#4ecdc4" stroke-width="3" marker-end="url(#d0)" />
+<path d="M640.0,332 L640.0,468" stroke="#9775fa" stroke-width="3" marker-end="url(#d0)" />
+<path d="M774.9000000000001,499.5 L883.72,499.5" stroke="#ffd43b" stroke-width="3" marker-end="url(#d0)" />
+<rect x="60" y="580" width="560" height="60" rx="10" fill="#333344" stroke="#4ecdc4" stroke-width="2" />
+<text x="76" y="606" font-size="20" fill="#ffffff">Reliable Agentic Systems with Weak Verifiers</text>
+<text x="76" y="630" font-size="20" fill="#a8d8ea">invited talk</text>
+<rect x="660" y="580" width="560" height="60" rx="10" fill="#333344" stroke="#9775fa" stroke-width="2" />
+<text x="676" y="606" font-size="20" fill="#ffffff">Web Arbiter / WebPRM Bench poster</text>
+<text x="676" y="630" font-size="20" fill="#a8d8ea">+9.1 vs GPT-5, +31 vs prior web PRMs</text>
+</svg>

@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="1280" height="720" viewBox="0 0 1280 720">
+<defs>
+</defs>
+<rect x="0" y="0" width="1280" height="720" fill="#1a1a2e" />
+<text x="40" y="44" font-size="24" fill="#ffffff" font-family="sans-serif" font-weight="bold">Two-level routing: cascade across models, plus inner MoE rewired at test time</text>
+<text x="40" y="78" font-size="21" fill="#ffd43b" font-family="sans-serif">Cascadia cascade router -&gt; Deployment / serving plan</text>
+<text x="40" y="108" font-size="21" fill="#ffd43b" font-family="sans-serif">Cascadia cascade router -&gt; Small vs large model tier</text>
+<text x="40" y="138" font-size="21" fill="#ffd43b" font-family="sans-serif">MoE router biases -&gt; Test-time backprop over sequence blocks</text>
+<rect x="40" y="200" width="218.96" height="53.0" rx="10" fill="#a8d8ea" stroke="#ffffff" stroke-width="2" />
+<text x="54" y="242" font-size="22" fill="#1a1a2e" font-family="sans-serif" font-weight="bold">Request stream</text>
+<rect x="300" y="185" width="382.64" height="119.0" rx="10" fill="#4ecdc4" stroke="#ffffff" stroke-width="2" />
+<text x="314" y="227" font-size="26" fill="#1a1a2e" font-family="sans-serif" font-weight="bold">Cascadia cascade router</text>
+<text x="314" y="260.0" font-size="22" fill="#1a1a2e" font-family="sans-serif" font-weight="normal">Youhe Jiang, Fangcheng Fu,</text>
+<text x="314" y="293.0" font-size="22" fill="#1a1a2e" font-family="sans-serif" font-weight="normal">Wanru Zhao et al.</text>
+<rect x="720" y="180" width="369.0" height="86.0" rx="10" fill="#51cf66" stroke="#ffffff" stroke-width="2" />
+<text x="734" y="222" font-size="24" fill="#1a1a2e" font-family="sans-serif" font-weight="bold">Deployment / serving plan</text>
+<text x="734" y="255.0" font-size="22" fill="#1a1a2e" font-family="sans-serif" font-weight="normal">SLO / throughput monitor</text>
+<rect x="720" y="300" width="369.0" height="53.0" rx="10" fill="#9775fa" stroke="#ffffff" stroke-width="2" />
+<text x="734" y="342" font-size="22" fill="#ffffff" font-family="sans-serif" font-weight="bold">Small vs large model tier</text>
+<rect x="300" y="440" width="396.28" height="86.0" rx="10" fill="#ff6b6b" stroke="#ffffff" stroke-width="2" />
+<text x="314" y="482" font-size="26" fill="#ffffff" font-family="sans-serif" font-weight="bold">MoE router biases</text>
+<text x="314" y="515.0" font-size="22" fill="#ffffff" font-family="sans-serif" font-weight="normal">Rewiring Experts on the Fly</text>
+<rect x="660" y="440" width="300.8" height="86.0" rx="10" fill="#ffd43b" stroke="#ffffff" stroke-width="2" />
+<text x="674" y="482" font-size="24" fill="#1a1a2e" font-family="sans-serif" font-weight="bold">Test-time backprop</text>
+<text x="674" y="515.0" font-size="22" fill="#1a1a2e" font-family="sans-serif" font-weight="normal">over sequence blocks</text>
+<rect x="960" y="450" width="287.16" height="86.0" rx="10" fill="#a8d8ea" stroke="#ffffff" stroke-width="2" />
+<text x="974" y="492" font-size="24" fill="#1a1a2e" font-family="sans-serif" font-weight="bold">Long CoT</text>
+<text x="974" y="525.0" font-size="22" fill="#1a1a2e" font-family="sans-serif" font-weight="normal">reliability outcome</text>
+<path d="M258.96000000000004,226.5 L300,244.5" stroke="#a8d8ea" stroke-width="3" />
+<path d="M300,244.5 L305.19904408373293,251.84642366157857" stroke="#a8d8ea" stroke-width="3" />
+<path d="M300,244.5 L308.92607101476875,243.34880225881693" stroke="#a8d8ea" stroke-width="3" />
+<path d="M682.64,215 L720,223.0" stroke="#51cf66" stroke-width="3" />
+<path d="M720,223.0 L726.5695978992916,229.15145376651924" stroke="#51cf66" stroke-width="3" />
+<path d="M720,223.0 L728.5124966090367,220.0781167920093" stroke="#51cf66" stroke-width="3" />
+<path d="M682.64,274.0 L720,326.5" stroke="#9775fa" stroke-width="3" />
+<path d="M720,326.5 L720.691317910667,335.4734095831178" stroke="#9775fa" stroke-width="3" />
+<path d="M720,326.5 L728.2514944402053,330.0934439613359" stroke="#9775fa" stroke-width="3" />
+<path d="M696.28,483.0 L660,483.0" stroke="#ffd43b" stroke-width="3" />
+<path d="M660,483.0 L652.2880012196795,478.3604876536068" stroke="#ffd43b" stroke-width="3" />
+<path d="M660,483.0 L652.2880012196795,487.6395123463932" stroke="#ffd43b" stroke-width="3" />
+<path d="M960.8,483.0 L960,493.0" stroke="#a8d8ea" stroke-width="3" />
+<path d="M960,493.0 L954.7602681511763,500.31745926892813" stroke="#a8d8ea" stroke-width="3" />
+<path d="M960,493.0 L964.0097417348597,501.0574171556228" stroke="#a8d8ea" stroke-width="3" />
+<path d="M491.32,304.0 L491.32,440" stroke="#cccccc" stroke-width="2" stroke-dasharray="6,5" />
+</svg>

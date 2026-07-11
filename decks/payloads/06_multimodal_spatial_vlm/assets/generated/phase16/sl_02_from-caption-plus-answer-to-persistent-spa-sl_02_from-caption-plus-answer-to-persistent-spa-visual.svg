@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="1280" height="720" viewBox="0 0 1280 720">
+<defs>
+<marker markerWidth="10" markerHeight="10" viewBox="-1 -5 10 10" orient="auto" id="ar">
+<path d="M-1,-4 L8,0 L-1,4 Z" fill="#ffd43b" />
+</marker>
+<marker markerWidth="10" markerHeight="10" viewBox="-1 -5 10 10" orient="auto" id="ar2">
+<path d="M-1,-4 L8,0 L-1,4 Z" fill="#4ecdc4" />
+</marker>
+</defs>
+<rect x="0" y="0" width="1280" height="720" fill="#1a1a2e" />
+<use xlink:href="#ar" />
+<use xlink:href="#ar2" />
+<text x="40" y="46" font-size="28" fill="#ffffff" font-weight="bold">Caption-plus-answer vs persistent spatial world state</text>
+<text x="40" y="82" font-size="21" fill="#a8d8ea">Static image -&gt; Caption -&gt; Answer</text>
+<text x="40" y="110" font-size="21" fill="#a8d8ea">Video stream -&gt; Persistent spatial state</text>
+<text x="40" y="138" font-size="21" fill="#a8d8ea">Persistent spatial state -&gt; Evidence selector -&gt; Action reasoner</text>
+<text x="60" y="205" font-size="24" fill="#ff6b6b" font-weight="bold">Static VQA path</text>
+<text x="60" y="415" font-size="24" fill="#51cf66" font-weight="bold">Spatial world-modeling path</text>
+<rect x="60" y="220" width="200" height="80" rx="10" fill="#a8d8ea" stroke="#ffffff" stroke-width="2" />
+<text x="160.0" y="255.0" font-size="22" fill="#1a1a2e" text-anchor="middle" font-weight="bold">Static image</text>
+<text x="160.0" y="281.0" font-size="22" fill="#1a1a2e" text-anchor="middle" font-weight="bold">input</text>
+<rect x="360" y="220" width="200" height="80" rx="10" fill="#a8d8ea" stroke="#ffffff" stroke-width="2" />
+<text x="460.0" y="255.0" font-size="22" fill="#1a1a2e" text-anchor="middle" font-weight="bold">Caption</text>
+<text x="460.0" y="281.0" font-size="22" fill="#1a1a2e" text-anchor="middle" font-weight="bold">generator</text>
+<rect x="660" y="220" width="200" height="80" rx="10" fill="#a8d8ea" stroke="#ffffff" stroke-width="2" />
+<text x="760.0" y="268.0" font-size="22" fill="#1a1a2e" text-anchor="middle" font-weight="bold">Answer head</text>
+<rect x="60" y="430" width="200" height="80" rx="10" fill="#4ecdc4" stroke="#ffffff" stroke-width="2" />
+<text x="160.0" y="465.0" font-size="22" fill="#1a1a2e" text-anchor="middle" font-weight="bold">Video stream</text>
+<text x="160.0" y="491.0" font-size="22" fill="#1a1a2e" text-anchor="middle" font-weight="bold">input</text>
+<rect x="360" y="430" width="210" height="80" rx="10" fill="#9775fa" stroke="#ffffff" stroke-width="2" />
+<text x="465.0" y="465.0" font-size="22" fill="#ffffff" text-anchor="middle" font-weight="bold">Persistent</text>
+<text x="465.0" y="491.0" font-size="22" fill="#ffffff" text-anchor="middle" font-weight="bold">spatial state</text>
+<rect x="660" y="430" width="200" height="80" rx="10" fill="#ffd43b" stroke="#ffffff" stroke-width="2" />
+<text x="760.0" y="465.0" font-size="22" fill="#1a1a2e" text-anchor="middle" font-weight="bold">Evidence</text>
+<text x="760.0" y="491.0" font-size="22" fill="#1a1a2e" text-anchor="middle" font-weight="bold">selector</text>
+<rect x="960" y="430" width="230" height="80" rx="10" fill="#51cf66" stroke="#ffffff" stroke-width="2" />
+<text x="1075.0" y="465.0" font-size="22" fill="#1a1a2e" text-anchor="middle" font-weight="bold">Action/constraint</text>
+<text x="1075.0" y="491.0" font-size="22" fill="#1a1a2e" text-anchor="middle" font-weight="bold">reasoner</text>
+<path d="M260,260 L356,260" stroke="#ffd43b" stroke-width="3" marker-end="url(#ar)" />
+<path d="M560,260 L656,260" stroke="#ffd43b" stroke-width="3" marker-end="url(#ar)" />
+<path d="M260,470 L356,470" stroke="#4ecdc4" stroke-width="3" marker-end="url(#ar2)" />
+<path d="M570,470 L656,470" stroke="#4ecdc4" stroke-width="3" marker-end="url(#ar2)" />
+<path d="M860,470 L956,470" stroke="#4ecdc4" stroke-width="3" marker-end="url(#ar2)" />
+<rect x="60" y="560" width="560" height="70" rx="8" fill="#16213e" stroke="#9775fa" stroke-width="2" />
+<text x="76" y="588" font-size="21" fill="#ffffff">ICLR 2026 Workshop on Multimodal Intelligence</text>
+<text x="76" y="616" font-size="20" fill="#a8d8ea">Mike Shaw</text>
+<rect x="660" y="560" width="530" height="70" rx="8" fill="#16213e" stroke="#4ecdc4" stroke-width="2" />
+<text x="676" y="588" font-size="21" fill="#ffffff">How well does GPT-4o understand vision?</text>
+<text x="676" y="616" font-size="20" fill="#a8d8ea">vision benchmark</text>
+</svg>

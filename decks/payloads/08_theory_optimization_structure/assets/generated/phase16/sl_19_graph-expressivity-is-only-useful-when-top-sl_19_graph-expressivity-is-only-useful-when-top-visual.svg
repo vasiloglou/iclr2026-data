@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="1280" height="720" viewBox="0 0 1280 720">
+<defs>
+</defs>
+<rect x="0" y="0" width="1280" height="720" fill="#1a1a2e" />
+<text x="40" y="48" font-size="28" fill="#ffffff" font-family="sans-serif" font-weight="bold">Method vs. required topology assumption vs. failure mode</text>
+<text x="40" y="84" font-size="22" fill="#ffd43b" font-family="sans-serif">HOD-GNN -&gt; WL hierarchy alignment</text>
+<text x="40" y="114" font-size="22" fill="#ffd43b" font-family="sans-serif">wrong topology -&gt; brittleness not invariance</text>
+<text x="40" y="144" font-size="22" fill="#ffd43b" font-family="sans-serif">Cooperative Sheaf -&gt; oversquashing mitigation on long-range edges</text>
+<text x="60" y="200" font-size="24" fill="#a8d8ea" font-family="sans-serif" font-weight="bold">Method</text>
+<text x="320" y="200" font-size="24" fill="#a8d8ea" font-family="sans-serif" font-weight="bold">Topology assumption</text>
+<text x="670" y="200" font-size="24" fill="#a8d8ea" font-family="sans-serif" font-weight="bold">Failure when violated</text>
+<path d="M40,212 L1240,212" stroke="#4ecdc4" stroke-width="2" />
+<rect x="50" y="240" width="240" height="86" rx="8" ry="8" fill="#2a2a4a" stroke="#9775fa" stroke-width="2" />
+<text x="64" y="268" font-size="24" fill="#ffffff" font-family="sans-serif" font-weight="bold">HOD-GNN</text>
+<text x="64" y="294" font-size="18" fill="#cccccc" font-family="sans-serif">Yam Eitan, Moshe Eliasof,</text>
+<text x="64" y="316" font-size="18" fill="#cccccc" font-family="sans-serif">Yoav Gelberg et al.</text>
+<text x="320" y="288" font-size="22" fill="#51cf66" font-family="sans-serif">WL hierarchy reference</text>
+<text x="670" y="288" font-size="22" fill="#ff6b6b" font-family="sans-serif">topology-task mismatch</text>
+<path d="M290,283.0 L312,283.0" stroke="#4ecdc4" stroke-width="2" />
+<path d="M312,283.0 L303,278.0 L303,288.0 Z" fill="#4ecdc4" />
+<path d="M640,283.0 L662,283.0" stroke="#ffd43b" stroke-width="2" />
+<path d="M662,283.0 L653,278.0 L653,288.0 Z" fill="#ffd43b" />
+<rect x="50" y="350" width="240" height="86" rx="8" ry="8" fill="#2a2a4a" stroke="#9775fa" stroke-width="2" />
+<text x="64" y="374" font-size="22" fill="#ffffff" font-family="sans-serif" font-weight="bold">Cooperative Sheaf</text>
+<text x="64" y="398" font-size="22" fill="#ffffff" font-family="sans-serif" font-weight="bold">Networks</text>
+<text x="64" y="424" font-size="18" fill="#cccccc" font-family="sans-serif">Chen, Deng, Zheng et al.</text>
+<text x="320" y="398" font-size="22" fill="#51cf66" font-family="sans-serif">long-range edges present</text>
+<text x="670" y="398" font-size="22" fill="#ff6b6b" font-family="sans-serif">oversquashing failure mode</text>
+<path d="M290,393.0 L312,393.0" stroke="#4ecdc4" stroke-width="2" />
+<path d="M312,393.0 L303,388.0 L303,398.0 Z" fill="#4ecdc4" />
+<path d="M640,393.0 L662,393.0" stroke="#ffd43b" stroke-width="2" />
+<path d="M662,393.0 L653,388.0 L653,398.0 Z" fill="#ffd43b" />
+<rect x="50" y="460" width="240" height="86" rx="8" ry="8" fill="#2a2a4a" stroke="#9775fa" stroke-width="2" />
+<text x="64" y="488" font-size="24" fill="#ffffff" font-family="sans-serif" font-weight="bold">ECHO benchmark</text>
+<text x="64" y="514" font-size="18" fill="#cccccc" font-family="sans-serif">Jialong Chen, Bowen Deng,</text>
+<text x="64" y="536" font-size="18" fill="#cccccc" font-family="sans-serif">Zibin Zheng et al.</text>
+<text x="320" y="508" font-size="22" fill="#51cf66" font-family="sans-serif">provable long-range deps</text>
+<text x="670" y="508" font-size="22" fill="#ff6b6b" font-family="sans-serif">brittleness not invariance</text>
+<path d="M290,503.0 L312,503.0" stroke="#4ecdc4" stroke-width="2" />
+<path d="M312,503.0 L303,498.0 L303,508.0 Z" fill="#4ecdc4" />
+<path d="M640,503.0 L662,503.0" stroke="#ffd43b" stroke-width="2" />
+<path d="M662,503.0 L653,498.0 L653,508.0 Z" fill="#ffd43b" />
+<rect x="50" y="560" width="240" height="86" rx="8" ry="8" fill="#2a2a4a" stroke="#9775fa" stroke-width="2" />
+<text x="64" y="588" font-size="24" fill="#ffffff" font-family="sans-serif" font-weight="bold">LRIM benchmark</text>
+<text x="64" y="614" font-size="18" fill="#cccccc" font-family="sans-serif">Jialong Chen, Bowen Deng,</text>
+<text x="64" y="636" font-size="18" fill="#cccccc" font-family="sans-serif">Zibin Zheng et al.</text>
+<text x="320" y="608" font-size="22" fill="#51cf66" font-family="sans-serif">topology-task match axis</text>
+<text x="670" y="608" font-size="22" fill="#ff6b6b" font-family="sans-serif">expressivity wasted</text>
+<path d="M290,603.0 L312,603.0" stroke="#4ecdc4" stroke-width="2" />
+<path d="M312,603.0 L303,598.0 L303,608.0 Z" fill="#4ecdc4" />
+<path d="M640,603.0 L662,603.0" stroke="#ffd43b" stroke-width="2" />
+<path d="M662,603.0 L653,598.0 L653,608.0 Z" fill="#ffd43b" />
+<text x="980" y="240" font-size="20" fill="#a8d8ea" font-family="sans-serif">Match topology to task</text>
+<text x="980" y="268" font-size="20" fill="#a8d8ea" font-family="sans-serif">to convert expressivity</text>
+<text x="980" y="296" font-size="20" fill="#a8d8ea" font-family="sans-serif">into accuracy</text>
+<text x="980" y="456" font-size="20" fill="#e0e0e0" font-family="sans-serif">Canonical Tree Cover</text>
+<text x="980" y="482" font-size="20" fill="#e0e0e0" font-family="sans-serif">Neural Networks</text>
+<text x="980" y="508" font-size="20" fill="#cccccc" font-family="sans-serif">Yam Eitan, Moshe Eliasof et al.</text>
+<text x="980" y="548" font-size="20" fill="#e0e0e0" font-family="sans-serif">Cooperative Sheaf</text>
+<text x="980" y="574" font-size="20" fill="#e0e0e0" font-family="sans-serif">Neural Networks</text>
+<text x="980" y="600" font-size="20" fill="#cccccc" font-family="sans-serif">Chen, Deng, Zheng et al.</text>
+</svg>

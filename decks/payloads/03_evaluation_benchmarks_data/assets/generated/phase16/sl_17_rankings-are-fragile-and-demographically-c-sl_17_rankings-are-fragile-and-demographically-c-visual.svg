@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="1280" height="720" viewBox="0 0 1280 720">
+<defs>
+</defs>
+<rect x="0" y="0" width="1280" height="720" fill="#1a1a2e" />
+<text x="40" y="44" font-size="26" fill="#ffffff" font-family="sans-serif">How preference rankings break: fragility and demographic split</text>
+<text x="40" y="80" font-size="22" fill="#ffd43b" font-family="sans-serif">0.003% dropped subset -&gt; Flipped top model</text>
+<text x="40" y="110" font-size="22" fill="#ffd43b" font-family="sans-serif">Demographic group A ranking -&gt; divergence -&gt; Demographic group B ranking</text>
+<text x="40" y="140" font-size="22" fill="#ffd43b" font-family="sans-serif">Bradley-Terry aggregation -&gt; Uncertainty band</text>
+<rect x="60" y="210" width="396.28" height="53.0" rx="10" fill="#a8d8ea" stroke="#4ecdc4" stroke-width="2" />
+<text x="258.14" y="252" font-size="22" fill="#1a1a2e" font-family="sans-serif" text-anchor="middle" dominant-baseline="central">Full preference set ranking</text>
+<rect x="60" y="320" width="314.44" height="53.0" rx="10" fill="#ffd43b" stroke="#9775fa" stroke-width="2" />
+<text x="217.22" y="362" font-size="22" fill="#1a1a2e" font-family="sans-serif" text-anchor="middle" dominant-baseline="central">0.003% dropped subset</text>
+<rect x="60" y="430" width="259.88" height="53.0" rx="10" fill="#ff6b6b" stroke="#ff6b6b" stroke-width="2" />
+<text x="189.94" y="472" font-size="22" fill="#ffffff" font-family="sans-serif" text-anchor="middle" dominant-baseline="central">Flipped top model</text>
+<rect x="440" y="270" width="369.0" height="53.0" rx="10" fill="#9775fa" stroke="#a8d8ea" stroke-width="2" />
+<text x="624.5" y="312" font-size="22" fill="#ffffff" font-family="sans-serif" text-anchor="middle" dominant-baseline="central">Bradley-Terry aggregation</text>
+<rect x="440" y="400" width="246.24" height="53.0" rx="10" fill="#4ecdc4" stroke="#ffffff" stroke-width="2" />
+<text x="563.12" y="442" font-size="22" fill="#1a1a2e" font-family="sans-serif" text-anchor="middle" dominant-baseline="central">Uncertainty band</text>
+<rect x="830" y="210" width="396.28" height="53.0" rx="10" fill="#51cf66" stroke="#ffffff" stroke-width="2" />
+<text x="1028.1399999999999" y="252" font-size="22" fill="#1a1a2e" font-family="sans-serif" text-anchor="middle" dominant-baseline="central">Demographic group A ranking</text>
+<rect x="830" y="430" width="396.28" height="53.0" rx="10" fill="#51cf66" stroke="#ffffff" stroke-width="2" />
+<text x="1028.1399999999999" y="472" font-size="22" fill="#1a1a2e" font-family="sans-serif" text-anchor="middle" dominant-baseline="central">Demographic group B ranking</text>
+<rect x="830" y="320" width="341.71999999999997" height="53.0" rx="10" fill="#ffd43b" stroke="#9775fa" stroke-width="2" />
+<text x="1000.86" y="362" font-size="22" fill="#1a1a2e" font-family="sans-serif" text-anchor="middle" dominant-baseline="central">Per-dimension variation</text>
+<path d="M258.14,263.0 L217.22,320" stroke="#cccccc" stroke-width="3" />
+<path d="M217.22,320 L219.428005154872,310.24681009945675" stroke="#cccccc" stroke-width="3" />
+<path d="M217.22,320 L225.75484218652687,314.7888131053395" stroke="#cccccc" stroke-width="3" />
+<path d="M217.22,373.0 L189.94,430" stroke="#ff6b6b" stroke-width="3" />
+<path d="M189.94,430 L190.403620328535,420.01075297177164" stroke="#ff6b6b" stroke-width="3" />
+<path d="M189.94,430 L197.42885459267964,423.37300544064647" stroke="#ff6b6b" stroke-width="3" />
+<path d="M456.28,236.5 L440,296.5" stroke="#a8d8ea" stroke-width="3" />
+<path d="M440,296.5 L438.65364260992123,286.5910484016633" stroke="#a8d8ea" stroke-width="3" />
+<path d="M440,296.5 L446.1702305566484,288.6305492645419" stroke="#a8d8ea" stroke-width="3" />
+<path d="M624.5,323.0 L563.12,400" stroke="#4ecdc4" stroke-width="3" />
+<path d="M563.12,400 L565.8161803206683,390.3703265019814" stroke="#4ecdc4" stroke-width="3" />
+<path d="M563.12,400 L571.9063518561967,395.2250632403027" stroke="#4ecdc4" stroke-width="3" />
+<path d="M1028.1399999999999,263.0 L1000.86,320" stroke="#51cf66" stroke-width="3" />
+<path d="M1000.86,320 L1001.323620328535,310.01075297177164" stroke="#51cf66" stroke-width="3" />
+<path d="M1000.86,320 L1008.3488545926797,313.37300544064647" stroke="#51cf66" stroke-width="3" />
+<path d="M1000.86,373.0 L1028.1399999999999,430" stroke="#51cf66" stroke-width="3" />
+<path d="M1028.1399999999999,430 L1020.6511454073202,423.37300544064647" stroke="#51cf66" stroke-width="3" />
+<path d="M1028.1399999999999,430 L1027.676379671465,420.01075297177164" stroke="#51cf66" stroke-width="3" />
+<path d="M686.24,426.5 L830,346.5" stroke="#9775fa" stroke-width="3" />
+<path d="M830,346.5 L823.8452430954483,354.3815586939306" stroke="#9775fa" stroke-width="3" />
+<path d="M830,346.5 L820.0580554353248,347.5759824686888" stroke="#9775fa" stroke-width="3" />
+<rect x="60" y="540" width="446.00000000000006" height="128.0" rx="8" fill="#16213e" stroke="#4ecdc4" stroke-width="2" />
+<text x="74" y="568" font-size="20" fill="#ffffff" font-family="sans-serif">Dropping Just a Handful of Preferences</text>
+<text x="74" y="596" font-size="20" fill="#ffffff" font-family="sans-serif">Can Change Top LLM</text>
+<text x="74" y="624" font-size="20" fill="#a8d8ea" font-family="sans-serif">Jenny Y. Huang, Yunyi Shen,</text>
+<text x="74" y="652" font-size="20" fill="#a8d8ea" font-family="sans-serif">Dennis Wei, Tamara Broderick</text>
+<rect x="680" y="540" width="424.00000000000006" height="128.0" rx="8" fill="#16213e" stroke="#51cf66" stroke-width="2" />
+<text x="694" y="568" font-size="20" fill="#ffffff" font-family="sans-serif">Unpacking Human Preference for LLMs:</text>
+<text x="694" y="596" font-size="20" fill="#ffffff" font-family="sans-serif">Demographically Aware Evaluation</text>
+<text x="694" y="624" font-size="20" fill="#a8d8ea" font-family="sans-serif">Nora Petrova, Andrew Gordon,</text>
+<text x="694" y="652" font-size="20" fill="#a8d8ea" font-family="sans-serif">Enzo Blindow</text>
+</svg>

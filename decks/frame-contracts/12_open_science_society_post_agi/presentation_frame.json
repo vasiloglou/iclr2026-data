@@ -1,0 +1,52 @@
+{
+  "analysis_evidence": {
+    "broad_evidence_threads": [
+      "openness as governance stack",
+      "data provenance, licensing, recipes, and release surfaces",
+      "dual-use pressure and institutional entanglement",
+      "data labor, human agency, and civil-society governance",
+      "post-AGI science as verification bottleneck"
+    ],
+    "source_lines": [
+      "analysis/12_open_science_society_post_agi.md executive summary",
+      "analysis/12_open_science_society_post_agi.md key findings",
+      "analysis/12_open_science_society_post_agi.md detailed analysis"
+    ],
+    "specialist_terms_deferred_from_opening": [
+      "Common Corpus token counts",
+      "AI for Peace transcript clusters",
+      "meaningful human control",
+      "P-AGI peer-review arms races",
+      "domain-specific release governance"
+    ]
+  },
+  "audience_subtitle": "Auditability, power, and verification under acceleration",
+  "audience_title": "Open science becomes accountable infrastructure",
+  "field_thesis": "The ICLR 2026 open-science and societal-impact evidence shows openness moving beyond weight release toward accountable infrastructure: data provenance, licensing, recipes, evaluation, release governance, human agency, and scientific verification must be inspectable before accelerated AI systems amplify noise or harm.",
+  "general_questions": [
+    "What changed when openness became more than releasing model weights?",
+    "How do reproducibility and misuse risk coexist in the same release decision?",
+    "Who gets to inspect, reproduce, refuse, or govern AI systems and their data supply chains?",
+    "Why does post-AGI science make verification infrastructure as important as generation?"
+  ],
+  "opening_anchor_policy": {
+    "preferred_opening_evidence": [
+      "analysis executive summary",
+      "Common Corpus as open infrastructure evidence",
+      "AI for Peace institutional and dual-use findings",
+      "data-labor and human-control findings",
+      "post-AGI scientific verification bottleneck findings"
+    ],
+    "rules": [
+      "Use the audience_title for the title slide and deck thesis.",
+      "Open with openness as accountable infrastructure before specific policy debates.",
+      "Present transparency and misuse risk as a central tension rather than a one-sided claim.",
+      "Defer domain-specific governance examples until after the audience understands the release-surface problem."
+    ]
+  },
+  "presentation_id": "12_open_science_society_post_agi",
+  "retrieval_title": "Open science, societal impact, and post-AGI futures",
+  "schema_version": 1,
+  "source_analysis_path": "analysis/12_open_science_society_post_agi.md",
+  "topic_id": "12_open_science_society_post_agi"
+}

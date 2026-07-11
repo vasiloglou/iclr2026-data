@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="1280" height="720" viewBox="0 0 1280 720">
+<defs>
+<marker markerWidth="10" markerHeight="10" viewBox="-1 -5 10 10" orient="auto" id="ah">
+<path d="M0,-4 L8,0 L0,4" fill="#ffd43b" />
+</marker>
+</defs>
+<rect x="0" y="0" width="1280" height="720" fill="#1a1a2e" />
+<use xlink:href="#ah" />
+<text x="70" y="52" font-size="22" fill="#a8d8ea" font-family="Helvetica">longer chain -&gt; attention drift off image tokens</text>
+<text x="70" y="82" font-size="22" fill="#a8d8ea" font-family="Helvetica">attention drift -&gt; grounding accuracy drop</text>
+<text x="70" y="112" font-size="22" fill="#a8d8ea" font-family="Helvetica">wrong visual premise -&gt; amplified spatial error</text>
+<path d="M200,560 L200,180" stroke="#e0e0e0" stroke-width="3" marker-end="url(#ah)" />
+<path d="M200,560 L840,560" stroke="#e0e0e0" stroke-width="3" marker-end="url(#ah)" />
+<text x="410.0" y="600" font-size="22" fill="#cccccc" font-family="Helvetica">reasoning length axis</text>
+<text x="40" y="362.0" font-size="22" fill="#cccccc" font-family="Helvetica">visual grounding</text>
+<text x="60" y="390.0" font-size="22" fill="#cccccc" font-family="Helvetica">accuracy axis</text>
+<path d="M200.0,514.2460825241326 L210.66666666666666,512.1945735183245 L221.33333333333334,509.54153407095333 L232.0,506.1586747486824 L242.66666666666666,501.90637013209664 L253.33333333333331,496.6378897276363 L264.0,490.2054536782766 L274.6666666666667,482.4681627936451 L285.3333333333333,473.3016849616656 L296.0,462.60937726575173 L306.66666666666663,450.33430028758005 L317.3333333333333,436.4713601757408 L328.0,421.0786225519883 L338.6666666666667,404.28671031868856 L349.33333333333337,386.30515387277467 L360.0,367.4246304128976 L370.66666666666663,348.0142220292739 L381.3333333333333,328.5131391369792 L392.0,309.4167792486296 L402.66666666666663,291.25748727497376 L413.3333333333333,274.58090457100013 L424.0,259.919282673408 L434.66666666666663,247.76353467460717 L445.33333333333337,238.53604877986874 L456.0,232.5663548583974 L466.6666666666667,230.07159609888333 L477.33333333333337,231.1434189199246 L488.0,235.74238474104095 L498.6666666666667,243.7003787178636 L509.3333333333333,254.73081032055222 L520.0,268.4457427768109 L530.6666666666667,284.37852403048913 L541.3333333333333,302.0100797760933 L552.0,320.7968083373576 L562.6666666666666,340.1980024855257 L573.3333333333334,359.70090453954265 L584.0,378.8418457716082 L594.6666666666667,397.2223801726157 L605.3333333333333,414.51983789778154 L616.0,430.4922362413805 L626.6666666666666,444.9779434564533 L637.3333333333334,457.89085325583346 L648.0,469.2120713799062 L658.6666666666667,478.97923286958314 L669.3333333333333,487.27456749952245 L680.0,494.212730936778 L690.6666666666667,499.92924783813737 L701.3333333333333,504.5702004391526 L712.0,508.2835711264927 L722.6666666666666,511.212434480444 L733.3333333333334,513.4900113476785 L744.0,515.2364554995232 L754.6666666666667,516.55714635293 L765.3333333333333,517.5422073779075 L776.0,518.2669533604483 L786.6666666666666,518.7929823948069 L797.3333333333334,519.1696612643071 L808.0,519.4357970767749 L818.6666666666666,519.6213362729004 L829.3333333333333,519.7489787902568 L840.0,519.8356364658289" stroke="#4ecdc4" stroke-width="4" fill="none" />
+<text x="230" y="478.6378897276363" font-size="22" fill="#4ecdc4" font-family="Helvetica">attention-on-image curve</text>
+<path d="M468.8,560 L468.8,230.07159609888333" stroke="#51cf66" stroke-width="2" stroke-dasharray="6,5" />
+<circle cx="468.8" cy="230.07159609888333" r="7" fill="#51cf66" />
+<text x="388.8" y="208.07159609888333" font-size="22" fill="#51cf66" font-family="Helvetica">optimal chain length</text>
+<rect x="596.8" y="190" width="243.20000000000005" height="370" fill="#ff6b6b" fill-opacity="0.16" />
+<text x="610.8" y="230" font-size="22" fill="#ff6b6b" font-family="Helvetica">visual forgetting zone</text>
+<text x="586.8" y="524" font-size="22" fill="#ffd43b" font-family="Helvetica">wrong-premise amplification</text>
+<rect x="900" y="150" width="336.0" height="110.0" rx="10" fill="#2a2a4a" stroke="#ff6b6b" stroke-width="3" />
+<text x="914" y="178" font-size="20" fill="#ff6b6b" font-family="Helvetica">More Thought, Less Accuracy?</text>
+<text x="914" y="206" font-size="20" fill="#e0e0e0" font-family="Helvetica">Xinyu Tian, Shu Zou,</text>
+<text x="914" y="234" font-size="20" fill="#e0e0e0" font-family="Helvetica">Zhaoyuan Yang et al.</text>
+<rect x="900" y="360" width="204.0" height="140.0" rx="10" fill="#2a2a4a" stroke="#9775fa" stroke-width="3" />
+<text x="914" y="388" font-size="20" fill="#9775fa" font-family="Helvetica">MM-HELIX</text>
+<text x="914" y="416" font-size="20" fill="#e0e0e0" font-family="Helvetica">Xinchen Zhang,</text>
+<text x="914" y="444" font-size="20" fill="#e0e0e0" font-family="Helvetica">Xiaoying Zhang,</text>
+<text x="914" y="472" font-size="20" fill="#e0e0e0" font-family="Helvetica">Youbin Wu et al.</text>
+<path d="M826.8,230 L900,200" stroke="#ff6b6b" stroke-width="2" marker-end="url(#ah)" />
+<path d="M488.8,230.07159609888333 L900,410" stroke="#9775fa" stroke-width="2" marker-end="url(#ah)" />
+</svg>

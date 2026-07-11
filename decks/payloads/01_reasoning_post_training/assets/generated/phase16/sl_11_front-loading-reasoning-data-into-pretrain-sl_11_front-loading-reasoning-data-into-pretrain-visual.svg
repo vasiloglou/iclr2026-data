@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="1280" height="720" viewBox="0 0 1280 720">
+<defs>
+</defs>
+<rect x="0" y="0" width="1280" height="720" fill="#1a1a2e" />
+<text x="40" y="44" font-size="26" fill="#ffd43b" text-anchor="start" font-family="Helvetica" font-weight="bold">Reasoning data placement: pretraining vs late SFT</text>
+<text x="40" y="78" font-size="22" fill="#a8d8ea" text-anchor="start" font-family="Helvetica" font-weight="normal">Front-loading pretraining -&gt; durable reasoning gains</text>
+<text x="40" y="108" font-size="22" fill="#a8d8ea" text-anchor="start" font-family="Helvetica" font-weight="normal">Late SFT -&gt; partial, quality-sensitive recovery</text>
+<text x="40" y="138" font-size="22" fill="#a8d8ea" text-anchor="start" font-family="Helvetica" font-weight="normal">Open data recipe -&gt; matches proprietary distillation</text>
+<rect x="60" y="190" width="300" height="110" rx="12" ry="12" fill="#16213e" stroke="#51cf66" stroke-width="2.5" />
+<text x="80" y="228" font-size="24" fill="#51cf66" text-anchor="start" font-family="Helvetica" font-weight="bold">Pretraining front-loading</text>
+<text x="80" y="256" font-size="24" fill="#51cf66" text-anchor="start" font-family="Helvetica" font-weight="bold">stage</text>
+<text x="80" y="286" font-size="20" fill="#e0e0e0" text-anchor="start" font-family="Helvetica" font-weight="normal">diverse reasoning data early</text>
+<rect x="60" y="380" width="300" height="110" rx="12" ry="12" fill="#16213e" stroke="#ff6b6b" stroke-width="2.5" />
+<text x="80" y="418" font-size="24" fill="#ff6b6b" text-anchor="start" font-family="Helvetica" font-weight="bold">Late SFT stage</text>
+<text x="80" y="452" font-size="20" fill="#e0e0e0" text-anchor="start" font-family="Helvetica" font-weight="normal">fine-tune after pretraining</text>
+<rect x="480" y="175" width="320" height="90" rx="12" ry="12" fill="#2a2a4a" stroke="#51cf66" stroke-width="2.5" />
+<text x="500" y="212" font-size="24" fill="#51cf66" text-anchor="start" font-family="Helvetica" font-weight="bold">Reasoning durability axis</text>
+<text x="500" y="244" font-size="20" fill="#e0e0e0" text-anchor="start" font-family="Helvetica" font-weight="normal">durable gains, hard to redo</text>
+<rect x="480" y="405" width="320" height="90" rx="12" ry="12" fill="#2a2a4a" stroke="#ff6b6b" stroke-width="2.5" />
+<text x="500" y="442" font-size="24" fill="#ff6b6b" text-anchor="start" font-family="Helvetica" font-weight="bold">Data-quality sensitivity axis</text>
+<text x="500" y="474" font-size="20" fill="#e0e0e0" text-anchor="start" font-family="Helvetica" font-weight="normal">partial, quality-sensitive</text>
+<rect x="890" y="175" width="330" height="90" rx="12" ry="12" fill="#16213e" stroke="#4ecdc4" stroke-width="2.5" />
+<text x="905" y="212" font-size="22" fill="#4ecdc4" text-anchor="start" font-family="Helvetica" font-weight="bold">OpenThoughts public recipe</text>
+<text x="905" y="244" font-size="20" fill="#e0e0e0" text-anchor="start" font-family="Helvetica" font-weight="normal">open reasoning data</text>
+<rect x="890" y="405" width="330" height="90" rx="12" ry="12" fill="#16213e" stroke="#9775fa" stroke-width="2.5" />
+<text x="905" y="442" font-size="22" fill="#9775fa" text-anchor="start" font-family="Helvetica" font-weight="bold">Proprietary distilled baseline</text>
+<text x="905" y="474" font-size="20" fill="#e0e0e0" text-anchor="start" font-family="Helvetica" font-weight="normal">closed distillation target</text>
+<rect x="890" y="290" width="330" height="70" rx="12" ry="12" fill="#2a2a4a" stroke="#ffd43b" stroke-width="2.5" />
+<text x="905" y="322" font-size="21" fill="#ffd43b" text-anchor="start" font-family="Helvetica" font-weight="bold">AIME / LiveCodeBench / GPQA</text>
+<text x="905" y="348" font-size="20" fill="#e0e0e0" text-anchor="start" font-family="Helvetica" font-weight="normal">benchmarks matched</text>
+<path d="M360,230 L480,215" stroke="#51cf66" stroke-width="2.5" />
+<path d="M480,215 L472.9230149075534,220.56024118193523" stroke="#51cf66" stroke-width="2.5" />
+<path d="M480,215 L471.77209354253694,211.35287026180347" stroke="#51cf66" stroke-width="2.5" />
+<path d="M360,440 L480,450" stroke="#ff6b6b" stroke-width="2.5" />
+<path d="M480,450 L471.92934979878834,453.9830397097797" stroke="#ff6b6b" stroke-width="2.5" />
+<path d="M480,450 L472.69993085697547,444.736067011534" stroke="#ff6b6b" stroke-width="2.5" />
+<path d="M800,220 L890,220" stroke="#4ecdc4" stroke-width="2.5" />
+<path d="M890,220 L882.2880012196795,224.6395123463932" stroke="#4ecdc4" stroke-width="2.5" />
+<path d="M890,220 L882.2880012196795,215.3604876536068" stroke="#4ecdc4" stroke-width="2.5" />
+<path d="M890,450 L800,450" stroke="#9775fa" stroke-width="2.5" />
+<path d="M800,450 L807.7119987803205,445.3604876536068" stroke="#9775fa" stroke-width="2.5" />
+<path d="M800,450 L807.7119987803205,454.6395123463932" stroke="#9775fa" stroke-width="2.5" />
+<path d="M1055,405 L1055,360" stroke="#4ecdc4" stroke-width="2.5" />
+<path d="M1055,360 L1059.639512346393,367.7119987803205" stroke="#4ecdc4" stroke-width="2.5" />
+<path d="M1055,360 L1050.360487653607,367.7119987803205" stroke="#4ecdc4" stroke-width="2.5" />
+<path d="M1055,290 L1055,265" stroke="#9775fa" stroke-width="2.5" />
+<path d="M1055,265 L1059.639512346393,272.7119987803205" stroke="#9775fa" stroke-width="2.5" />
+<path d="M1055,265 L1050.360487653607,272.7119987803205" stroke="#9775fa" stroke-width="2.5" />
+<rect x="60" y="540" width="760" height="100" rx="12" ry="12" fill="#333344" stroke="#ffd43b" stroke-width="2.5" />
+<text x="80" y="578" font-size="24" fill="#ffd43b" text-anchor="start" font-family="Helvetica" font-weight="bold">Front-Loading Reasoning</text>
+<text x="80" y="608" font-size="20" fill="#e0e0e0" text-anchor="start" font-family="Helvetica" font-weight="normal">Syeda Nahida Akter, Shrimai Prabhumoye,</text>
+<text x="80" y="634" font-size="20" fill="#e0e0e0" text-anchor="start" font-family="Helvetica" font-weight="normal">Eric Nyberg et al.</text>
+</svg>

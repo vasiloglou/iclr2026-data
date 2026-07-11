@@ -1,0 +1,19 @@
+{
+  "WEB_SEARCH_ENABLED": false,
+  "bundle_id": "iclr2026-v1.0.0",
+  "doc_path": "..",
+  "index_dir": "../index",
+  "llm": {
+    "key_env": "LLM_PROVIDER_KEY",
+    "mode": "byok-or-self-hosted"
+  },
+  "outputs": {
+    "directory": "./outputs/reports",
+    "format": [
+      "markdown"
+    ]
+  },
+  "report_source": "local",
+  "schema_version": "1.0.0",
+  "tool": "gpt-researcher-local-report"
+}

@@ -1,0 +1,52 @@
+{
+  "analysis_evidence": {
+    "broad_evidence_threads": [
+      "adaptive full-stack compute allocation",
+      "KV cache as a first-class systems object",
+      "routing, speculation, and reasoning-budget control",
+      "hardware-aware sparse, MoE, and low-precision systems",
+      "quality and safety risks from aggressive savings"
+    ],
+    "source_lines": [
+      "analysis/09_efficiency_systems_architectures.md executive summary",
+      "analysis/09_efficiency_systems_architectures.md key findings",
+      "analysis/09_efficiency_systems_architectures.md detailed analysis"
+    ],
+    "specialist_terms_deferred_from_opening": [
+      "SpecKV",
+      "FusedKV",
+      "vAttention",
+      "LD-MoLE",
+      "AnyBCKL"
+    ]
+  },
+  "audience_subtitle": "Compute as resource governance",
+  "audience_title": "Efficient AI becomes adaptive systems design",
+  "field_thesis": "The ICLR 2026 efficiency evidence shows a field moving beyond static compression toward adaptive full-stack co-design, where systems decide per request which tokens, layers, experts, cache entries, precisions, routes, frames, or reasoning steps deserve compute.",
+  "general_questions": [
+    "What changed when efficiency moved from smaller models to adaptive systems?",
+    "Where can compute be safely saved, and where does saving damage rare evidence or calibration?",
+    "Why are KV caches, routing, speculation, and hardware formats now central design objects?",
+    "How should speedups be judged when quality depends on workload, hardware, and safety context?"
+  ],
+  "opening_anchor_policy": {
+    "preferred_opening_evidence": [
+      "analysis executive summary",
+      "KV-cache findings",
+      "adaptive inference and routing findings",
+      "hardware-aware compression findings",
+      "quality-degradation caveats"
+    ],
+    "rules": [
+      "Use the audience_title for the title slide and deck thesis.",
+      "Open with efficiency as resource governance rather than a compression leaderboard.",
+      "Frame KV, routing, sparse attention, MoE, quantization, and diffusion acceleration as parts of one systems discipline.",
+      "Defer method acronyms until after the audience understands the allocation problem."
+    ]
+  },
+  "presentation_id": "09_efficiency_systems_architectures",
+  "retrieval_title": "Efficient AI systems, architectures, and inference",
+  "schema_version": 1,
+  "source_analysis_path": "analysis/09_efficiency_systems_architectures.md",
+  "topic_id": "09_efficiency_systems_architectures"
+}

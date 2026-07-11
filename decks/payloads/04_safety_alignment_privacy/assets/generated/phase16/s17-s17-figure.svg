@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="1280" height="720" viewBox="0 0 1280 720">
+<defs>
+</defs>
+<rect x="0" y="0" width="1280" height="720" fill="#1a1a2e" />
+<text x="40" y="50" font-size="28" fill="#ffffff" font-family="Helvetica" font-weight="bold"><tspan x="40" dy="0em">Safe-for-Good Rides tests durable concept unlearning</tspan></text>
+<text x="40" y="78" font-size="18" fill="#a8d8ea" font-family="Helvetica"><tspan x="40" dy="0em">Two-panel unlearning evidence card: left panel shows Safe-for-Good Rides</tspan></text>
+<text x="40" y="112" font-size="18" fill="#ffd43b" font-family="Helvetica" font-weight="bold"><tspan x="40" dy="0em">Mechanism flow</tspan></text>
+<rect x="60" y="126" width="340" height="54" rx="8" fill="#2a2a4a" stroke="#9775fa" stroke-width="2" />
+<text x="80" y="158" font-size="18" fill="#9775fa" font-family="Helvetica" font-weight="bold"><tspan x="80" dy="0em">evidence base</tspan></text>
+<rect x="470" y="126" width="340" height="54" rx="8" fill="#2a2a4a" stroke="#4ecdc4" stroke-width="2" />
+<text x="490" y="158" font-size="18" fill="#4ecdc4" font-family="Helvetica" font-weight="bold"><tspan x="490" dy="0em">mechanism</tspan></text>
+<rect x="880" y="126" width="340" height="54" rx="8" fill="#2a2a4a" stroke="#51cf66" stroke-width="2" />
+<text x="900" y="158" font-size="18" fill="#51cf66" font-family="Helvetica" font-weight="bold"><tspan x="900" dy="0em">implication</tspan></text>
+<path d="M410,153 L460,153" stroke="#e0e0e0" stroke-width="3" fill="none" />
+<path d="M460,153 L450,147 L450,159 L460,153" fill="#e0e0e0" stroke="#e0e0e0" />
+<path d="M820,153 L870,153" stroke="#e0e0e0" stroke-width="3" fill="none" />
+<path d="M870,153 L860,147 L860,159 L870,153" fill="#e0e0e0" stroke="#e0e0e0" />
+<text x="60" y="205" font-size="18" fill="#cccccc" font-family="Helvetica"><tspan x="60" dy="0em">evidence guides controls</tspan></text>
+<rect x="40" y="230" width="580" height="380" rx="12" fill="#16213e" stroke="#333344" stroke-width="2" />
+<text x="60" y="262" font-size="19" fill="#4ecdc4" font-family="Helvetica" font-weight="bold"><tspan x="60" dy="0em">Safe-for-Good Rides diffusion model</tspan></text>
+<text x="60" y="286" font-size="19" fill="#4ecdc4" font-family="Helvetica" font-weight="bold"><tspan x="60" dy="0em">concept unlearning framework</tspan></text>
+<text x="60" y="318" font-size="18" fill="#e0e0e0" font-family="Helvetica"><tspan x="60" dy="0em">concept removal effectiveness</tspan></text>
+<text x="60" y="348" font-size="18" fill="#cccccc" font-family="Helvetica"><tspan x="60" dy="0em">small model</tspan></text>
+<rect x="220" y="330" width="360" height="26" rx="4" fill="#2a2a4a" />
+<rect x="220" y="330" width="295" height="26" rx="4" fill="#51cf66" />
+<text x="60" y="398" font-size="18" fill="#cccccc" font-family="Helvetica"><tspan x="60" dy="0em">mid model</tspan></text>
+<rect x="220" y="380" width="360" height="26" rx="4" fill="#2a2a4a" />
+<rect x="220" y="380" width="237" height="26" rx="4" fill="#ffd43b" />
+<text x="60" y="448" font-size="18" fill="#cccccc" font-family="Helvetica"><tspan x="60" dy="0em">large model</tspan></text>
+<rect x="220" y="430" width="360" height="26" rx="4" fill="#2a2a4a" />
+<rect x="220" y="430" width="172" height="26" rx="4" fill="#ff6b6b" />
+<text x="60" y="560" font-size="18" fill="#a8d8ea" font-family="Helvetica"><tspan x="60" dy="0em">Safe-for-Good Rides concept unlearning effectiveness and model-size trade-off</tspan></text>
+<text x="60" y="588" font-size="18" fill="#ffd43b" font-family="Helvetica"><tspan x="60" dy="0em">model-size trade-off</tspan></text>
+<rect x="660" y="230" width="580" height="380" rx="12" fill="#16213e" stroke="#333344" stroke-width="2" />
+<text x="680" y="262" font-size="19" fill="#ff6b6b" font-family="Helvetica" font-weight="bold"><tspan x="680" dy="0em">unlearning-fragility</tspan></text>
+<text x="680" y="286" font-size="19" fill="#ff6b6b" font-family="Helvetica" font-weight="bold"><tspan x="680" dy="0em">evaluation family</tspan></text>
+<text x="680" y="318" font-size="18" fill="#e0e0e0" font-family="Helvetica"><tspan x="680" dy="0em">unlearning and relearning stress tests</tspan></text>
+<path d="M700,370 L700,540 L1180,540" stroke="#cccccc" stroke-width="2" fill="none" />
+<circle cx="700" cy="514.5" r="4" fill="#ff6b6b" />
+<circle cx="820.0" cy="463.5" r="4" fill="#ff6b6b" />
+<circle cx="940.0" cy="417.6" r="4" fill="#ff6b6b" />
+<circle cx="1060.0" cy="390.4" r="4" fill="#ff6b6b" />
+<circle cx="1180.0" cy="378.5" r="4" fill="#ff6b6b" />
+<path d="M700,514.5 L820.0,463.5 L940.0,417.6 L1060.0,390.4 L1180.0,378.5" stroke="#ffd43b" stroke-width="3" fill="none" />
+<text x="850" y="376" font-size="18" fill="#ffd43b" font-family="Helvetica"><tspan x="850" dy="0em">relearn rebound</tspan></text>
+<text x="860" y="564" font-size="18" fill="#cccccc" font-family="Helvetica"><tspan x="860" dy="0em">relearning steps</tspan></text>
+<text x="60" y="645" font-size="18" fill="#c7a8ff" font-family="Helvetica"><tspan x="60" dy="0em">Kyung-Duk; Yan Scholten et al.</tspan></text>
+<rect x="0" y="656" width="1280" height="64" fill="#2f3158" />
+<text x="40" y="683" font-size="18" fill="#d6f4ff" font-family="Helvetica"><tspan x="40" dy="0em">SRC-025  source transcript</tspan></text>
+<text x="40" y="707" font-size="18" fill="#d6f4ff" font-family="Helvetica"><tspan x="40" dy="0em">SRC-022  OpenReview paper</tspan></text>
+<text x="940" y="700" font-size="18" fill="#f0f0f0" font-family="Helvetica"><tspan x="940" dy="0em">s17-figure  privacy-unlearning</tspan></text>
+</svg>

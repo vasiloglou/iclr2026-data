@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="1280" height="720" viewBox="0 0 1280 720">
+<defs>
+<marker markerWidth="10" markerHeight="10" viewBox="-1 -5 10 10" orient="auto" id="d0">
+<path d="M0,-4 L8,0 L0,4" fill="#4ecdc4" />
+</marker>
+</defs>
+<rect x="0" y="0" width="1280" height="720" fill="#1a1a2e" />
+<text x="40" y="50" font-size="30" fill="#ffffff" font-weight="bold">Thesis map: clusters to anchor sources</text>
+<text x="40" y="92" font-size="22" fill="#ffd43b">ICLR 2026 Workshop -&gt; Multimodal intelligence and spatial</text>
+<text x="40" y="122" font-size="22" fill="#ffd43b">How well does -&gt; Multimodal intelligence and spatial</text>
+<use xlink:href="#d0" />
+<rect x="60" y="200" width="380" height="120" rx="12" ry="12" fill="#2a2a4a" stroke="#a8d8ea" stroke-width="2" />
+<text x="78" y="242" font-size="26" fill="#a8d8ea" font-weight="bold">ICLR 2026 Workshop</text>
+<text x="78" y="272" font-size="20" fill="#e0e0e0">Next Token Prediction</text>
+<text x="78" y="300" font-size="20" fill="#ffd43b">Mike Shaw</text>
+<rect x="60" y="380" width="380" height="120" rx="12" ry="12" fill="#2a2a4a" stroke="#a8d8ea" stroke-width="2" />
+<text x="78" y="422" font-size="26" fill="#a8d8ea" font-weight="bold">How well does</text>
+<text x="78" y="452" font-size="20" fill="#e0e0e0">GPT-4o vision benchmark</text>
+<text x="78" y="480" font-size="20" fill="#cccccc">generalists behind specialists</text>
+<rect x="60" y="540" width="380" height="96" rx="12" ry="12" fill="#16213e" stroke="#a8d8ea" stroke-width="2" />
+<text x="78" y="580" font-size="26" fill="#51cf66" font-weight="bold">Geek 3D geometry</text>
+<text x="78" y="612" font-size="20" fill="#e0e0e0">polyhedra reasoning probe</text>
+<rect x="720" y="300" width="480" height="180" rx="12" ry="12" fill="#333344" stroke="#a8d8ea" stroke-width="2" />
+<text x="744" y="350" font-size="30" fill="#ff6b6b" font-weight="bold">Multimodal intelligence</text>
+<text x="744" y="388" font-size="30" fill="#ff6b6b" font-weight="bold">and spatial</text>
+<text x="744" y="424" font-size="22" fill="#e0e0e0">persistent spatial state +</text>
+<text x="744" y="452" font-size="22" fill="#e0e0e0">action reasoning over time</text>
+<path d="M440,260.0 L720,350" stroke="#4ecdc4" stroke-width="3" marker-end="url(#d0)" />
+<path d="M440,440.0 L720,430" stroke="#4ecdc4" stroke-width="3" marker-end="url(#d0)" />
+<path d="M250.0,540 L250.0,500" stroke="#51cf66" stroke-width="2" stroke-dasharray="6,5" />
+<text x="744" y="286" font-size="20" fill="#9775fa">semantic &gt; geometric depth</text>
+<text x="950" y="506" font-size="20" fill="#a8d8ea">emerging target system</text>
+</svg>

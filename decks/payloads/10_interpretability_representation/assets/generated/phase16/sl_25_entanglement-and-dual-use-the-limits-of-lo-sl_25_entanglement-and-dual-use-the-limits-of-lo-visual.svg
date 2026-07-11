@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="1280" height="720" viewBox="0 0 1280 720">
+<defs>
+<marker markerWidth="10" markerHeight="10" viewBox="-1 -5 10 10" orient="auto" id="ah">
+<path d="M-1,-4 L8,0 L-1,4 Z" fill="#e0e0e0" />
+</marker>
+</defs>
+<rect x="0" y="0" width="1280" height="720" fill="#16213e" />
+<use xlink:href="#ah" />
+<text x="40" y="46" font-size="30" fill="#ffffff" font-weight="bold">Entanglement and dual-use limits</text>
+<text x="40" y="82" font-size="22" fill="#a8d8ea">Safety-critical neurons -&gt; Reasoning activations</text>
+<text x="40" y="110" font-size="22" fill="#a8d8ea">Safety-critical neurons -&gt; Safety activations</text>
+<text x="40" y="138" font-size="22" fill="#a8d8ea">Localized intervention -&gt; Catastrophic forgetting</text>
+<rect x="510" y="290" width="270" height="90" rx="10" fill="#2a2a4a" stroke="#ffd43b" stroke-width="2" />
+<text x="530" y="328" font-size="28" fill="#ffd43b" font-weight="bold">Safety-critical</text>
+<text x="530" y="360" font-size="28" fill="#ffd43b" font-weight="bold">neurons</text>
+<rect x="920" y="160" width="300" height="80" rx="10" fill="#2a2a4a" stroke="#4ecdc4" stroke-width="2" />
+<text x="938" y="192" font-size="26" fill="#4ecdc4" font-weight="bold">Reasoning</text>
+<text x="938" y="222" font-size="26" fill="#4ecdc4" font-weight="bold">activations</text>
+<rect x="920" y="410" width="300" height="80" rx="10" fill="#2a2a4a" stroke="#51cf66" stroke-width="2" />
+<text x="938" y="442" font-size="26" fill="#51cf66" font-weight="bold">Safety</text>
+<text x="938" y="472" font-size="26" fill="#51cf66" font-weight="bold">activations</text>
+<rect x="40" y="290" width="280" height="90" rx="10" fill="#2a2a4a" stroke="#9775fa" stroke-width="2" />
+<text x="58" y="328" font-size="26" fill="#9775fa" font-weight="bold">Localized</text>
+<text x="58" y="360" font-size="26" fill="#9775fa" font-weight="bold">intervention</text>
+<rect x="40" y="460" width="280" height="80" rx="10" fill="#2a2a4a" stroke="#ff6b6b" stroke-width="2" />
+<text x="58" y="492" font-size="26" fill="#ff6b6b" font-weight="bold">Catastrophic</text>
+<text x="58" y="522" font-size="26" fill="#ff6b6b" font-weight="bold">forgetting</text>
+<rect x="920" y="540" width="300" height="64" rx="10" fill="#333344" stroke="#51cf66" stroke-width="2" />
+<text x="938" y="580" font-size="24" fill="#51cf66" font-weight="bold">Defensive steering</text>
+<rect x="920" y="615" width="300" height="50" rx="10" fill="#333344" stroke="#ff6b6b" stroke-width="2" />
+<text x="938" y="647" font-size="22" fill="#ff6b6b" font-weight="bold">Adversarial steering</text>
+<rect x="470" y="540" width="320" height="90" rx="10" fill="#333344" stroke="#a8d8ea" stroke-width="2" />
+<text x="490" y="575" font-size="24" fill="#a8d8ea" font-weight="bold">Layered safety stack</text>
+<text x="490" y="610" font-size="22" fill="#cccccc" font-weight="normal">beyond single neurons</text>
+<path d="M780,315 L920,225" stroke="#4ecdc4" stroke-width="3" marker-end="#ah" fill="none" />
+<path d="M780,355 L920,425" stroke="#51cf66" stroke-width="3" marker-end="#ah" fill="none" />
+<path d="M320,335 L510,335" stroke="#9775fa" stroke-width="3" marker-end="#ah" fill="none" />
+<path d="M100,380 L100,460" stroke="#ff6b6b" stroke-width="3" marker-end="#ah" fill="none" />
+<path d="M645.0,380 L600,540" stroke="#a8d8ea" stroke-width="3" marker-end="#ah" fill="none" />
+<text x="470" y="200" font-size="20" fill="#e0e0e0">When Thinking Backfires</text>
+<text x="470" y="226" font-size="20" fill="#cccccc">Yan, Xu, Qi et al.</text>
+<text x="920" y="290" font-size="20" fill="#e0e0e0">Persona Features Control Misalignment</text>
+<text x="920" y="316" font-size="20" fill="#cccccc">Wang, Dupre la Tour, Watkins et al.</text>
+<text x="40" y="580" font-size="20" fill="#e0e0e0">Watch the Weights</text>
+<text x="40" y="606" font-size="20" fill="#cccccc">Zhong, Raghunathan</text>
+</svg>

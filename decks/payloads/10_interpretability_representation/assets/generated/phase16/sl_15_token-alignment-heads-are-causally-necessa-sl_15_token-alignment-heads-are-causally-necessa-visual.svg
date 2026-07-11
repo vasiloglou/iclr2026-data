@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="1280" height="720" viewBox="0 0 1280 720">
+<defs>
+</defs>
+<rect x="0" y="0" width="1280" height="720" fill="#1a1a2e" />
+<text x="60" y="50" font-size="28" fill="#ffffff" font-weight="bold">Token alignment heads are causally necessary for translation</text>
+<text x="60" y="90" font-size="22" fill="#ffd43b">Token alignment heads -&gt; source-target token mapping</text>
+<text x="60" y="120" font-size="22" fill="#ffd43b">Alignment-head ablation -&gt; sharp performance drop</text>
+<text x="60" y="150" font-size="22" fill="#ffd43b">Random-head ablation -&gt; small performance drop</text>
+<rect x="60" y="230" width="220" height="70" rx="10" fill="#2a2a4a" stroke="#a8d8ea" stroke-width="3" />
+<text x="170.0" y="253.0" font-size="24" fill="#ffffff" text-anchor="middle">Source language</text>
+<text x="170.0" y="281.0" font-size="20" fill="#a8d8ea" text-anchor="middle">tokens</text>
+<rect x="60" y="360" width="220" height="70" rx="10" fill="#2a2a4a" stroke="#ff6b6b" stroke-width="3" />
+<text x="170.0" y="383.0" font-size="24" fill="#ffffff" text-anchor="middle">Token alignment</text>
+<text x="170.0" y="411.0" font-size="20" fill="#ff6b6b" text-anchor="middle">heads</text>
+<rect x="60" y="490" width="220" height="70" rx="10" fill="#2a2a4a" stroke="#51cf66" stroke-width="3" />
+<text x="170.0" y="513.0" font-size="24" fill="#ffffff" text-anchor="middle">Target language</text>
+<text x="170.0" y="541.0" font-size="20" fill="#51cf66" text-anchor="middle">tokens</text>
+<path d="M170,300 L170,358" stroke="#a8d8ea" stroke-width="3" />
+<path d="M170,358 L166.49523491922216,349.71045105397405" stroke="#a8d8ea" stroke-width="3" />
+<path d="M170,358 L173.50476508077784,349.71045105397405" stroke="#a8d8ea" stroke-width="3" />
+<path d="M170,430 L170,488" stroke="#ff6b6b" stroke-width="3" />
+<path d="M170,488 L166.49523491922216,479.71045105397405" stroke="#ff6b6b" stroke-width="3" />
+<path d="M170,488 L173.50476508077784,479.71045105397405" stroke="#ff6b6b" stroke-width="3" />
+<rect x="520" y="200" width="700" height="380" rx="10" fill="#16213e" stroke="#333344" stroke-width="2" />
+<text x="870.0" y="236" font-size="24" fill="#ffffff" text-anchor="middle" font-weight="bold">Translation quality after head ablation</text>
+<rect x="590" y="270.0" width="130" height="240.0" fill="#a8d8ea" rx="6" />
+<text x="655.0" y="540" font-size="21" fill="#e0e0e0" text-anchor="middle">Full-model</text>
+<text x="655.0" y="564" font-size="21" fill="#a8d8ea" text-anchor="middle">baseline</text>
+<text x="655.0" y="258.0" font-size="20" fill="#ffffff" text-anchor="middle">100% BLEU</text>
+<rect x="800" y="442.8" width="130" height="67.2" fill="#ff6b6b" rx="6" />
+<text x="865.0" y="540" font-size="21" fill="#e0e0e0" text-anchor="middle">Alignment-head</text>
+<text x="865.0" y="564" font-size="21" fill="#ff6b6b" text-anchor="middle">ablation</text>
+<text x="865.0" y="430.8" font-size="20" fill="#ffffff" text-anchor="middle">28% BLEU</text>
+<rect x="1010" y="303.6" width="130" height="206.4" fill="#51cf66" rx="6" />
+<text x="1075.0" y="540" font-size="21" fill="#e0e0e0" text-anchor="middle">Random-head</text>
+<text x="1075.0" y="564" font-size="21" fill="#51cf66" text-anchor="middle">control</text>
+<text x="1075.0" y="291.6" font-size="20" fill="#ffffff" text-anchor="middle">86% BLEU</text>
+<path d="M570,510 L1190,510" stroke="#cccccc" stroke-width="2" />
+<rect x="60" y="600" width="560" height="42" rx="6" fill="#2a2a4a" stroke="#9775fa" stroke-width="2" />
+<text x="72" y="627" font-size="21" fill="#ffffff">Token Alignment Heads</text>
+<text x="320" y="627" font-size="19" fill="#a8d8ea">B. Liu, W. Han, F. Chen et al.</text>
+<rect x="660" y="600" width="560" height="42" rx="6" fill="#2a2a4a" stroke="#4ecdc4" stroke-width="2" />
+<text x="672" y="627" font-size="21" fill="#ffffff">General Filter Heads</text>
+<text x="920" y="627" font-size="20" fill="#4ecdc4">Arnab Sen Sharma et al.</text>
+</svg>

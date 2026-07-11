@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="1280" height="720" viewBox="0 0 1280 720">
+<defs>
+<marker markerWidth="10" markerHeight="10" viewBox="-1 -5 10 10" orient="auto" id="d0">
+<path d="M0,-4 L8,0 L0,4" fill="#e0e0e0" />
+</marker>
+</defs>
+<rect x="0" y="0" width="1280" height="720" fill="#1a1a2e" />
+<use xlink:href="#d0" />
+<text x="640" y="44" font-size="28" fill="#ffd43b" text-anchor="middle" font-family="Helvetica" font-weight="bold">Generation outpaces validation in post-AGI science</text>
+<text x="640" y="78" font-size="21" fill="#a8d8ea" text-anchor="middle" font-family="Helvetica" font-weight="normal">Goal-evolving agents -&gt; Candidate discoveries</text>
+<text x="640" y="106" font-size="21" fill="#a8d8ea" text-anchor="middle" font-family="Helvetica" font-weight="normal">Candidate discoveries -&gt; Verification cascade</text>
+<text x="640" y="134" font-size="21" fill="#a8d8ea" text-anchor="middle" font-family="Helvetica" font-weight="normal">Verification cascade -&gt; Provisional-knowledge status</text>
+<text x="290" y="180" font-size="22" fill="#51cf66" text-anchor="middle" font-family="Helvetica" font-weight="bold">Generation throughput rising</text>
+<rect x="60" y="200" width="250" height="86" rx="10" ry="10" fill="#16213e" stroke="#9775fa" stroke-width="2" />
+<text x="185" y="232" font-size="23" fill="#ffffff" text-anchor="middle" font-family="Helvetica" font-weight="normal">RSI / AI-generating</text>
+<text x="185" y="260" font-size="23" fill="#ffffff" text-anchor="middle" font-family="Helvetica" font-weight="normal">algorithms</text>
+<rect x="360" y="200" width="250" height="86" rx="10" ry="10" fill="#16213e" stroke="#4ecdc4" stroke-width="2" />
+<text x="485" y="248" font-size="23" fill="#ffffff" text-anchor="middle" font-family="Helvetica" font-weight="normal">Goal-evolving agents</text>
+<rect x="660" y="200" width="250" height="86" rx="10" ry="10" fill="#16213e" stroke="#51cf66" stroke-width="2" />
+<text x="785" y="248" font-size="22" fill="#ffffff" text-anchor="middle" font-family="Helvetica" font-weight="normal">Candidate discoveries</text>
+<text x="290" y="420" font-size="22" fill="#ff6b6b" text-anchor="middle" font-family="Helvetica" font-weight="bold">Validation throughput flat</text>
+<rect x="60" y="440" width="290" height="86" rx="10" ry="10" fill="#16213e" stroke="#ff6b6b" stroke-width="2" />
+<text x="205" y="472" font-size="23" fill="#ffffff" text-anchor="middle" font-family="Helvetica" font-weight="normal">Human validation</text>
+<text x="205" y="500" font-size="23" fill="#ffffff" text-anchor="middle" font-family="Helvetica" font-weight="normal">capacity</text>
+<rect x="660" y="440" width="250" height="86" rx="10" ry="10" fill="#2a2a4a" stroke="#ffd43b" stroke-width="2" />
+<text x="785" y="472" font-size="22" fill="#ffd43b" text-anchor="middle" font-family="Helvetica" font-weight="bold">Verification cascade</text>
+<text x="785" y="500" font-size="21" fill="#e0e0e0" text-anchor="middle" font-family="Helvetica" font-weight="normal">Epistemic triage</text>
+<rect x="990" y="200" width="230" height="86" rx="10" ry="10" fill="#16213e" stroke="#a8d8ea" stroke-width="2" />
+<text x="1105" y="248" font-size="23" fill="#ffffff" text-anchor="middle" font-family="Helvetica" font-weight="normal">Verified record</text>
+<rect x="990" y="440" width="230" height="86" rx="10" ry="10" fill="#16213e" stroke="#9775fa" stroke-width="2" />
+<text x="1105" y="472" font-size="21" fill="#ffffff" text-anchor="middle" font-family="Helvetica" font-weight="normal">Provisional-knowledge</text>
+<text x="1105" y="500" font-size="21" fill="#ffffff" text-anchor="middle" font-family="Helvetica" font-weight="normal">status</text>
+<path d="M310,243 L358,243" stroke="#e0e0e0" stroke-width="3" fill="none" marker-end="url(#d0)" />
+<path d="M610,243 L658,243" stroke="#e0e0e0" stroke-width="3" fill="none" marker-end="url(#d0)" />
+<path d="M785,286 L785,438" stroke="#51cf66" stroke-width="3" fill="none" marker-end="url(#d0)" />
+<path d="M350,483 L658,483" stroke="#ff6b6b" stroke-width="3" fill="none" marker-end="url(#d0)" />
+<path d="M910,460 L988,270" stroke="#a8d8ea" stroke-width="3" fill="none" marker-end="url(#d0)" />
+<path d="M910,490 L988,483" stroke="#9775fa" stroke-width="3" fill="none" marker-end="url(#d0)" />
+<rect x="60" y="556" width="380" height="80" rx="10" ry="10" fill="#333344" stroke="#a8d8ea" stroke-width="2" />
+<text x="80" y="584" font-size="21" fill="#ffffff" text-anchor="start" font-family="Helvetica" font-weight="bold">The Verification Bottleneck</text>
+<text x="80" y="612" font-size="20" fill="#cccccc" text-anchor="start" font-family="Helvetica" font-weight="normal">Arul Murugan</text>
+<rect x="460" y="556" width="340" height="80" rx="10" ry="10" fill="#333344" stroke="#4ecdc4" stroke-width="2" />
+<text x="480" y="584" font-size="21" fill="#ffffff" text-anchor="start" font-family="Helvetica" font-weight="bold">RSI and Post-AGI Science</text>
+<text x="480" y="612" font-size="20" fill="#cccccc" text-anchor="start" font-family="Helvetica" font-weight="normal">Lewis Kirsch and Jeff Clune</text>
+<rect x="820" y="556" width="400" height="80" rx="10" ry="10" fill="#333344" stroke="#9775fa" stroke-width="2" />
+<text x="840" y="584" font-size="20" fill="#ffffff" text-anchor="start" font-family="Helvetica" font-weight="bold">Autonomous Goal-evolving Agents</text>
+<text x="840" y="612" font-size="20" fill="#cccccc" text-anchor="start" font-family="Helvetica" font-weight="normal">Yuanqi Du, Botao Yu, Tianyu Liu et al.</text>
+</svg>

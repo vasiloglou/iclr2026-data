@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="1280" height="720" viewBox="0 0 1280 720">
+<defs>
+</defs>
+<rect x="0" y="0" width="1280" height="720" fill="#1a1a2e" />
+<text x="50" y="50" font-size="28" fill="#ffffff" font-weight="bold">Saddle-to-saddle trajectory across architecture families</text>
+<text x="50" y="92" font-size="22" fill="#a8d8ea">Saddle escape -&gt; plateau exit</text>
+<text x="50" y="122" font-size="22" fill="#a8d8ea">Plateau exit -&gt; complexity increment</text>
+<text x="50" y="152" font-size="22" fill="#a8d8ea">Shared dynamics -&gt; cross-architecture simplicity bias</text>
+<rect x="99.58" y="201.0" width="140.84" height="98.0" rx="12" fill="#a8d8ea" stroke="#ffffff" stroke-width="2" />
+<text x="170" y="231.0" font-size="26" fill="#1a1a2e" text-anchor="middle" font-weight="bold">Initial</text>
+<text x="170" y="270.0" font-size="26" fill="#1a1a2e" text-anchor="middle" font-weight="bold">saddle</text>
+<rect x="349.58" y="201.0" width="140.84" height="98.0" rx="12" fill="#ffd43b" stroke="#ffffff" stroke-width="2" />
+<text x="420" y="231.0" font-size="26" fill="#1a1a2e" text-anchor="middle" font-weight="bold">Plateau</text>
+<text x="420" y="270.0" font-size="26" fill="#1a1a2e" text-anchor="middle" font-weight="bold">phase</text>
+<rect x="607.64" y="201.0" width="124.72" height="98.0" rx="12" fill="#ff6b6b" stroke="#ffffff" stroke-width="2" />
+<text x="670" y="231.0" font-size="26" fill="#1a1a2e" text-anchor="middle" font-weight="bold">Saddle</text>
+<text x="670" y="270.0" font-size="26" fill="#1a1a2e" text-anchor="middle" font-weight="bold">escape</text>
+<rect x="825.4" y="201.0" width="189.2" height="98.0" rx="12" fill="#51cf66" stroke="#ffffff" stroke-width="2" />
+<text x="920" y="231.0" font-size="26" fill="#1a1a2e" text-anchor="middle" font-weight="bold">Complexity</text>
+<text x="920" y="270.0" font-size="26" fill="#1a1a2e" text-anchor="middle" font-weight="bold">increment</text>
+<rect x="1077.64" y="201.0" width="124.72" height="98.0" rx="12" fill="#9775fa" stroke="#ffffff" stroke-width="2" />
+<text x="1140" y="231.0" font-size="26" fill="#1a1a2e" text-anchor="middle" font-weight="bold">Next</text>
+<text x="1140" y="270.0" font-size="26" fill="#1a1a2e" text-anchor="middle" font-weight="bold">saddle</text>
+<path d="M240.42000000000002,250 L349.58,250" stroke="#4ecdc4" stroke-width="3" />
+<path d="M349.58,250 L341.867988908344,250" stroke="#4ecdc4" stroke-width="3" />
+<path d="M349.58,250 L341.8680135310692,250" stroke="#4ecdc4" stroke-width="3" />
+<path d="M349.58,250 L341.29045105397404,253.50476508077784 L341.29045105397404,246.49523491922216 Z" fill="#4ecdc4" />
+<path d="M490.41999999999996,250 L607.64,250" stroke="#4ecdc4" stroke-width="3" />
+<path d="M607.64,250 L599.927988908344,250" stroke="#4ecdc4" stroke-width="3" />
+<path d="M607.64,250 L599.9280135310693,250" stroke="#4ecdc4" stroke-width="3" />
+<path d="M607.64,250 L599.350451053974,253.50476508077784 L599.350451053974,246.49523491922216 Z" fill="#4ecdc4" />
+<path d="M732.36,250 L825.4,250" stroke="#4ecdc4" stroke-width="3" />
+<path d="M825.4,250 L817.687988908344,250" stroke="#4ecdc4" stroke-width="3" />
+<path d="M825.4,250 L817.6880135310693,250" stroke="#4ecdc4" stroke-width="3" />
+<path d="M825.4,250 L817.110451053974,253.50476508077784 L817.110451053974,246.49523491922216 Z" fill="#4ecdc4" />
+<path d="M1014.5999999999999,250 L1077.64,250" stroke="#4ecdc4" stroke-width="3" />
+<path d="M1077.64,250 L1069.927988908344,250" stroke="#4ecdc4" stroke-width="3" />
+<path d="M1077.64,250 L1069.9280135310694,250" stroke="#4ecdc4" stroke-width="3" />
+<path d="M1077.64,250 L1069.3504510539742,253.50476508077784 L1069.3504510539742,246.49523491922216 Z" fill="#4ecdc4" />
+<rect x="280.0" y="412.0" width="720" height="56.0" rx="12" fill="#4ecdc4" stroke="#ffffff" stroke-width="2" />
+<text x="640" y="442.0" font-size="24" fill="#1a1a2e" text-anchor="middle" font-weight="bold">Linear / ReLU / conv / attention families</text>
+<path d="M1140.0,299.0 L640,408.0" stroke="#9775fa" stroke-width="3" />
+<path d="M640,408.0 L648.5232417677264,408.0" stroke="#9775fa" stroke-width="3" />
+<path d="M640,408.0 L646.546808663615,408.0" stroke="#9775fa" stroke-width="3" />
+<path d="M640,408.0 L647.3528203547145,402.8100064709773 L648.8458327435275,409.6586871536059 Z" fill="#9775fa" />
+<rect x="360.0" y="532.0" width="560" height="56.0" rx="12" fill="#ffd43b" stroke="#ffffff" stroke-width="2" />
+<text x="640" y="562.0" font-size="24" fill="#1a1a2e" text-anchor="middle" font-weight="bold">Progressive feature acquisition</text>
+<path d="M640,468.0 L640,525" stroke="#ffd43b" stroke-width="3" />
+<path d="M640,525 L644.6394918818955,525" stroke="#ffd43b" stroke-width="3" />
+<path d="M640,525 L635.3604671891419,525" stroke="#ffd43b" stroke-width="3" />
+<path d="M640,525 L636.4952349192222,516.710451053974 L643.5047650807778,516.710451053974 Z" fill="#ffd43b" />
+<text x="420" y="170" font-size="20" fill="#cccccc" text-anchor="middle">loss plateau</text>
+<text x="670" y="170" font-size="20" fill="#cccccc" text-anchor="middle">plateau exit</text>
+<rect x="920" y="40" width="320" height="96" rx="10" fill="#2a2a4a" stroke="#4ecdc4" stroke-width="2" />
+<text x="934" y="70" font-size="20" fill="#ffffff">Saddle-to-Saddle Dynamics</text>
+<text x="934" y="94" font-size="20" fill="#ffffff">Explains A Simplicity Bias</text>
+<text x="934" y="120" font-size="20" fill="#a8d8ea">Zhang, Saxe, Latham</text>
+</svg>

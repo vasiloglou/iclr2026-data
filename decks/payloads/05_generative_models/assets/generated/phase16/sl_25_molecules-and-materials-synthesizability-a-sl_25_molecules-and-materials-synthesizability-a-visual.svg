@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="1280" height="720" viewBox="0 0 1280 720">
+<defs>
+<marker markerWidth="10" markerHeight="10" viewBox="-1 -5 10 10" orient="auto" id="d0">
+<path d="M-1,-5 L9,0 L-1,5 Z" fill="#ffd43b" />
+</marker>
+</defs>
+<rect x="0" y="0" width="1280" height="720" fill="#16213e" />
+<use xlink:href="#d0" />
+<text x="40" y="48" font-size="30" fill="#ffffff" font-family="sans-serif" font-weight="bold">Synthesizability as the real scoreboard</text>
+<text x="40" y="86" font-size="22" fill="#a8d8ea" font-family="sans-serif">Diffusion/flow generator -&gt; Synthesizability constraint</text>
+<text x="40" y="116" font-size="22" fill="#a8d8ea" font-family="sans-serif">Synthesizability constraint -&gt; Drug-discovery objective</text>
+<text x="40" y="146" font-size="22" fill="#a8d8ea" font-family="sans-serif">Sample-quality axis -&gt; insufficient for validity</text>
+<rect x="70" y="200" width="470" height="380" fill="#1a1a2e" stroke="#333344" stroke-width="2" rx="8" />
+<path d="M110,540 L520,540" stroke="#cccccc" stroke-width="2" marker-end="url(#d0)" />
+<path d="M110,540 L110,220" stroke="#cccccc" stroke-width="2" marker-end="url(#d0)" />
+<text x="130" y="566" font-size="20" fill="#e0e0e0" font-family="sans-serif">Sample-quality axis</text>
+<text x="82" y="230" font-size="20" fill="#e0e0e0" font-family="sans-serif" transform="rotate(-90 82 230)">Validity</text>
+<circle cx="430" cy="500" r="11" fill="#ff6b6b" />
+<text x="270" y="520" font-size="20" fill="#ff6b6b" font-family="sans-serif">unconstrained</text>
+<circle cx="450" cy="290" r="11" fill="#51cf66" />
+<text x="250" y="280" font-size="20" fill="#51cf66" font-family="sans-serif">hard-constraint</text>
+<rect x="620" y="200" width="414.88" height="137.0" fill="#2a2a4a" stroke="#9775fa" stroke-width="2" rx="8" />
+<text x="634" y="228.0" font-size="26" fill="#ffffff" font-family="sans-serif" font-weight="bold">Diffusion/flow generator</text>
+<text x="634" y="267.0" font-size="26" fill="#ffffff" font-family="sans-serif" font-weight="normal">InVirtuoGen</text>
+<text x="634" y="306.0" font-size="26" fill="#ffffff" font-family="sans-serif" font-weight="normal">Rekesh, Cretu, Shevchuk</text>
+<rect x="620" y="360" width="463.24" height="137.0" fill="#2a2a4a" stroke="#9775fa" stroke-width="2" rx="8" />
+<text x="634" y="388.0" font-size="26" fill="#4ecdc4" font-family="sans-serif" font-weight="bold">Synthesizability constraint</text>
+<text x="634" y="427.0" font-size="26" fill="#4ecdc4" font-family="sans-serif" font-weight="normal">CASAL</text>
+<text x="634" y="466.0" font-size="26" fill="#4ecdc4" font-family="sans-serif" font-weight="normal">Liu, Wu, Gao</text>
+<rect x="620" y="520" width="431.0" height="137.0" fill="#2a2a4a" stroke="#9775fa" stroke-width="2" rx="8" />
+<text x="634" y="548.0" font-size="26" fill="#ffd43b" font-family="sans-serif" font-weight="bold">Drug-discovery objective</text>
+<text x="634" y="587.0" font-size="26" fill="#ffd43b" font-family="sans-serif" font-weight="normal">Causal Score Conditioning</text>
+<text x="634" y="626.0" font-size="26" fill="#ffd43b" font-family="sans-serif" font-weight="normal">Nam, Mate, Toshev</text>
+<rect x="1020" y="210" width="238.8" height="50" fill="#16213e" stroke="#a8d8ea" stroke-width="2" rx="6" />
+<text x="1032" y="242" font-size="20" fill="#a8d8ea" font-family="sans-serif">Folding &amp; docking</text>
+<rect x="1020" y="310" width="263.6" height="50" fill="#16213e" stroke="#a8d8ea" stroke-width="2" rx="6" />
+<text x="1032" y="342" font-size="20" fill="#a8d8ea" font-family="sans-serif">Atomistic co-design</text>
+<rect x="1020" y="410" width="350.4" height="50" fill="#16213e" stroke="#a8d8ea" stroke-width="2" rx="6" />
+<text x="1032" y="442" font-size="20" fill="#a8d8ea" font-family="sans-serif">Synthesizable 3D molecules</text>
+<rect x="1020" y="510" width="77.6" height="50" fill="#16213e" stroke="#a8d8ea" stroke-width="2" rx="6" />
+<text x="1032" y="542" font-size="20" fill="#a8d8ea" font-family="sans-serif">MOFs</text>
+<path d="M827.44,337.0 L827.44,360" stroke="#ffd43b" stroke-width="3" marker-end="url(#d0)" />
+<path d="M851.62,497.0 L851.62,520" stroke="#ffd43b" stroke-width="3" marker-end="url(#d0)" />
+</svg>

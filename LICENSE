@@ -1,0 +1,6 @@
+This public conference data release uses a split license model.
+
+- Paper metadata and source-paper-derived metadata: CC-BY-4.0.
+- Pipeline-generated analysis, decks, manifests, and narration artifacts: CC-BY-SA-4.0.
+
+See NOTICE.md and public_repo_manifest.json for per-artifact provenance.

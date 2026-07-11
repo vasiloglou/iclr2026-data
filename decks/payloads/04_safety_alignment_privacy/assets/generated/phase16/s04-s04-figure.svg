@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="1280" height="720" viewBox="0 0 1280 720">
+<defs>
+</defs>
+<rect x="0" y="0" width="1280" height="720" fill="#1a1a2e" />
+<rect x="0" y="0" width="1280" height="70" fill="#16213e" />
+<text x="30" y="32" font-size="26" fill="#ffd43b" font-family="sans-serif">New ICLR 2026 benchmarks</text>
+<text x="30" y="56" font-size="18" fill="#a8d8ea" font-family="sans-serif">A2ASecBench, MCP-SafetyBench, MCP Security Bench</text>
+<rect x="60" y="90" width="320" height="40" rx="8" fill="#2a2a4a" stroke="#ff6b6b" />
+<text x="74" y="116" font-size="18" fill="#ff6b6b" font-family="sans-serif">evidence source</text>
+<path d="M380,110 L480,110" stroke="#e0e0e0" stroke-width="2" />
+<text x="386" y="116" font-size="20" fill="#e0e0e0">&gt;</text>
+<rect x="480" y="90" width="320" height="40" rx="8" fill="#2a2a4a" stroke="#4ecdc4" />
+<text x="494" y="116" font-size="18" fill="#4ecdc4" font-family="sans-serif">evaluation dimension</text>
+<path d="M800,110 L900,110" stroke="#e0e0e0" stroke-width="2" />
+<text x="806" y="116" font-size="20" fill="#e0e0e0">&gt;</text>
+<rect x="900" y="90" width="320" height="40" rx="8" fill="#2a2a4a" stroke="#51cf66" />
+<text x="914" y="116" font-size="18" fill="#51cf66" font-family="sans-serif">deployment implication</text>
+<text x="478" y="162" font-size="18" fill="#cccccc" font-family="sans-serif">A2A</text>
+<text x="618" y="162" font-size="18" fill="#cccccc" font-family="sans-serif">MCP</text>
+<text x="758" y="162" font-size="18" fill="#cccccc" font-family="sans-serif">blind-goal</text>
+<text x="898" y="162" font-size="18" fill="#cccccc" font-family="sans-serif">dark-pattern</text>
+<text x="1038" y="162" font-size="18" fill="#cccccc" font-family="sans-serif">multi-turn</text>
+<rect x="40" y="170" width="420" height="50" rx="6" fill="#2a2a4a" stroke="#333344" />
+<text x="50" y="203" font-size="18" fill="#a8d8ea" font-family="sans-serif">A2ASecBench</text>
+<rect x="470" y="170" width="132" height="50" rx="6" fill="#51cf66" stroke="#333344" />
+<text x="526.0" y="204" font-size="20" fill="#1a1a2e" font-family="sans-serif">X</text>
+<rect x="610" y="170" width="132" height="50" rx="6" fill="#16213e" stroke="#333344" />
+<rect x="750" y="170" width="132" height="50" rx="6" fill="#16213e" stroke="#333344" />
+<rect x="890" y="170" width="132" height="50" rx="6" fill="#16213e" stroke="#333344" />
+<rect x="1030" y="170" width="132" height="50" rx="6" fill="#16213e" stroke="#333344" />
+<rect x="40" y="226" width="420" height="50" rx="6" fill="#2a2a4a" stroke="#333344" />
+<text x="50" y="259" font-size="18" fill="#a8d8ea" font-family="sans-serif">MCP-SafetyBench</text>
+<rect x="470" y="226" width="132" height="50" rx="6" fill="#16213e" stroke="#333344" />
+<rect x="610" y="226" width="132" height="50" rx="6" fill="#51cf66" stroke="#333344" />
+<text x="666.0" y="260" font-size="20" fill="#1a1a2e" font-family="sans-serif">X</text>
+<rect x="750" y="226" width="132" height="50" rx="6" fill="#16213e" stroke="#333344" />
+<rect x="890" y="226" width="132" height="50" rx="6" fill="#16213e" stroke="#333344" />
+<rect x="1030" y="226" width="132" height="50" rx="6" fill="#16213e" stroke="#333344" />
+<rect x="40" y="282" width="420" height="50" rx="6" fill="#2a2a4a" stroke="#333344" />
+<text x="50" y="315" font-size="18" fill="#a8d8ea" font-family="sans-serif">MCP Security Bench / MSB</text>
+<rect x="470" y="282" width="132" height="50" rx="6" fill="#16213e" stroke="#333344" />
+<rect x="610" y="282" width="132" height="50" rx="6" fill="#51cf66" stroke="#333344" />
+<text x="666.0" y="316" font-size="20" fill="#1a1a2e" font-family="sans-serif">X</text>
+<rect x="750" y="282" width="132" height="50" rx="6" fill="#16213e" stroke="#333344" />
+<rect x="890" y="282" width="132" height="50" rx="6" fill="#16213e" stroke="#333344" />
+<rect x="1030" y="282" width="132" height="50" rx="6" fill="#51cf66" stroke="#333344" />
+<text x="1086.0" y="316" font-size="20" fill="#1a1a2e" font-family="sans-serif">X</text>
+<rect x="40" y="338" width="420" height="50" rx="6" fill="#2a2a4a" stroke="#333344" />
+<text x="50" y="371" font-size="18" fill="#a8d8ea" font-family="sans-serif">BLIND-ACT</text>
+<rect x="470" y="338" width="132" height="50" rx="6" fill="#16213e" stroke="#333344" />
+<rect x="610" y="338" width="132" height="50" rx="6" fill="#16213e" stroke="#333344" />
+<rect x="750" y="338" width="132" height="50" rx="6" fill="#51cf66" stroke="#333344" />
+<text x="806.0" y="372" font-size="20" fill="#1a1a2e" font-family="sans-serif">X</text>
+<rect x="890" y="338" width="132" height="50" rx="6" fill="#16213e" stroke="#333344" />
+<rect x="1030" y="338" width="132" height="50" rx="6" fill="#16213e" stroke="#333344" />
+<rect x="40" y="394" width="420" height="50" rx="6" fill="#2a2a4a" stroke="#333344" />
+<text x="50" y="427" font-size="18" fill="#a8d8ea" font-family="sans-serif">DECEPTICON</text>
+<rect x="470" y="394" width="132" height="50" rx="6" fill="#16213e" stroke="#333344" />
+<rect x="610" y="394" width="132" height="50" rx="6" fill="#16213e" stroke="#333344" />
+<rect x="750" y="394" width="132" height="50" rx="6" fill="#16213e" stroke="#333344" />
+<rect x="890" y="394" width="132" height="50" rx="6" fill="#51cf66" stroke="#333344" />
+<text x="946.0" y="428" font-size="20" fill="#1a1a2e" font-family="sans-serif">X</text>
+<rect x="1030" y="394" width="132" height="50" rx="6" fill="#16213e" stroke="#333344" />
+<rect x="40" y="450" width="420" height="50" rx="6" fill="#2a2a4a" stroke="#333344" />
+<text x="50" y="483" font-size="18" fill="#a8d8ea" font-family="sans-serif">OpenAgentSafety</text>
+<rect x="470" y="450" width="132" height="50" rx="6" fill="#16213e" stroke="#333344" />
+<rect x="610" y="450" width="132" height="50" rx="6" fill="#16213e" stroke="#333344" />
+<rect x="750" y="450" width="132" height="50" rx="6" fill="#16213e" stroke="#333344" />
+<rect x="890" y="450" width="132" height="50" rx="6" fill="#16213e" stroke="#333344" />
+<rect x="1030" y="450" width="132" height="50" rx="6" fill="#51cf66" stroke="#333344" />
+<text x="1086.0" y="484" font-size="20" fill="#1a1a2e" font-family="sans-serif">X</text>
+<rect x="40" y="510" width="720" height="150" rx="10" fill="#16213e" stroke="#9775fa" />
+<text x="56" y="548" font-size="18" fill="#ffffff" font-family="sans-serif">A2ASecBench protocol-aware security benchmark</text>
+<text x="56" y="580" font-size="18" fill="#ffffff" font-family="sans-serif">Agent/protocol benchmark coverage evidence from A2ASecBench</text>
+<text x="56" y="612" font-size="18" fill="#4ecdc4" font-family="sans-serif">evidence guides controls</text>
+<text x="56" y="638" font-size="18" fill="#ff6b6b" font-family="sans-serif">A2ASecBench A2A-MAS adversarial trials</text>
+<rect x="780" y="520" width="460" height="130" rx="10" fill="#2a2a4a" stroke="#4ecdc4" />
+<text x="796" y="548" font-size="18" fill="#ffd43b" font-family="sans-serif">Contributors</text>
+<text x="796" y="576" font-size="18" fill="#e0e0e0" font-family="sans-serif">Aditya Bharat Soni</text>
+<text x="796" y="594" font-size="18" fill="#e0e0e0" font-family="sans-serif">Besmira Nushi</text>
+</svg>

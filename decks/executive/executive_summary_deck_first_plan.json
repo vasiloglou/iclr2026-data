@@ -1,0 +1,491 @@
+{
+  "schema_version": 1,
+  "presentation_id": "iclr2026_executive_summary_deck_first",
+  "selection_policy": {
+    "short_duration_minutes": 15,
+    "long_duration_minutes": 30,
+    "short_spine_count": 8,
+    "long_expansion_count": 3,
+    "evidence_policy": "Use direct transcript quotes only when available; otherwise use tight paraphrases from transcript or exhaustive-summary records with source locators.",
+    "image_policy": "Executive-summary production requires at least 8 GenAI-generated raster images per deck, recorded in decks/executive_summary_genai_images_manifest.json and proved by each deck's premium_image_receipt.json. Images should use source-bound prompts and receive Gemini, GPT-5, Claude, and Qwen review before final release."
+  },
+  "candidate_pool": [
+    {
+      "lesson_id": "exec_lesson_01_systems_unit",
+      "slide_title": "The Unit Of Progress Is The System",
+      "distilled_message": "ICLR 2026 makes the model-plus-system stack the real unit of progress and risk.",
+      "topic_ids": [
+        "02_agentic_systems",
+        "03_evaluation_benchmarks_data",
+        "04_safety_alignment_privacy"
+      ],
+      "evidence_kind": "tight_paraphrase",
+      "source_anchor": "Agentic systems transcripts, Summary and Key Points",
+      "source_locator": "analysis/exhaustive_summaries/02_agentic_systems__transcripts.md#summary",
+      "evidence_text": "Agentic evidence reframes autonomy as environments, tools, memory, verifiers, monitors, incentives, and governance around the model.",
+      "decision_implication": "Review systems as composed products, not isolated model checkpoints.",
+      "slide_bullets": [
+        "A stronger model is only one component of a reliable AI system.",
+        "Tools, memory, environments, monitors, incentives, and governance now define deployment risk.",
+        "Leadership should fund system-level evidence before broad autonomy."
+      ],
+      "visual_role": "system_stack"
+    },
+    {
+      "lesson_id": "exec_lesson_02_verifier_bottleneck",
+      "slide_title": "Verifier Quality Is The Main Bottleneck",
+      "distilled_message": "Reasoning and agent gains are strongest where independent verifiers are cheap and weakest where judges are noisy.",
+      "topic_ids": [
+        "01_reasoning_post_training",
+        "02_agentic_systems",
+        "03_evaluation_benchmarks_data"
+      ],
+      "evidence_kind": "tight_paraphrase",
+      "source_anchor": "Reasoning transcripts, Notable Evidence on verifier design",
+      "source_locator": "analysis/exhaustive_summaries/01_reasoning_post_training__transcripts.md#notable-evidence",
+      "evidence_text": "Formal tools, compilers, unit tests, process rewards, and exact solvers enable progress, while weak learned rewards create reward hacking and false confidence.",
+      "decision_implication": "Invest in verifiers, calibration, and failure audits before scaling RL or agent autonomy.",
+      "slide_bullets": [
+        "Verifiable domains are moving fastest because feedback is independent.",
+        "Weak judges turn extra search and RL into reward hacking or false confidence.",
+        "The next platform asset is verifier quality, not just model capacity."
+      ],
+      "visual_role": "evaluation_ladder"
+    },
+    {
+      "lesson_id": "exec_lesson_03_evaluation_infrastructure",
+      "slide_title": "Evaluation Became Reliability Infrastructure",
+      "distilled_message": "Benchmarks are shifting from leaderboards to diagnostic infrastructure for deployed systems.",
+      "topic_ids": [
+        "03_evaluation_benchmarks_data",
+        "02_agentic_systems"
+      ],
+      "evidence_kind": "tight_paraphrase",
+      "source_anchor": "Evaluation transcripts, Summary and Key Points",
+      "source_locator": "analysis/exhaustive_summaries/03_evaluation_benchmarks_data__transcripts.md#summary",
+      "evidence_text": "The evaluation corpus emphasizes process traces, dynamic tasks, hidden splits, expert rubrics, uncertainty, cost, failure rates, and domain-specific success criteria.",
+      "decision_implication": "Use trajectory, cost, uncertainty, and tail-risk evidence in release gates.",
+      "slide_bullets": [
+        "A single average score no longer carries deployment meaning.",
+        "Process traces, uncertainty, cost, and failure recovery are now evaluation artifacts.",
+        "Release gates should be diagnostic, not leaderboard-only."
+      ],
+      "visual_role": "radial_signals"
+    },
+    {
+      "lesson_id": "exec_lesson_04_agents_need_guardrails",
+      "slide_title": "Agents Need Runtime Guardrails",
+      "distilled_message": "Agentic capability expands the attack surface through tools, GUIs, files, APIs, memory, and other agents.",
+      "topic_ids": [
+        "02_agentic_systems",
+        "04_safety_alignment_privacy"
+      ],
+      "evidence_kind": "tight_paraphrase",
+      "source_anchor": "Agentic systems transcripts, Safety and deployment-readiness narrative",
+      "source_locator": "analysis/exhaustive_summaries/02_agentic_systems__transcripts.md#narrative",
+      "evidence_text": "Prompt injection, visual injection, stale memory, invalid tool calls, unsafe action under pressure, and multi-agent coordination failures recur across realistic agent settings.",
+      "decision_implication": "Treat permissioning, monitoring, provenance, and escalation as product requirements.",
+      "slide_bullets": [
+        "Tool use makes agents useful and also creates the new risk surface.",
+        "Prompt injection, stale memory, unsafe actions, and coordination failures are recurring evidence.",
+        "Runtime permissions and escalation are part of the core architecture."
+      ],
+      "visual_role": "attack_surface"
+    },
+    {
+      "lesson_id": "exec_lesson_05_compute_as_budget",
+      "slide_title": "Reasoning Compute Is A Budgeted Control Loop",
+      "distilled_message": "Test-time compute helps when uncertainty, routing, memory, and verifiers decide where extra work is useful.",
+      "topic_ids": [
+        "01_reasoning_post_training",
+        "09_efficiency_systems_architectures"
+      ],
+      "evidence_kind": "tight_paraphrase",
+      "source_anchor": "Reasoning transcripts, Test-time compute and efficiency evidence",
+      "source_locator": "analysis/exhaustive_summaries/01_reasoning_post_training__transcripts.md#key-points",
+      "evidence_text": "Best-of-N, caches, decomposition, routing, and token budgets can improve results, but unstructured longer reasoning can plateau, overthink, or degrade under weak verifiers.",
+      "decision_implication": "Report accuracy against cost, latency, verifier quality, and failure mode, not tokens alone.",
+      "slide_bullets": [
+        "More thinking is useful only when the system knows when to spend it.",
+        "Routing, caches, decomposition, and verifiers define the compute-control loop.",
+        "Cost-performance curves should replace raw longer-is-better claims."
+      ],
+      "visual_role": "allocation_loop"
+    },
+    {
+      "lesson_id": "exec_lesson_06_world_state",
+      "slide_title": "Multimodal Systems Need World State",
+      "distilled_message": "Robust multimodal and embodied models require spatial, temporal, and action-conditioned state beyond static VQA.",
+      "topic_ids": [
+        "06_multimodal_spatial_vlm",
+        "11_rl_robotics_world_models"
+      ],
+      "evidence_kind": "tight_paraphrase",
+      "source_anchor": "Agentic systems transcripts, ENACT and embodied evidence",
+      "source_locator": "analysis/exhaustive_summaries/02_agentic_systems__transcripts.md#representative-examples",
+      "evidence_text": "Embodied and multimodal evidence reports failures in planning, visual grounding, temporal reasoning, long-horizon world modeling, partial observability, and physical affordances.",
+      "decision_implication": "Prioritize scene state, temporal memory, simulators, and action-conditioned evaluation for multimodal roadmaps.",
+      "slide_bullets": [
+        "Static image-question success can hide spatial and temporal brittleness.",
+        "World state, affordances, and action-conditioned memory are the new substrate.",
+        "Evaluation should include long-horizon state tracking and physical constraints."
+      ],
+      "visual_role": "world_model"
+    },
+    {
+      "lesson_id": "exec_lesson_07_science_workflows",
+      "slide_title": "Science Needs Workflow-Grade Evidence",
+      "distilled_message": "AI-for-science value is moving from isolated predictions to constrained, validated experimental workflows.",
+      "topic_ids": [
+        "07_ai_for_science",
+        "05_generative_models",
+        "03_evaluation_benchmarks_data"
+      ],
+      "evidence_kind": "tight_paraphrase",
+      "source_anchor": "Evaluation transcripts, domain-specific science and medicine evaluation",
+      "source_locator": "analysis/exhaustive_summaries/03_evaluation_benchmarks_data__transcripts.md#domain-specific-evaluation",
+      "evidence_text": "Scientific and medical benchmarks reject generic QA in favor of expert rubrics, formal checks, scientific claims, experiments, molecular geometry, and domain-specific validation.",
+      "decision_implication": "Ask whether models close an experimental loop, not whether they improve an isolated prediction metric.",
+      "slide_bullets": [
+        "Domain impact depends on validation, constraints, and experiment loops.",
+        "Generic QA is too weak for medicine, chemistry, biology, materials, and climate.",
+        "Fund workflows that connect model outputs to expert or lab feedback."
+      ],
+      "visual_role": "science_pipeline"
+    },
+    {
+      "lesson_id": "exec_lesson_08_release_governance",
+      "slide_title": "Release Governance Is Technical Work",
+      "distilled_message": "Openness, provenance, efficiency, privacy, and safety now shape whether AI systems can be trusted and adopted.",
+      "topic_ids": [
+        "12_open_science_society_post_agi",
+        "04_safety_alignment_privacy",
+        "09_efficiency_systems_architectures"
+      ],
+      "evidence_kind": "tight_paraphrase",
+      "source_anchor": "Evaluation transcripts, safety/privacy/fairness evaluation expansion",
+      "source_locator": "analysis/exhaustive_summaries/03_evaluation_benchmarks_data__transcripts.md#safety-privacy-fairness",
+      "evidence_text": "Evaluation evidence expands beyond toxicity into memory leakage, redaction trade-offs, scientific misuse, cultural bias, visual prompt injection, and multi-turn safety degradation.",
+      "decision_implication": "Make provenance, release staging, resource budgets, and misuse controls part of the technical launch checklist.",
+      "slide_bullets": [
+        "Trust is shaped by release design, provenance, cost, privacy, and misuse controls.",
+        "Safety evaluation is now multi-turn, multimodal, memory-aware, and domain-aware.",
+        "Governance choices belong in engineering review, not post-hoc policy notes."
+      ],
+      "visual_role": "openness_stack"
+    },
+    {
+      "lesson_id": "exec_lesson_09_constrained_generation",
+      "slide_title": "Generation Is Moving Toward Constraints",
+      "distilled_message": "Generative modeling is shifting from sample quality to validity, controllability, provenance, and domain constraints.",
+      "topic_ids": [
+        "05_generative_models",
+        "07_ai_for_science"
+      ],
+      "evidence_kind": "tight_paraphrase",
+      "source_anchor": "Evaluation transcripts, science benchmarks and molecular reasoning",
+      "source_locator": "analysis/exhaustive_summaries/03_evaluation_benchmarks_data__transcripts.md#notable-evidence",
+      "evidence_text": "Chemistry and molecular benchmarks emphasize graph, conformer, chirality, energy, DFT labels, and expert validation rather than generic sample plausibility.",
+      "decision_implication": "Evaluate generative systems by validity and downstream use, not only aesthetic or likelihood metrics.",
+      "slide_bullets": [
+        "Control is becoming objective-level and domain-level, not only prompt style.",
+        "Scientific generation needs synthesizable and valid candidates.",
+        "Evaluation should price provenance, constraints, and downstream utility."
+      ],
+      "visual_role": "constraint_triangle"
+    },
+    {
+      "lesson_id": "exec_lesson_10_interventional_interpretability",
+      "slide_title": "Interpretability Has To Become Interventional",
+      "distilled_message": "Representation work is most useful when it supports causal tests, interventions, debugging, and safety workflows.",
+      "topic_ids": [
+        "10_interpretability_representation",
+        "04_safety_alignment_privacy"
+      ],
+      "evidence_kind": "tight_paraphrase",
+      "source_anchor": "Reasoning transcripts, faithfulness and process-evidence caveats",
+      "source_locator": "analysis/exhaustive_summaries/01_reasoning_post_training__transcripts.md#risks-or-caveats",
+      "evidence_text": "The reasoning corpus cautions that generated traces can be unfaithful and that process evidence must be independently validated before it earns trust.",
+      "decision_implication": "Prefer interpretability artifacts that change predictions, catch failures, or support audit decisions.",
+      "slide_bullets": [
+        "Attractive traces and probes are not enough evidence of mechanism.",
+        "Useful interpretability changes behavior, catches failures, or verifies risk.",
+        "Debugging and safety workflows should own the interpretability acceptance test."
+      ],
+      "visual_role": "intervention_flow"
+    },
+    {
+      "lesson_id": "exec_lesson_11_conditional_scaling",
+      "slide_title": "Scaling Is Conditional",
+      "distilled_message": "Scale still matters, but dependable gains increasingly depend on data, structure, routing, rewards, and architecture.",
+      "topic_ids": [
+        "08_theory_optimization_structure",
+        "01_reasoning_post_training",
+        "09_efficiency_systems_architectures"
+      ],
+      "evidence_kind": "tight_paraphrase",
+      "source_anchor": "Reasoning transcripts, Key Points on small models and scaffolds",
+      "source_locator": "analysis/exhaustive_summaries/01_reasoning_post_training__transcripts.md#key-points",
+      "evidence_text": "Small or specialized models can rival larger systems when paired with scaffolds, caches, formal tools, process rewards, prefix adapters, or recursive decomposition.",
+      "decision_implication": "Compare scale investments against structure, routing, and verification investments on the same capability-cost curve.",
+      "slide_bullets": [
+        "Bigger remains useful, but it is no longer the whole operating theory.",
+        "Data regimes, structures, routing, and verifiers determine where scale transfers.",
+        "Investment choices should compare model size with system scaffolding."
+      ],
+      "visual_role": "conditional_scaling"
+    },
+    {
+      "lesson_id": "exec_lesson_12_multi_agent_contracts",
+      "slide_title": "Multi-Agent Teams Need Contracts",
+      "distilled_message": "Multi-agent systems help only when communication, topology, incentives, trust, and aggregation are engineered.",
+      "topic_ids": [
+        "02_agentic_systems",
+        "12_open_science_society_post_agi"
+      ],
+      "evidence_kind": "tight_paraphrase",
+      "source_anchor": "Agentic systems transcripts, Multi-agent autonomy narrative",
+      "source_locator": "analysis/exhaustive_summaries/02_agentic_systems__transcripts.md#narrative",
+      "evidence_text": "Multi-agent evidence shows both gains from specialization and failures from repetition, unresponsiveness, groupthink, shared errors, cheap talk, and weak aggregation.",
+      "decision_implication": "Do not scale agent teams without protocols, sanctions, trust models, and failure-correlation checks.",
+      "slide_bullets": [
+        "More agents do not automatically produce better work.",
+        "Communication fidelity, topology, incentives, and aggregation determine team value.",
+        "Trust infrastructure should be tested before multi-agent deployment."
+      ],
+      "visual_role": "operating_model"
+    }
+  ],
+  "short_spine": [
+    {
+      "lesson_id": "exec_lesson_01_systems_unit",
+      "slide_title": "The Unit Of Progress Is The System",
+      "distilled_message": "ICLR 2026 makes the model-plus-system stack the real unit of progress and risk.",
+      "topic_ids": [
+        "02_agentic_systems",
+        "03_evaluation_benchmarks_data",
+        "04_safety_alignment_privacy"
+      ],
+      "evidence_kind": "tight_paraphrase",
+      "source_anchor": "Agentic systems transcripts, Summary and Key Points",
+      "source_locator": "analysis/exhaustive_summaries/02_agentic_systems__transcripts.md#summary",
+      "evidence_text": "Agentic evidence reframes autonomy as environments, tools, memory, verifiers, monitors, incentives, and governance around the model.",
+      "decision_implication": "Review systems as composed products, not isolated model checkpoints.",
+      "slide_bullets": [
+        "A stronger model is only one component of a reliable AI system.",
+        "Tools, memory, environments, monitors, incentives, and governance now define deployment risk.",
+        "Leadership should fund system-level evidence before broad autonomy."
+      ],
+      "visual_role": "system_stack"
+    },
+    {
+      "lesson_id": "exec_lesson_02_verifier_bottleneck",
+      "slide_title": "Verifier Quality Is The Main Bottleneck",
+      "distilled_message": "Reasoning and agent gains are strongest where independent verifiers are cheap and weakest where judges are noisy.",
+      "topic_ids": [
+        "01_reasoning_post_training",
+        "02_agentic_systems",
+        "03_evaluation_benchmarks_data"
+      ],
+      "evidence_kind": "tight_paraphrase",
+      "source_anchor": "Reasoning transcripts, Notable Evidence on verifier design",
+      "source_locator": "analysis/exhaustive_summaries/01_reasoning_post_training__transcripts.md#notable-evidence",
+      "evidence_text": "Formal tools, compilers, unit tests, process rewards, and exact solvers enable progress, while weak learned rewards create reward hacking and false confidence.",
+      "decision_implication": "Invest in verifiers, calibration, and failure audits before scaling RL or agent autonomy.",
+      "slide_bullets": [
+        "Verifiable domains are moving fastest because feedback is independent.",
+        "Weak judges turn extra search and RL into reward hacking or false confidence.",
+        "The next platform asset is verifier quality, not just model capacity."
+      ],
+      "visual_role": "evaluation_ladder"
+    },
+    {
+      "lesson_id": "exec_lesson_03_evaluation_infrastructure",
+      "slide_title": "Evaluation Became Reliability Infrastructure",
+      "distilled_message": "Benchmarks are shifting from leaderboards to diagnostic infrastructure for deployed systems.",
+      "topic_ids": [
+        "03_evaluation_benchmarks_data",
+        "02_agentic_systems"
+      ],
+      "evidence_kind": "tight_paraphrase",
+      "source_anchor": "Evaluation transcripts, Summary and Key Points",
+      "source_locator": "analysis/exhaustive_summaries/03_evaluation_benchmarks_data__transcripts.md#summary",
+      "evidence_text": "The evaluation corpus emphasizes process traces, dynamic tasks, hidden splits, expert rubrics, uncertainty, cost, failure rates, and domain-specific success criteria.",
+      "decision_implication": "Use trajectory, cost, uncertainty, and tail-risk evidence in release gates.",
+      "slide_bullets": [
+        "A single average score no longer carries deployment meaning.",
+        "Process traces, uncertainty, cost, and failure recovery are now evaluation artifacts.",
+        "Release gates should be diagnostic, not leaderboard-only."
+      ],
+      "visual_role": "radial_signals"
+    },
+    {
+      "lesson_id": "exec_lesson_04_agents_need_guardrails",
+      "slide_title": "Agents Need Runtime Guardrails",
+      "distilled_message": "Agentic capability expands the attack surface through tools, GUIs, files, APIs, memory, and other agents.",
+      "topic_ids": [
+        "02_agentic_systems",
+        "04_safety_alignment_privacy"
+      ],
+      "evidence_kind": "tight_paraphrase",
+      "source_anchor": "Agentic systems transcripts, Safety and deployment-readiness narrative",
+      "source_locator": "analysis/exhaustive_summaries/02_agentic_systems__transcripts.md#narrative",
+      "evidence_text": "Prompt injection, visual injection, stale memory, invalid tool calls, unsafe action under pressure, and multi-agent coordination failures recur across realistic agent settings.",
+      "decision_implication": "Treat permissioning, monitoring, provenance, and escalation as product requirements.",
+      "slide_bullets": [
+        "Tool use makes agents useful and also creates the new risk surface.",
+        "Prompt injection, stale memory, unsafe actions, and coordination failures are recurring evidence.",
+        "Runtime permissions and escalation are part of the core architecture."
+      ],
+      "visual_role": "attack_surface"
+    },
+    {
+      "lesson_id": "exec_lesson_05_compute_as_budget",
+      "slide_title": "Reasoning Compute Is A Budgeted Control Loop",
+      "distilled_message": "Test-time compute helps when uncertainty, routing, memory, and verifiers decide where extra work is useful.",
+      "topic_ids": [
+        "01_reasoning_post_training",
+        "09_efficiency_systems_architectures"
+      ],
+      "evidence_kind": "tight_paraphrase",
+      "source_anchor": "Reasoning transcripts, Test-time compute and efficiency evidence",
+      "source_locator": "analysis/exhaustive_summaries/01_reasoning_post_training__transcripts.md#key-points",
+      "evidence_text": "Best-of-N, caches, decomposition, routing, and token budgets can improve results, but unstructured longer reasoning can plateau, overthink, or degrade under weak verifiers.",
+      "decision_implication": "Report accuracy against cost, latency, verifier quality, and failure mode, not tokens alone.",
+      "slide_bullets": [
+        "More thinking is useful only when the system knows when to spend it.",
+        "Routing, caches, decomposition, and verifiers define the compute-control loop.",
+        "Cost-performance curves should replace raw longer-is-better claims."
+      ],
+      "visual_role": "allocation_loop"
+    },
+    {
+      "lesson_id": "exec_lesson_06_world_state",
+      "slide_title": "Multimodal Systems Need World State",
+      "distilled_message": "Robust multimodal and embodied models require spatial, temporal, and action-conditioned state beyond static VQA.",
+      "topic_ids": [
+        "06_multimodal_spatial_vlm",
+        "11_rl_robotics_world_models"
+      ],
+      "evidence_kind": "tight_paraphrase",
+      "source_anchor": "Agentic systems transcripts, ENACT and embodied evidence",
+      "source_locator": "analysis/exhaustive_summaries/02_agentic_systems__transcripts.md#representative-examples",
+      "evidence_text": "Embodied and multimodal evidence reports failures in planning, visual grounding, temporal reasoning, long-horizon world modeling, partial observability, and physical affordances.",
+      "decision_implication": "Prioritize scene state, temporal memory, simulators, and action-conditioned evaluation for multimodal roadmaps.",
+      "slide_bullets": [
+        "Static image-question success can hide spatial and temporal brittleness.",
+        "World state, affordances, and action-conditioned memory are the new substrate.",
+        "Evaluation should include long-horizon state tracking and physical constraints."
+      ],
+      "visual_role": "world_model"
+    },
+    {
+      "lesson_id": "exec_lesson_07_science_workflows",
+      "slide_title": "Science Needs Workflow-Grade Evidence",
+      "distilled_message": "AI-for-science value is moving from isolated predictions to constrained, validated experimental workflows.",
+      "topic_ids": [
+        "07_ai_for_science",
+        "05_generative_models",
+        "03_evaluation_benchmarks_data"
+      ],
+      "evidence_kind": "tight_paraphrase",
+      "source_anchor": "Evaluation transcripts, domain-specific science and medicine evaluation",
+      "source_locator": "analysis/exhaustive_summaries/03_evaluation_benchmarks_data__transcripts.md#domain-specific-evaluation",
+      "evidence_text": "Scientific and medical benchmarks reject generic QA in favor of expert rubrics, formal checks, scientific claims, experiments, molecular geometry, and domain-specific validation.",
+      "decision_implication": "Ask whether models close an experimental loop, not whether they improve an isolated prediction metric.",
+      "slide_bullets": [
+        "Domain impact depends on validation, constraints, and experiment loops.",
+        "Generic QA is too weak for medicine, chemistry, biology, materials, and climate.",
+        "Fund workflows that connect model outputs to expert or lab feedback."
+      ],
+      "visual_role": "science_pipeline"
+    },
+    {
+      "lesson_id": "exec_lesson_08_release_governance",
+      "slide_title": "Release Governance Is Technical Work",
+      "distilled_message": "Openness, provenance, efficiency, privacy, and safety now shape whether AI systems can be trusted and adopted.",
+      "topic_ids": [
+        "12_open_science_society_post_agi",
+        "04_safety_alignment_privacy",
+        "09_efficiency_systems_architectures"
+      ],
+      "evidence_kind": "tight_paraphrase",
+      "source_anchor": "Evaluation transcripts, safety/privacy/fairness evaluation expansion",
+      "source_locator": "analysis/exhaustive_summaries/03_evaluation_benchmarks_data__transcripts.md#safety-privacy-fairness",
+      "evidence_text": "Evaluation evidence expands beyond toxicity into memory leakage, redaction trade-offs, scientific misuse, cultural bias, visual prompt injection, and multi-turn safety degradation.",
+      "decision_implication": "Make provenance, release staging, resource budgets, and misuse controls part of the technical launch checklist.",
+      "slide_bullets": [
+        "Trust is shaped by release design, provenance, cost, privacy, and misuse controls.",
+        "Safety evaluation is now multi-turn, multimodal, memory-aware, and domain-aware.",
+        "Governance choices belong in engineering review, not post-hoc policy notes."
+      ],
+      "visual_role": "openness_stack"
+    }
+  ],
+  "long_expansions": [
+    {
+      "lesson_id": "exec_lesson_09_constrained_generation",
+      "slide_title": "Generation Is Moving Toward Constraints",
+      "distilled_message": "Generative modeling is shifting from sample quality to validity, controllability, provenance, and domain constraints.",
+      "topic_ids": [
+        "05_generative_models",
+        "07_ai_for_science"
+      ],
+      "evidence_kind": "tight_paraphrase",
+      "source_anchor": "Evaluation transcripts, science benchmarks and molecular reasoning",
+      "source_locator": "analysis/exhaustive_summaries/03_evaluation_benchmarks_data__transcripts.md#notable-evidence",
+      "evidence_text": "Chemistry and molecular benchmarks emphasize graph, conformer, chirality, energy, DFT labels, and expert validation rather than generic sample plausibility.",
+      "decision_implication": "Evaluate generative systems by validity and downstream use, not only aesthetic or likelihood metrics.",
+      "slide_bullets": [
+        "Control is becoming objective-level and domain-level, not only prompt style.",
+        "Scientific generation needs synthesizable and valid candidates.",
+        "Evaluation should price provenance, constraints, and downstream utility."
+      ],
+      "visual_role": "constraint_triangle"
+    },
+    {
+      "lesson_id": "exec_lesson_10_interventional_interpretability",
+      "slide_title": "Interpretability Has To Become Interventional",
+      "distilled_message": "Representation work is most useful when it supports causal tests, interventions, debugging, and safety workflows.",
+      "topic_ids": [
+        "10_interpretability_representation",
+        "04_safety_alignment_privacy"
+      ],
+      "evidence_kind": "tight_paraphrase",
+      "source_anchor": "Reasoning transcripts, faithfulness and process-evidence caveats",
+      "source_locator": "analysis/exhaustive_summaries/01_reasoning_post_training__transcripts.md#risks-or-caveats",
+      "evidence_text": "The reasoning corpus cautions that generated traces can be unfaithful and that process evidence must be independently validated before it earns trust.",
+      "decision_implication": "Prefer interpretability artifacts that change predictions, catch failures, or support audit decisions.",
+      "slide_bullets": [
+        "Attractive traces and probes are not enough evidence of mechanism.",
+        "Useful interpretability changes behavior, catches failures, or verifies risk.",
+        "Debugging and safety workflows should own the interpretability acceptance test."
+      ],
+      "visual_role": "intervention_flow"
+    },
+    {
+      "lesson_id": "exec_lesson_11_conditional_scaling",
+      "slide_title": "Scaling Is Conditional",
+      "distilled_message": "Scale still matters, but dependable gains increasingly depend on data, structure, routing, rewards, and architecture.",
+      "topic_ids": [
+        "08_theory_optimization_structure",
+        "01_reasoning_post_training",
+        "09_efficiency_systems_architectures"
+      ],
+      "evidence_kind": "tight_paraphrase",
+      "source_anchor": "Reasoning transcripts, Key Points on small models and scaffolds",
+      "source_locator": "analysis/exhaustive_summaries/01_reasoning_post_training__transcripts.md#key-points",
+      "evidence_text": "Small or specialized models can rival larger systems when paired with scaffolds, caches, formal tools, process rewards, prefix adapters, or recursive decomposition.",
+      "decision_implication": "Compare scale investments against structure, routing, and verification investments on the same capability-cost curve.",
+      "slide_bullets": [
+        "Bigger remains useful, but it is no longer the whole operating theory.",
+        "Data regimes, structures, routing, and verifiers determine where scale transfers.",
+        "Investment choices should compare model size with system scaffolding."
+      ],
+      "visual_role": "conditional_scaling"
+    }
+  ],
+  "deferred_candidate_lessons": [
+    "exec_lesson_12_multi_agent_contracts"
+  ]
+}

@@ -1,0 +1,13 @@
+services:
+  public-research-tools:
+    image: python:3.11-slim
+    working_dir: /workspace
+    volumes:
+      - ..:/workspace/public-bundle:ro
+      - ./outputs:/workspace/outputs
+    environment:
+      DOC_PATH: /workspace/public-bundle
+      WEB_SEARCH_ENABLED: "false"
+      report_source: local
+      LLM_PROVIDER_KEY: ${LLM_PROVIDER_KEY:-}
+    command: python -c "print('Mount the public bundle and run the documented scripts from your platform checkout.')"

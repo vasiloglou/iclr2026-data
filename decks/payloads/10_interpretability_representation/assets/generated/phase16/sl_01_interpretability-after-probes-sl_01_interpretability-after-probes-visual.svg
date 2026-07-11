@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="1280" height="720" viewBox="0 0 1280 720">
+<defs>
+<marker markerWidth="10" markerHeight="10" viewBox="-1 -5 10 10" orient="auto" id="arr">
+<path d="M-1,-4 L8,0 L-1,4 Z" fill="#ffd43b" />
+</marker>
+</defs>
+<rect x="0" y="0" width="1280" height="720" fill="#1a1a2e" />
+<use xlink:href="#arr" />
+<text x="40" y="50" font-size="32" fill="#ffd43b" text-anchor="start" font-family="Helvetica" font-weight="bold">Interpretability after probes</text>
+<text x="40" y="90" font-size="22" fill="#a8d8ea" text-anchor="start" font-family="Helvetica" font-weight="normal">Representational Alignment -&gt; Interpretability after probes</text>
+<text x="40" y="120" font-size="22" fill="#a8d8ea" text-anchor="start" font-family="Helvetica" font-weight="normal">David Bau talk -&gt; Interpretability after probes</text>
+<rect x="60" y="170" width="420" height="90" rx="10" ry="10" fill="#2a2a4a" stroke="#9775fa" stroke-width="2" />
+<text x="76" y="208" font-size="24" fill="#ffffff" text-anchor="start" font-family="Helvetica" font-weight="bold">Representational Alignment</text>
+<text x="76" y="238" font-size="20" fill="#cccccc" text-anchor="start" font-family="Helvetica" font-weight="normal">David Bau</text>
+<rect x="60" y="284" width="420" height="90" rx="10" ry="10" fill="#2a2a4a" stroke="#4ecdc4" stroke-width="2" />
+<text x="76" y="322" font-size="24" fill="#ffffff" text-anchor="start" font-family="Helvetica" font-weight="bold">Circuit Insights: Beyond Activations</text>
+<text x="76" y="352" font-size="20" fill="#cccccc" text-anchor="start" font-family="Helvetica" font-weight="normal">Elena Golimblevskaia, Aakriti Jain</text>
+<rect x="60" y="398" width="420" height="90" rx="10" ry="10" fill="#2a2a4a" stroke="#51cf66" stroke-width="2" />
+<text x="76" y="436" font-size="24" fill="#ffffff" text-anchor="start" font-family="Helvetica" font-weight="bold">From Data Statistics to Feature Geometry</text>
+<text x="76" y="466" font-size="20" fill="#cccccc" text-anchor="start" font-family="Helvetica" font-weight="normal">Bruno Puri et al.</text>
+<rect x="60" y="512" width="420" height="90" rx="10" ry="10" fill="#2a2a4a" stroke="#ff6b6b" stroke-width="2" />
+<text x="76" y="550" font-size="24" fill="#ffffff" text-anchor="start" font-family="Helvetica" font-weight="bold">Traces of Meaning and Binding in LLMs</text>
+<text x="76" y="580" font-size="20" fill="#cccccc" text-anchor="start" font-family="Helvetica" font-weight="normal">Ammar Ibrahim</text>
+<rect x="600" y="280" width="240" height="130" rx="10" ry="10" fill="#16213e" stroke="#ffd43b" stroke-width="2" />
+<text x="720.0" y="326" font-size="26" fill="#ffd43b" text-anchor="middle" font-family="Helvetica" font-weight="bold">David Bau talk</text>
+<text x="720.0" y="358" font-size="20" fill="#e0e0e0" text-anchor="middle" font-family="Helvetica" font-weight="normal">Traces of Meaning</text>
+<text x="720.0" y="384" font-size="20" fill="#e0e0e0" text-anchor="middle" font-family="Helvetica" font-weight="normal">and Binding in LLMs</text>
+<rect x="960" y="290" width="280" height="110" rx="10" ry="10" fill="#333344" stroke="#ff6b6b" stroke-width="2" />
+<text x="1100.0" y="336" font-size="28" fill="#ff6b6b" text-anchor="middle" font-family="Helvetica" font-weight="bold">Interpretability</text>
+<text x="1100.0" y="372" font-size="28" fill="#ff6b6b" text-anchor="middle" font-family="Helvetica" font-weight="bold">after probes</text>
+<path d="M480,215.0 L600,345.0" stroke="#a8d8ea" stroke-width="2" marker-end="url(#arr)" />
+<path d="M480,329.0 L600,345.0" stroke="#a8d8ea" stroke-width="2" marker-end="url(#arr)" />
+<path d="M480,443.0 L600,345.0" stroke="#a8d8ea" stroke-width="2" marker-end="url(#arr)" />
+<path d="M480,557.0 L600,345.0" stroke="#a8d8ea" stroke-width="2" marker-end="url(#arr)" />
+<path d="M840,345.0 L960,345.0" stroke="#ffd43b" stroke-width="3" marker-end="url(#arr)" />
+<text x="600" y="470" font-size="20" fill="#a8d8ea" text-anchor="start" font-family="Helvetica" font-weight="normal">Probes reveal information presence</text>
+<text x="600" y="500" font-size="20" fill="#51cf66" text-anchor="start" font-family="Helvetica" font-weight="normal">Causal methods establish what is used</text>
+<text x="600" y="540" font-size="20" fill="#9775fa" text-anchor="start" font-family="Helvetica" font-weight="normal">Logit Lens and activation patching</text>
+<text x="600" y="568" font-size="20" fill="#9775fa" text-anchor="start" font-family="Helvetica" font-weight="normal">expose internal meanings</text>
+<text x="600" y="596" font-size="20" fill="#9775fa" text-anchor="start" font-family="Helvetica" font-weight="normal">that differ from surface words</text>
+</svg>

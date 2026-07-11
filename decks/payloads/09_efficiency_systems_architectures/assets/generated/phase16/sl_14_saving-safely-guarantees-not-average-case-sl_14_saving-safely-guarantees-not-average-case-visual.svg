@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="1280" height="720" viewBox="0 0 1280 720">
+<defs>
+</defs>
+<rect x="0" y="0" width="1280" height="720" fill="#1a1a2e" />
+<text x="60" y="50" font-size="28" fill="#ffffff" font-weight="bold">Tradeoff map: compute saved vs quality guarantee</text>
+<text x="60" y="88" font-size="21" fill="#a8d8ea">Conformal risk control -&gt; bounded quality loss</text>
+<text x="60" y="116" font-size="21" fill="#a8d8ea">Unbounded length cuts -&gt; underthinking risk</text>
+<text x="60" y="144" font-size="21" fill="#a8d8ea">Composed controllers -&gt; compounding error risk</text>
+<rect x="230" y="200" width="760" height="410" fill="#16213e" stroke="#333344" stroke-width="2" rx="8" />
+<path d="M230,610 L990,610" stroke="#cccccc" stroke-width="3" />
+<path d="M230,200 L230,610" stroke="#cccccc" stroke-width="3" />
+<text x="500.0" y="648" font-size="22" fill="#e0e0e0">Compute-saved axis</text>
+<g transform="rotate(-90,190,495)">
+<text x="190" y="495.0" font-size="22" fill="#e0e0e0">Quality-guarantee axis</text>
+</g>
+<rect x="232" y="480" width="756" height="128" fill="#ff6b6b" fill-opacity="0.16" />
+<text x="700" y="515" font-size="22" fill="#ff6b6b" font-weight="bold">Underthinking risk zone</text>
+<circle cx="820" cy="280" r="11" fill="#51cf66" stroke="#ffffff" stroke-width="2" />
+<rect x="836" y="262" width="72.56" height="32" fill="#2a2a4a" stroke="#51cf66" stroke-width="2" rx="5" />
+<text x="844" y="284" font-size="22" fill="#ffffff" font-weight="bold">CATS</text>
+<circle cx="790" cy="375" r="11" fill="#4ecdc4" stroke="#ffffff" stroke-width="2" />
+<rect x="806" y="357" width="140.76" height="32" fill="#2a2a4a" stroke="#4ecdc4" stroke-width="2" rx="5" />
+<text x="814" y="379" font-size="22" fill="#ffffff" font-weight="bold">Delethink</text>
+<circle cx="650" cy="330" r="11" fill="#ffd43b" stroke="#ffffff" stroke-width="2" />
+<rect x="666" y="312" width="86.2" height="32" fill="#2a2a4a" stroke="#ffd43b" stroke-width="2" rx="5" />
+<text x="674" y="334" font-size="22" fill="#ffffff" font-weight="bold">ARLCP</text>
+<circle cx="700" cy="490" r="11" fill="#9775fa" stroke="#ffffff" stroke-width="2" />
+<rect x="716" y="472" width="72.56" height="32" fill="#2a2a4a" stroke="#9775fa" stroke-width="2" rx="5" />
+<text x="724" y="494" font-size="22" fill="#ffffff" font-weight="bold">DRPO</text>
+<circle cx="480" cy="530" r="11" fill="#ff6b6b" stroke="#ffffff" stroke-width="2" />
+<rect x="496" y="512" width="58.92" height="32" fill="#2a2a4a" stroke="#ff6b6b" stroke-width="2" rx="5" />
+<text x="504" y="534" font-size="22" fill="#ffffff" font-weight="bold">FLy</text>
+<text x="700" y="250" font-size="20" fill="#a8d8ea">guaranteed savings</text>
+<rect x="20" y="200" width="300.8" height="100.0" fill="#2a2a4a" stroke="#51cf66" stroke-width="2" rx="6" />
+<text x="32" y="228" font-size="22" fill="#ffffff" font-weight="bold">CATS</text>
+<text x="32" y="254" font-size="20" fill="#cccccc">Conformalized Adaptive</text>
+<text x="32" y="278" font-size="20" fill="#cccccc">Task-Time Scaling</text>
+<rect x="20" y="318.0" width="288.4" height="100.0" fill="#2a2a4a" stroke="#ffd43b" stroke-width="2" rx="6" />
+<text x="32" y="346.0" font-size="22" fill="#ffffff" font-weight="bold">ARLCP</text>
+<text x="32" y="372.0" font-size="20" fill="#cccccc">Zewei Yu, Lirong Gao,</text>
+<text x="32" y="396.0" font-size="20" fill="#cccccc">Yuke Zhu et al.</text>
+<rect x="20" y="436.0" width="288.4" height="100.0" fill="#2a2a4a" stroke="#4ecdc4" stroke-width="2" rx="6" />
+<text x="32" y="464.0" font-size="22" fill="#ffffff" font-weight="bold">Delethink</text>
+<text x="32" y="490.0" font-size="20" fill="#cccccc">Milad Aghajohari,</text>
+<text x="32" y="514.0" font-size="20" fill="#cccccc">Kamran Chitsaz et al.</text>
+</svg>

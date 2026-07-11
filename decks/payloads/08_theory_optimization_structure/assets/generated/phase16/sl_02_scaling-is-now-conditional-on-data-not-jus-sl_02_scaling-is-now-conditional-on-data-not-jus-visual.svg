@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="1280" height="720" viewBox="0 0 1280 720">
+<defs>
+</defs>
+<rect x="0" y="0" width="1280" height="720" fill="#1a1a2e" />
+<text x="40" y="44" font-size="30" fill="#ffffff" font-weight="bold">Data interventions reshape scaling laws</text>
+<text x="40" y="78" font-size="22" fill="#ffd43b">Reuse rate -&gt; effective dataset scaling</text>
+<text x="40" y="108" font-size="22" fill="#ffd43b">Curation -&gt; beats full-data training</text>
+<text x="40" y="138" font-size="22" fill="#ffd43b">Text quality -&gt; changes exponent and coefficient</text>
+<rect x="50" y="200" width="290" height="70" rx="10" fill="#2a2a4a" stroke="#a8d8ea" stroke-width="3" />
+<text x="66" y="242" font-size="24" fill="#ffffff">Naive token count axis</text>
+<rect x="50" y="310" width="290" height="70" rx="10" fill="#2a2a4a" stroke="#ff6b6b" stroke-width="3" />
+<text x="66" y="352" font-size="24" fill="#ffffff">Multi-epoch reuse rate</text>
+<rect x="50" y="420" width="290" height="70" rx="10" fill="#2a2a4a" stroke="#51cf66" stroke-width="3" />
+<text x="66" y="462" font-size="24" fill="#ffffff">Curation phase transition</text>
+<rect x="50" y="530" width="290" height="70" rx="10" fill="#2a2a4a" stroke="#9775fa" stroke-width="3" />
+<text x="66" y="572" font-size="24" fill="#ffffff">Text-quality intervention</text>
+<rect x="880" y="220" width="350" height="88" rx="10" fill="#16213e" stroke="#4ecdc4" stroke-width="3" />
+<text x="898" y="260" font-size="26" fill="#ffffff">Scaling-law exponent</text>
+<rect x="880" y="370" width="350" height="88" rx="10" fill="#16213e" stroke="#ffd43b" stroke-width="3" />
+<text x="898" y="410" font-size="26" fill="#ffffff">Scaling-law coefficient</text>
+<rect x="880" y="520" width="350" height="88" rx="10" fill="#16213e" stroke="#a8d8ea" stroke-width="3" />
+<text x="898" y="560" font-size="26" fill="#ffffff">Compute-optimal</text>
+<text x="898" y="594" font-size="26" fill="#ffffff">token/parameter ratio</text>
+<rect x="470" y="250" width="320" height="320" rx="14" fill="#333344" stroke="#e0e0e0" stroke-width="3" />
+<text x="560" y="300" font-size="28" fill="#ffffff" font-weight="bold">Scaling law</text>
+<text x="540" y="360" font-size="26" fill="#ffd43b">L = a + b N^-c</text>
+<text x="520" y="405" font-size="22" fill="#a8d8ea">data shifts a, b, c</text>
+<text x="550" y="465" font-size="22" fill="#cccccc">optimal ratio</text>
+<text x="550" y="498" font-size="22" fill="#ff6b6b">varies x1000</text>
+<path d="M340,235.0 L470,290" stroke="#a8d8ea" stroke-width="3" />
+<path d="M470,290 L463.7311935285393,283.54228636254504" stroke="#a8d8ea" stroke-width="3" />
+<path d="M470,290 L461.00000026062116,289.99783408671516" stroke="#a8d8ea" stroke-width="3" />
+<path d="M340,345.0 L470,365" stroke="#ff6b6b" stroke-width="3" />
+<path d="M470,365 L462.33976914511305,360.27550391577705" stroke="#ff6b6b" stroke-width="3" />
+<path d="M470,365 L461.2739197258038,367.20352514128706" stroke="#ff6b6b" stroke-width="3" />
+<path d="M340,455.0 L470,440" stroke="#51cf66" stroke-width="3" />
+<path d="M470,440 L461.3633574315951,437.4685172041635" stroke="#51cf66" stroke-width="3" />
+<path d="M470,440 L462.1668185737583,444.43184710291115" stroke="#51cf66" stroke-width="3" />
+<path d="M340,565.0 L470,515" stroke="#9775fa" stroke-width="3" />
+<path d="M470,515 L461.0048485719299,514.7046175596123" stroke="#9775fa" stroke-width="3" />
+<path d="M470,515 L463.52112325571295,521.2469317374481" stroke="#9775fa" stroke-width="3" />
+<path d="M790,320 L880,264.0" stroke="#4ecdc4" stroke-width="3" />
+<path d="M880,264.0 L871.110129720133,265.4036404123344" stroke="#4ecdc4" stroke-width="3" />
+<path d="M880,264.0 L874.8132777300116,271.35512828535343" stroke="#4ecdc4" stroke-width="3" />
+<path d="M790,410 L880,414.0" stroke="#ffd43b" stroke-width="3" />
+<path d="M880,414.0 L871.8742398737256,410.13063023603974" stroke="#ffd43b" stroke-width="3" />
+<path d="M880,414.0 L871.5630124333596,417.1332476442752" stroke="#ffd43b" stroke-width="3" />
+<path d="M790,500 L880,564.0" stroke="#a8d8ea" stroke-width="3" />
+<path d="M880,564.0 L875.2754826780775,556.3397822436399" stroke="#a8d8ea" stroke-width="3" />
+<path d="M880,564.0 L871.2132932182482,562.052236171525" stroke="#a8d8ea" stroke-width="3" />
+<rect x="40" y="642" width="560" height="54" rx="8" fill="#2a2a4a" stroke="#ff6b6b" stroke-width="2" />
+<text x="52" y="664" font-size="18" fill="#ffffff">Larger Datasets Can Be Repeated More</text>
+<text x="52" y="686" font-size="18" fill="#cccccc">Tingkai Yan, Haodong Wen, Binghui Li et al.</text>
+<rect x="640" y="642" width="600" height="54" rx="8" fill="#16213e" stroke="#9775fa" stroke-width="2" />
+<text x="652" y="662" font-size="18" fill="#ffffff">How Text Quality Interventions Reshape Neural Scaling Laws</text>
+<text x="652" y="684" font-size="18" fill="#cccccc">Newsha Ardalani, Feiyang Kang et al.</text>
+</svg>

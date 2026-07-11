@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="1280" height="720" viewBox="0 0 1280 720">
+<defs>
+</defs>
+<rect x="0" y="0" width="1280" height="720" fill="#1a1a2e" />
+<rect x="0" y="0" width="1280" height="8" fill="#ff6b6b" />
+<rect x="0" y="660" width="1280" height="60" fill="#16213e" />
+<text x="80" y="110" font-size="40" fill="#ffffff" font-family="Helvetica" font-weight="bold"><tspan x="80" dy="0em">Safety, Alignment, and Privacy</tspan><tspan x="80" dy="1.15em">at ICLR 2026: systems evidence</tspan></text>
+<text x="80" y="200" font-size="20" fill="#a8d8ea" font-family="Helvetica">Topic 4 - Brand-Locked Title Frame</text>
+<rect x="80" y="50" width="34" height="34" fill="#4ecdc4" rx="6" />
+<text x="126" y="74" font-size="22" fill="#e0e0e0" font-family="Helvetica" font-weight="bold">RelationalAI</text>
+<rect x="150" y="360" width="280" height="120" fill="#2a2a4a" stroke="#9775fa" stroke-width="3" rx="10" />
+<rect x="150" y="360" width="8" height="120" fill="#9775fa" rx="4" />
+<text x="174" y="406" font-size="19" fill="#ffffff" font-family="Helvetica" font-weight="bold">Phase 01 brand</text>
+<text x="174" y="434" font-size="18" fill="#cccccc" font-family="Helvetica">and creative brief</text>
+<rect x="555" y="360" width="280" height="120" fill="#2a2a4a" stroke="#ffd43b" stroke-width="3" rx="10" />
+<rect x="555" y="360" width="8" height="120" fill="#ffd43b" rx="4" />
+<text x="579" y="406" font-size="19" fill="#ffffff" font-family="Helvetica" font-weight="bold">RelationalAI brand/title</text>
+<text x="579" y="434" font-size="18" fill="#cccccc" font-family="Helvetica">frame template</text>
+<rect x="960" y="360" width="280" height="120" fill="#2a2a4a" stroke="#51cf66" stroke-width="3" rx="10" />
+<rect x="960" y="360" width="8" height="120" fill="#51cf66" rx="4" />
+<text x="984" y="406" font-size="19" fill="#ffffff" font-family="Helvetica" font-weight="bold">audience</text>
+<text x="984" y="434" font-size="18" fill="#cccccc" font-family="Helvetica">claim</text>
+<path d="M436,420.0 L486,420.0" stroke="#4ecdc4" stroke-width="4" />
+<path d="M486,412.0 L504,420.0 L486,428.0 Z" fill="#4ecdc4" />
+<path d="M841,420.0 L891,420.0" stroke="#4ecdc4" stroke-width="4" />
+<path d="M891,412.0 L909,420.0 L891,428.0 Z" fill="#4ecdc4" />
+<text x="80" y="540" font-size="20" fill="#ffd43b" font-family="Helvetica" font-weight="bold">evidence guides controls</text>
+<text x="80" y="590" font-size="18" fill="#a8d8ea" font-family="Helvetica" font-weight="bold">Required entities</text>
+<circle cx="88" cy="609" r="5" fill="#ff6b6b" />
+<text x="104" y="614" font-size="18" fill="#e0e0e0" font-family="Helvetica">Nikolaos Vasiloglou</text>
+<circle cx="88" cy="635" r="5" fill="#ff6b6b" />
+<text x="104" y="640" font-size="18" fill="#e0e0e0" font-family="Helvetica">Phase 01 brand and creative brief</text>
+<text x="600" y="590" font-size="18" fill="#cccccc" font-family="Helvetica">RelationalAI brand/title frame using the locked Topic 4 brand template</text>
+<circle cx="1210.0" cy="200.0" r="4" fill="#9775fa" />
+<circle cx="1203.0678207531694" cy="169.62813826177094" r="4" fill="#9775fa" />
+<circle cx="1183.6442861301114" cy="145.27179622723793" r="4" fill="#9775fa" />
+<circle cx="1155.576465376942" cy="131.75504614727237" r="4" fill="#9775fa" />
+<circle cx="1124.423534623058" cy="131.75504614727237" r="4" fill="#9775fa" />
+<circle cx="1096.3557138698886" cy="145.2717962272379" r="4" fill="#9775fa" />
+<circle cx="1076.9321792468306" cy="169.6281382617709" r="4" fill="#9775fa" />
+<circle cx="1070.0" cy="200.0" r="4" fill="#9775fa" />
+<text x="1080" y="230" font-size="18" fill="#a8d8ea" font-family="Helvetica" font-weight="bold">ICLR 2026</text>
+<text x="80" y="696" font-size="18" fill="#cccccc" font-family="Helvetica">Source: PLAN-001</text>
+<text x="300" y="696" font-size="18" fill="#cccccc" font-family="Helvetica">ID: planning:s00</text>
+<text x="540" y="696" font-size="18" fill="#cccccc" font-family="Helvetica">slide s00 - title-frame</text>
+</svg>

@@ -1,0 +1,53 @@
+{
+  "analysis_evidence": {
+    "broad_evidence_threads": [
+      "operational generative systems",
+      "control beyond prompt adherence",
+      "efficiency as a full-stack modeling problem",
+      "evaluation and validity beyond visual plausibility",
+      "safety, provenance, and auditability",
+      "scientific and domain-constrained generation"
+    ],
+    "source_lines": [
+      "analysis/05_generative_models.md executive summary",
+      "analysis/05_generative_models.md key findings",
+      "analysis/05_generative_models.md slide seeds"
+    ],
+    "specialist_terms_deferred_from_opening": [
+      "PDE flows",
+      "Feynman-Kac correctors",
+      "copula transport",
+      "recursive velocity fields",
+      "damped-wave finite-speed flows"
+    ]
+  },
+  "audience_subtitle": "Control, speed, validity, and provenance",
+  "audience_title": "Generative AI after sample quality",
+  "field_thesis": "The ICLR 2026 generative-modeling evidence shows a field moving beyond prettier samples toward operational generative systems: controllable, efficient, auditable, provenance-aware, and valid under real domain constraints.",
+  "general_questions": [
+    "What changed once sample quality stopped being the only scoreboard?",
+    "Where do generative systems still fail when outputs look plausible?",
+    "Which parts of the stack now carry the burden: control, speed, evaluation, provenance, or domain validity?",
+    "Why do diffusion and flow matter as mechanisms inside this story rather than as the public frame itself?"
+  ],
+  "opening_anchor_policy": {
+    "preferred_opening_evidence": [
+      "analysis executive summary",
+      "field-level evaluation and validity findings",
+      "safety/provenance findings",
+      "scientific-domain validity findings",
+      "broad workshop/session signals"
+    ],
+    "rules": [
+      "Use the audience_title for the title slide and deck thesis.",
+      "Use the general_questions as the first public frame before method-local papers.",
+      "Do not let missing_people, packet_too_large, or unresolved technical artifact rows dominate the opening section.",
+      "Introduce diffusion and flow as mechanisms after the field-level pressure is established."
+    ]
+  },
+  "presentation_id": "05_generative_models",
+  "retrieval_title": "Generative modeling: diffusion, flow, and controllability",
+  "schema_version": 1,
+  "source_analysis_path": "analysis/05_generative_models.md",
+  "topic_id": "05_generative_models"
+}

@@ -1,0 +1,52 @@
+{
+  "analysis_evidence": {
+    "broad_evidence_threads": [
+      "compound embodied decision systems",
+      "world models as control infrastructure",
+      "robotics foundation policies with structure, memory, and spatial grounding",
+      "offline RL and flow-policy practicality",
+      "safety, simulator trust, and long-horizon evaluation"
+    ],
+    "source_lines": [
+      "analysis/11_rl_robotics_world_models.md executive summary",
+      "analysis/11_rl_robotics_world_models.md key findings",
+      "analysis/11_rl_robotics_world_models.md detailed analysis"
+    ],
+    "specialist_terms_deferred_from_opening": [
+      "Cosmos Policy",
+      "WorldGym",
+      "RoboInter",
+      "Q-FLESS",
+      "Differentiable LTL"
+    ]
+  },
+  "audience_subtitle": "World models, memory, RL, and planning as one control stack",
+  "audience_title": "Embodied AI becomes a control stack",
+  "field_thesis": "The ICLR 2026 reinforcement-learning, robotics, planning, and world-model evidence shows these tracks converging into compound embodied decision systems, where pretrained priors, RL, world models, memory, planning, and safety structure each carry a different part of closed-loop control.",
+  "general_questions": [
+    "What changed when world models stopped being judged mainly as video generators?",
+    "Why are robotics foundation policies adding memory, spatial structure, and RL back into the stack?",
+    "Which evidence shows closed-loop control utility rather than visual plausibility?",
+    "Where do simulator mismatch, backdoors, partial observability, and long-horizon failures still break the story?"
+  ],
+  "opening_anchor_policy": {
+    "preferred_opening_evidence": [
+      "analysis executive summary",
+      "Cosmos Policy and action/value-conditioned world-model findings",
+      "RoboInter and RoboCasa365 infrastructure findings",
+      "VLA brittleness and long-horizon partial-observability evidence",
+      "safety and simulator-trust findings"
+    ],
+    "rules": [
+      "Use the audience_title for the title slide and deck thesis.",
+      "Open with the convergence of RL, robotics, planning, and world models before individual method clusters.",
+      "Make closed-loop utility the first evaluation frame.",
+      "Defer policy-family details until after the audience sees why control stacks are returning."
+    ]
+  },
+  "presentation_id": "11_rl_robotics_world_models",
+  "retrieval_title": "Reinforcement learning, robotics, planning, and world models",
+  "schema_version": 1,
+  "source_analysis_path": "analysis/11_rl_robotics_world_models.md",
+  "topic_id": "11_rl_robotics_world_models"
+}

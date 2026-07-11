@@ -1,0 +1,52 @@
+{
+  "analysis_evidence": {
+    "broad_evidence_threads": [
+      "conditional, structure-aware scaling",
+      "optimizer dynamics under realistic training pathologies",
+      "sequence-model theory as capability plus limits",
+      "data quality, curation, and schedule as scaling variables",
+      "mechanism-aware evaluation for structured learning"
+    ],
+    "source_lines": [
+      "analysis/08_theory_optimization_structure.md executive summary",
+      "analysis/08_theory_optimization_structure.md key findings",
+      "analysis/08_theory_optimization_structure.md detailed analysis"
+    ],
+    "specialist_terms_deferred_from_opening": [
+      "clipped SGD finite-moment bounds",
+      "edge-of-stability Hessian dynamics",
+      "diagonal SSM state tracking",
+      "minimax attention rates",
+      "front-door learners"
+    ]
+  },
+  "audience_subtitle": "When scale pays off, and why",
+  "audience_title": "Scaling becomes conditional",
+  "field_thesis": "The ICLR 2026 theory and optimization evidence shows scale remaining useful, but increasingly conditional on optimizer dynamics, data quality, architecture, sequence geometry, topology, causal assumptions, physical priors, and evaluation protocols.",
+  "general_questions": [
+    "What changed once scaling stopped being a single generic recipe?",
+    "Which mechanisms decide whether more data, parameters, context, or compute actually help?",
+    "How are optimization theories moving closer to the pathologies practitioners see?",
+    "What kind of evaluation can distinguish mechanism learning from benchmark shortcuts?"
+  ],
+  "opening_anchor_policy": {
+    "preferred_opening_evidence": [
+      "analysis executive summary",
+      "conditional scaling synthesis",
+      "optimizer-dynamics findings",
+      "data curation and repetition findings",
+      "structured learning and causal assumption findings"
+    ],
+    "rules": [
+      "Use the audience_title for the title slide and deck thesis.",
+      "Open with the conditional-scaling claim before naming specific theorem families.",
+      "Treat optimization, architecture, data, and structured learning as one mechanism-aware story.",
+      "Defer mathematical details until the audience has the field-level question."
+    ]
+  },
+  "presentation_id": "08_theory_optimization_structure",
+  "retrieval_title": "Theory, optimization, scaling, and structured learning",
+  "schema_version": 1,
+  "source_analysis_path": "analysis/08_theory_optimization_structure.md",
+  "topic_id": "08_theory_optimization_structure"
+}

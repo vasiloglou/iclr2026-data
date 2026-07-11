@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="1280" height="720" viewBox="0 0 1280 720">
+<defs>
+<marker markerWidth="10" markerHeight="10" viewBox="-1 -5 10 10" orient="auto" id="ah">
+<path d="M0,-4 L8,0 L0,4 Z" fill="#ffd43b" />
+</marker>
+</defs>
+<rect x="0" y="0" width="1280" height="720" fill="#1a1a2e" />
+<use xlink:href="#ah" />
+<text x="50" y="48" font-size="30" fill="#ffffff" font-weight="bold">Generative acceleration stack</text>
+<text x="50" y="86" font-size="22" fill="#a8d8ea">Sparse attention -&gt; End-to-end speedup</text>
+<text x="50" y="116" font-size="22" fill="#a8d8ea">Feature caching -&gt; End-to-end speedup</text>
+<text x="50" y="146" font-size="22" fill="#a8d8ea">Frame selection -&gt; Token retention</text>
+<text x="130" y="200" font-size="24" fill="#ff6b6b" font-weight="bold">BLADE techniques</text>
+<rect x="70" y="215" width="246.24" height="86.0" rx="10" fill="#a8d8ea" stroke="#333344" stroke-width="2" />
+<text x="193.12" y="245.0" font-size="22" fill="#1a1a2e" font-weight="bold" text-anchor="middle" dominant-baseline="central">Sparse attention</text>
+<text x="193.12" y="278.0" font-size="22" fill="#1a1a2e" font-weight="bold" text-anchor="middle" dominant-baseline="central">14.10x speedup</text>
+<rect x="70" y="300" width="328.08" height="119.0" rx="10" fill="#a8d8ea" stroke="#333344" stroke-width="2" />
+<text x="234.04" y="330.0" font-size="22" fill="#1a1a2e" font-weight="bold" text-anchor="middle" dominant-baseline="central">Feature caching</text>
+<text x="234.04" y="363.0" font-size="22" fill="#1a1a2e" font-weight="bold" text-anchor="middle" dominant-baseline="central">(PreciseCache/BWCache)</text>
+<text x="234.04" y="396.0" font-size="22" fill="#1a1a2e" font-weight="bold" text-anchor="middle" dominant-baseline="central">2.6x speedup</text>
+<rect x="70" y="410" width="259.88" height="86.0" rx="10" fill="#a8d8ea" stroke="#333344" stroke-width="2" />
+<text x="199.94" y="440.0" font-size="22" fill="#1a1a2e" font-weight="bold" text-anchor="middle" dominant-baseline="central">Step distillation</text>
+<text x="199.94" y="473.0" font-size="22" fill="#1a1a2e" font-weight="bold" text-anchor="middle" dominant-baseline="central">15x-50x rCM</text>
+<rect x="70" y="495" width="191.68" height="53.0" rx="10" fill="#a8d8ea" stroke="#333344" stroke-width="2" />
+<text x="165.84" y="525.0" font-size="22" fill="#1a1a2e" font-weight="bold" text-anchor="middle" dominant-baseline="central">Quantization</text>
+<text x="740" y="200" font-size="24" fill="#51cf66" font-weight="bold">Frame/token selection</text>
+<rect x="740" y="215" width="341.71999999999997" height="86.0" rx="10" fill="#4ecdc4" stroke="#333344" stroke-width="2" />
+<text x="910.86" y="245.0" font-size="22" fill="#1a1a2e" font-weight="bold" text-anchor="middle" dominant-baseline="central">Frame selection (FOCUS)</text>
+<text x="910.86" y="278.0" font-size="22" fill="#1a1a2e" font-weight="bold" text-anchor="middle" dominant-baseline="central">&lt;2% frames processed</text>
+<rect x="740" y="320" width="382.64" height="86.0" rx="10" fill="#4ecdc4" stroke="#333344" stroke-width="2" />
+<text x="931.3199999999999" y="350.0" font-size="22" fill="#1a1a2e" font-weight="bold" text-anchor="middle" dominant-baseline="central">Token retention (FlashVID)</text>
+<text x="931.3199999999999" y="383.0" font-size="22" fill="#1a1a2e" font-weight="bold" text-anchor="middle" dominant-baseline="central">10% tokens, 99.1% perf</text>
+<rect x="740" y="425" width="341.71999999999997" height="86.0" rx="10" fill="#4ecdc4" stroke="#333344" stroke-width="2" />
+<text x="910.86" y="455.0" font-size="22" fill="#1a1a2e" font-weight="bold" text-anchor="middle" dominant-baseline="central">Long-video compression</text>
+<text x="910.86" y="488.0" font-size="22" fill="#1a1a2e" font-weight="bold" text-anchor="middle" dominant-baseline="central">(VideoChat-Flash) ~1/50</text>
+<rect x="470" y="540" width="340" height="59.0" rx="10" fill="#ffd43b" stroke="#333344" stroke-width="2" />
+<text x="640.0" y="570.0" font-size="26" fill="#1a1a2e" font-weight="bold" text-anchor="middle" dominant-baseline="central">End-to-end speedup</text>
+<path d="M316.24,258.0 L510,540" stroke="#ffd43b" stroke-width="2.5" marker-end="url(#ah)" fill="none" />
+<path d="M398.08,359.5 L580,540" stroke="#ffd43b" stroke-width="2.5" marker-end="url(#ah)" fill="none" />
+<path d="M329.88,453.0 L520,569.5" stroke="#ffd43b" stroke-width="2.5" marker-end="url(#ah)" fill="none" />
+<path d="M261.68,521.5 L470,579.0" stroke="#ffd43b" stroke-width="2.5" marker-end="url(#ah)" fill="none" />
+<path d="M910.86,301.0 L931.3199999999999,320" stroke="#ffd43b" stroke-width="2.5" marker-end="url(#ah)" fill="none" />
+<path d="M740,468.0 L810,550" stroke="#ffd43b" stroke-width="2.5" marker-end="url(#ah)" fill="none" />
+<rect x="70" y="600" width="400" height="44" rx="8" fill="#2a2a4a" />
+<text x="84" y="622" font-size="24" fill="#ff6b6b" font-weight="bold">BLADE</text>
+<text x="84" y="642" font-size="20" fill="#e0e0e0">Kaiwen Zheng, Yuji Wang, Qianli Ma et al.</text>
+<rect x="740" y="600" width="400" height="44" rx="8" fill="#2a2a4a" />
+<text x="754" y="622" font-size="24" fill="#51cf66" font-weight="bold">FOCUS</text>
+<text x="754" y="642" font-size="20" fill="#e0e0e0">Zirui Zhu, Hailun Xu, Yang Luo et al.</text>
+</svg>

@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="1280" height="720" viewBox="0 0 1280 720">
+<defs>
+</defs>
+<rect x="0" y="0" width="1280" height="720" fill="#1a1a2e" />
+<text x="50" y="50" font-size="26" fill="#ffffff" font-family="Helvetica" font-weight="bold">AlphaAlign uses simplified reinforcement learning to incentivize proactive</text>
+<text x="50" y="80" font-size="18" fill="#a8d8ea" font-family="Helvetica">AlphaAlign safety-reasoning improvement evidence</text>
+<rect x="50" y="110" width="360" height="44" rx="8" fill="#2a2a4a" stroke="#9775fa" stroke-width="2" />
+<text x="230" y="137" font-size="18" fill="#9775fa" font-family="Helvetica" text-anchor="middle">evidence base</text>
+<path d="M416,132 L454,132" stroke="#ffd43b" stroke-width="3" />
+<path d="M454,132 L446,127 L446,137 Z" fill="#ffd43b" />
+<rect x="460" y="110" width="360" height="44" rx="8" fill="#2a2a4a" stroke="#4ecdc4" stroke-width="2" />
+<text x="640" y="137" font-size="18" fill="#4ecdc4" font-family="Helvetica" text-anchor="middle">mechanism</text>
+<path d="M826,132 L864,132" stroke="#ffd43b" stroke-width="3" />
+<path d="M864,132 L856,127 L856,137 Z" fill="#ffd43b" />
+<rect x="870" y="110" width="360" height="44" rx="8" fill="#2a2a4a" stroke="#51cf66" stroke-width="2" />
+<text x="1050" y="137" font-size="18" fill="#51cf66" font-family="Helvetica" text-anchor="middle">implication</text>
+<text x="640" y="178" font-size="18" fill="#ffd43b" font-family="Helvetica" text-anchor="middle">evidence guides controls</text>
+<rect x="50" y="200" width="400" height="40" fill="#16213e" stroke="#333344" stroke-width="1" />
+<text x="64" y="226" font-size="18" fill="#ffffff" font-family="Helvetica" font-weight="bold">Method / System</text>
+<rect x="470" y="200" width="340" height="40" fill="#16213e" stroke="#333344" stroke-width="1" />
+<text x="484" y="226" font-size="18" fill="#ffffff" font-family="Helvetica" font-weight="bold">Intervention point</text>
+<rect x="830" y="200" width="400" height="40" fill="#16213e" stroke="#333344" stroke-width="1" />
+<text x="844" y="226" font-size="18" fill="#ffffff" font-family="Helvetica" font-weight="bold">Evidence source</text>
+<rect x="50" y="240" width="400" height="110" fill="#2a2a4a" stroke="#333344" stroke-width="1" />
+<rect x="470" y="240" width="340" height="110" fill="#2a2a4a" stroke="#333344" stroke-width="1" />
+<rect x="830" y="240" width="400" height="110" fill="#2a2a4a" stroke="#333344" stroke-width="1" />
+<rect x="50" y="240" width="6" height="110" fill="#ff6b6b" />
+<text x="68" y="280" font-size="18" fill="#ffffff" font-family="Helvetica">AlphaAlign</text>
+<text x="68" y="306" font-size="18" fill="#e0e0e0" font-family="Helvetica">safety reasoning</text>
+<text x="484" y="290" font-size="18" fill="#4ecdc4" font-family="Helvetica">Reasoning-time RL</text>
+<text x="844" y="280" font-size="18" fill="#a8d8ea" font-family="Helvetica">LLaMA/Vicuna evals</text>
+<text x="844" y="304" font-size="18" fill="#a8d8ea" font-family="Helvetica">Vicuna-7B-v1.5 jailbreak</text>
+<rect x="50" y="350" width="400" height="110" fill="#16213e" stroke="#333344" stroke-width="1" />
+<rect x="470" y="350" width="340" height="110" fill="#16213e" stroke="#333344" stroke-width="1" />
+<rect x="830" y="350" width="400" height="110" fill="#16213e" stroke="#333344" stroke-width="1" />
+<rect x="50" y="350" width="6" height="110" fill="#ffd43b" />
+<text x="68" y="390" font-size="18" fill="#ffffff" font-family="Helvetica">Antibody harmful-gradient</text>
+<text x="68" y="416" font-size="18" fill="#e0e0e0" font-family="Helvetica">attenuation defense</text>
+<text x="484" y="400" font-size="18" fill="#4ecdc4" font-family="Helvetica">Fine-tune gradient</text>
+<text x="844" y="390" font-size="18" fill="#a8d8ea" font-family="Helvetica">malicious fine-tuning</text>
+<text x="844" y="414" font-size="18" fill="#a8d8ea" font-family="Helvetica">defense experiments</text>
+<rect x="50" y="460" width="400" height="110" fill="#2a2a4a" stroke="#333344" stroke-width="1" />
+<rect x="470" y="460" width="340" height="110" fill="#2a2a4a" stroke="#333344" stroke-width="1" />
+<rect x="830" y="460" width="400" height="110" fill="#2a2a4a" stroke="#333344" stroke-width="1" />
+<rect x="50" y="460" width="6" height="110" fill="#a8d8ea" />
+<text x="68" y="500" font-size="18" fill="#ffffff" font-family="Helvetica">GraphShield graph-theoretic</text>
+<text x="68" y="526" font-size="18" fill="#e0e0e0" font-family="Helvetica">jailbreak detector</text>
+<text x="484" y="510" font-size="18" fill="#4ecdc4" font-family="Helvetica">Graph jailbreak scan</text>
+<text x="844" y="500" font-size="18" fill="#a8d8ea" font-family="Helvetica">jailbreak detection</text>
+<text x="844" y="524" font-size="18" fill="#a8d8ea" font-family="Helvetica">experiments</text>
+<text x="50" y="655" font-size="18" fill="#9775fa" font-family="Helvetica">Evidence authors: An Zhang / Anh Bui</text>
+</svg>

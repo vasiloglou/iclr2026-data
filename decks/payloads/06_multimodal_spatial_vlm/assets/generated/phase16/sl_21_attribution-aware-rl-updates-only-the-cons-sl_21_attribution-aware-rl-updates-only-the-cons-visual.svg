@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="1280" height="720" viewBox="0 0 1280 720">
+<defs>
+</defs>
+<rect x="0" y="0" width="1280" height="720" fill="#1a1a2e" />
+<text x="50" y="48" font-size="28" fill="#ffffff" font-weight="bold">Attribution-aware RL updates only consequential tokens</text>
+<text x="50" y="86" font-size="21" fill="#a8d8ea">attribution-aware reward -&gt; credit on visual/temporal tokens</text>
+<text x="50" y="114" font-size="21" fill="#a8d8ea">uniform reward -&gt; diffuse credit + drift</text>
+<text x="50" y="142" font-size="21" fill="#a8d8ea">token-level credit -&gt; perception stays in loop</text>
+<rect x="60" y="200" width="320" height="150" rx="12" fill="#2a2a4a" stroke="#333344" stroke-width="2" />
+<text x="220.0" y="240" font-size="26" fill="#ff6b6b" font-weight="bold" text-anchor="middle">uniform token reward</text>
+<text x="220.0" y="274" font-size="20" fill="#e0e0e0" text-anchor="middle">diffuse credit</text>
+<text x="220.0" y="302" font-size="20" fill="#e0e0e0" text-anchor="middle">language-prior tokens</text>
+<rect x="480" y="200" width="320" height="150" rx="12" fill="#16213e" stroke="#333344" stroke-width="2" />
+<text x="640.0" y="240" font-size="26" fill="#51cf66" font-weight="bold" text-anchor="middle">attribution-aware reward</text>
+<text x="640.0" y="274" font-size="20" fill="#e0e0e0" text-anchor="middle">visual token credit</text>
+<text x="640.0" y="302" font-size="20" fill="#e0e0e0" text-anchor="middle">temporal token credit</text>
+<rect x="900" y="130" width="320" height="120" rx="12" fill="#16213e" stroke="#333344" stroke-width="2" />
+<text x="1060.0" y="170" font-size="26" fill="#4ecdc4" font-weight="bold" text-anchor="middle">grounding outcome</text>
+<text x="1060.0" y="204" font-size="20" fill="#e0e0e0" text-anchor="middle">perception stays in loop</text>
+<rect x="900" y="290" width="320" height="120" rx="12" fill="#2a2a4a" stroke="#333344" stroke-width="2" />
+<text x="1060.0" y="330" font-size="26" fill="#ffd43b" font-weight="bold" text-anchor="middle">drift</text>
+<text x="1060.0" y="364" font-size="20" fill="#e0e0e0" text-anchor="middle">perception-blind reasoning</text>
+<path d="M380,275 L478,275" stroke="#9775fa" stroke-width="2.5" />
+<path d="M478,275 L469.71045105397405,278.5047650807779 L469.71045105397405,271.4952349192221 Z" fill="#9775fa" />
+<path d="M800,250 L898,195" stroke="#51cf66" stroke-width="2.5" />
+<path d="M898,195 L892.4863836685179,202.11337015409813 L889.0558071022251,196.0007064541583 Z" fill="#51cf66" />
+<path d="M380,320 L898,345" stroke="#ff6b6b" stroke-width="2.5" />
+<path d="M898,345 L889.5511362942889,348.10108079261363 L889.8890407749184,341.0996999539697 Z" fill="#ff6b6b" />
+</svg>

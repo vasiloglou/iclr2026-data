@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="1280" height="720" viewBox="0 0 1280 720">
+<defs>
+<marker markerWidth="10" markerHeight="10" viewBox="-1 -5 10 10" orient="auto" id="d0">
+<path d="M-1,-4 L8,0 L-1,4 Z" fill="#a8d8ea" />
+</marker>
+<marker markerWidth="10" markerHeight="10" viewBox="-1 -5 10 10" orient="auto" id="d1">
+<path d="M-1,-4 L8,0 L-1,4 Z" fill="#ff6b6b" />
+</marker>
+<marker markerWidth="10" markerHeight="10" viewBox="-1 -5 10 10" orient="auto" id="d2">
+<path d="M-1,-4 L8,0 L-1,4 Z" fill="#51cf66" />
+</marker>
+</defs>
+<rect x="0" y="0" width="1280" height="720" fill="#1a1a2e" />
+<use xlink:href="#d0" />
+<use xlink:href="#d1" />
+<use xlink:href="#d2" />
+<text x="40" y="44" font-size="27" fill="#ffffff" text-anchor="start" font-weight="bold" font-family="Helvetica">Local routing consistency decides whether offloading pays</text>
+<text x="40" y="78" font-size="21" fill="#51cf66" text-anchor="start" font-weight="normal" font-family="Helvetica">High consistency -&gt; cache hits -&gt; low latency</text>
+<text x="40" y="106" font-size="21" fill="#ff6b6b" text-anchor="start" font-weight="normal" font-family="Helvetica">Low consistency -&gt; frequent offload -&gt; latency penalty</text>
+<text x="40" y="134" font-size="21" fill="#a8d8ea" text-anchor="start" font-weight="normal" font-family="Helvetica">Router -&gt; expert pool -&gt; resident cache</text>
+<rect x="40" y="250" width="170" height="70" rx="10" fill="#16213e" stroke="#a8d8ea" stroke-width="2" />
+<text x="125" y="292" font-size="22" fill="#ffffff" text-anchor="middle" font-weight="normal" font-family="Helvetica">Token stream</text>
+<rect x="270" y="250" width="150" height="70" rx="10" fill="#2a2a4a" stroke="#9775fa" stroke-width="2" />
+<text x="345" y="292" font-size="26" fill="#ffffff" text-anchor="middle" font-weight="bold" font-family="Helvetica">Router</text>
+<rect x="480" y="235" width="180" height="100" rx="10" fill="#16213e" stroke="#4ecdc4" stroke-width="2" />
+<text x="570" y="270" font-size="24" fill="#ffffff" text-anchor="middle" font-weight="bold" font-family="Helvetica">Expert pool</text>
+<text x="570" y="305" font-size="21" fill="#cccccc" text-anchor="middle" font-weight="normal" font-family="Helvetica">e1 e2 e3 e4</text>
+<rect x="740" y="175" width="200" height="80" rx="10" fill="#16213e" stroke="#51cf66" stroke-width="2" />
+<text x="840" y="208" font-size="23" fill="#ffffff" text-anchor="middle" font-weight="bold" font-family="Helvetica">Resident cache</text>
+<text x="840" y="235" font-size="20" fill="#51cf66" text-anchor="middle" font-weight="normal" font-family="Helvetica">High-consistency path</text>
+<rect x="740" y="320" width="200" height="80" rx="10" fill="#16213e" stroke="#ff6b6b" stroke-width="2" />
+<text x="840" y="353" font-size="23" fill="#ffffff" text-anchor="middle" font-weight="bold" font-family="Helvetica">Offload tier</text>
+<text x="840" y="380" font-size="20" fill="#ff6b6b" text-anchor="middle" font-weight="normal" font-family="Helvetica">Low-consistency path</text>
+<rect x="1010" y="245" width="200" height="110" rx="10" fill="#2a2a4a" stroke="#ffd43b" stroke-width="2" />
+<text x="1110" y="280" font-size="22" fill="#ffffff" text-anchor="middle" font-weight="bold" font-family="Helvetica">Latency outcome</text>
+<text x="1110" y="312" font-size="20" fill="#51cf66" text-anchor="middle" font-weight="normal" font-family="Helvetica">cache hits: low</text>
+<text x="1110" y="340" font-size="20" fill="#ff6b6b" text-anchor="middle" font-weight="normal" font-family="Helvetica">offload: penalty</text>
+<path d="M210,285 L270,285" stroke="#a8d8ea" stroke-width="3" marker-end="url(#d0)" />
+<path d="M420,285 L480,285" stroke="#a8d8ea" stroke-width="3" marker-end="url(#d0)" />
+<path d="M660,270 L740,215" stroke="#51cf66" stroke-width="3" marker-end="url(#d2)" />
+<path d="M660,300 L740,360" stroke="#ff6b6b" stroke-width="3" marker-end="url(#d1)" />
+<path d="M940,215 L1010,280" stroke="#51cf66" stroke-width="3" marker-end="url(#d2)" />
+<path d="M940,360 L1010,320" stroke="#ff6b6b" stroke-width="3" marker-end="url(#d1)" />
+<rect x="40" y="470" width="580" height="130" rx="10" fill="#16213e" stroke="#4ecdc4" stroke-width="2" />
+<text x="60" y="505" font-size="22" fill="#ffffff" text-anchor="start" font-weight="bold" font-family="Helvetica">Not All Models Suit Expert Offloading</text>
+<text x="60" y="535" font-size="20" fill="#a8d8ea" text-anchor="start" font-weight="normal" font-family="Helvetica">On Local Routing Consistency of MoE</text>
+<text x="60" y="565" font-size="20" fill="#cccccc" text-anchor="start" font-weight="normal" font-family="Helvetica">Jingcong Liang, Siyuan Wang, Miren Tian,</text>
+<text x="60" y="592" font-size="20" fill="#cccccc" text-anchor="start" font-weight="normal" font-family="Helvetica">Yitong Li, Duyu Tang, zhongyu wei</text>
+<rect x="660" y="470" width="560" height="130" rx="10" fill="#16213e" stroke="#ffd43b" stroke-width="2" />
+<text x="680" y="505" font-size="22" fill="#ffffff" text-anchor="start" font-weight="bold" font-family="Helvetica">Capacity-Aware Inference</text>
+<text x="680" y="535" font-size="20" fill="#ffd43b" text-anchor="start" font-weight="normal" font-family="Helvetica">MoE serving around load balance</text>
+<text x="680" y="565" font-size="20" fill="#cccccc" text-anchor="start" font-weight="normal" font-family="Helvetica">Juntong Wu, Jialiang Cheng, Fuyu Lv,</text>
+<text x="680" y="592" font-size="20" fill="#cccccc" text-anchor="start" font-weight="normal" font-family="Helvetica">OU Dan, Li Yuan</text>
+</svg>

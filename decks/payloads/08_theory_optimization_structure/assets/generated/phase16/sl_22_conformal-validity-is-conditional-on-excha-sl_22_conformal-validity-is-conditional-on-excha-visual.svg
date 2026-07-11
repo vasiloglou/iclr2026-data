@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="1280" height="720" viewBox="0 0 1280 720">
+<defs>
+</defs>
+<rect x="0" y="0" width="1280" height="720" fill="#1a1a2e" />
+<text x="60" y="48" font-size="28" fill="#ffffff" font-weight="bold">Conformal variants vs assumption each requires</text>
+<text x="60" y="86" font-size="22" fill="#ffd43b">MoE gating similarity -&gt; adaptive coverage</text>
+<text x="60" y="116" font-size="22" fill="#ffd43b">exchangeability violation -&gt; coverage loss</text>
+<text x="60" y="146" font-size="22" fill="#ffd43b">corruption assumption -&gt; conditional validity</text>
+<rect x="60" y="195" width="323.68" height="41.0" rx="8" fill="#2a2a4a" stroke="#a8d8ea" stroke-width="2" />
+<text x="74" y="222.5" font-size="22" fill="#a8d8ea">MoE-gating similarity adaptivity</text>
+<rect x="60" y="265" width="222.04" height="41.0" rx="8" fill="#2a2a4a" stroke="#4ecdc4" stroke-width="2" />
+<text x="74" y="292.5" font-size="22" fill="#4ecdc4">time-series conformal</text>
+<rect x="60" y="335" width="212.79999999999998" height="41.0" rx="8" fill="#2a2a4a" stroke="#9775fa" stroke-width="2" />
+<text x="74" y="362.5" font-size="22" fill="#9775fa">singleton prediction</text>
+<rect x="60" y="405" width="194.32" height="41.0" rx="8" fill="#2a2a4a" stroke="#51cf66" stroke-width="2" />
+<text x="74" y="432.5" font-size="22" fill="#51cf66">smooth calibration</text>
+<rect x="60" y="475" width="277.48" height="41.0" rx="8" fill="#2a2a4a" stroke="#ffd43b" stroke-width="2" />
+<text x="74" y="502.5" font-size="22" fill="#ffd43b">medical segmentation metric</text>
+<rect x="60" y="545" width="259.0" height="41.0" rx="8" fill="#2a2a4a" stroke="#ff6b6b" stroke-width="2" />
+<text x="74" y="572.5" font-size="22" fill="#ff6b6b">robust-decision conformal</text>
+<rect x="760" y="220" width="250" height="360" rx="12" fill="#16213e" stroke="#ffffff" stroke-width="2" />
+<text x="778" y="260" font-size="24" fill="#ffffff" font-weight="bold">exchangeability</text>
+<text x="778" y="290" font-size="24" fill="#ffffff" font-weight="bold">assumption axis</text>
+<circle cx="788" cy="340" r="9" fill="#51cf66" />
+<text x="806" y="346" font-size="20" fill="#e0e0e0">strong: i.i.d. exchange</text>
+<circle cx="788" cy="410" r="9" fill="#ffd43b" />
+<text x="806" y="416" font-size="20" fill="#e0e0e0">weak: drift over time</text>
+<circle cx="788" cy="480" r="9" fill="#ff6b6b" />
+<text x="806" y="486" font-size="20" fill="#e0e0e0">violated: corruption</text>
+<path d="M383.68,215.5 L571.84,215.5" stroke="#cccccc" stroke-width="2" fill="none" />
+<path d="M571.84,215.5 L760,400" stroke="#cccccc" stroke-width="2.5" fill="none" />
+<path d="M760,400 L751.6273354915713,396.69871403400157 L756.5349060573749,391.69379003583566 Z" fill="#cccccc" />
+<path d="M282.03999999999996,285.5 L521.02,285.5" stroke="#cccccc" stroke-width="2" fill="none" />
+<path d="M521.02,285.5 L760,400" stroke="#cccccc" stroke-width="2.5" fill="none" />
+<path d="M760,400 L751.0098560424899,399.57891613276684 L754.038573463745,393.2574935185174 Z" fill="#cccccc" />
+<path d="M272.79999999999995,355.5 L516.4,355.5" stroke="#cccccc" stroke-width="2" fill="none" />
+<path d="M516.4,355.5 L760,400" stroke="#cccccc" stroke-width="2.5" fill="none" />
+<path d="M760,400 L751.2155811106629,401.95805637729313 L752.475212753507,395.0626346200614 Z" fill="#cccccc" />
+<path d="M254.32,425.5 L507.15999999999997,425.5" stroke="#cccccc" stroke-width="2" fill="none" />
+<path d="M507.15999999999997,425.5 L760,400" stroke="#cccccc" stroke-width="2.5" fill="none" />
+<path d="M760,400 L752.1039776122966,404.3188922715074 L751.4006045484269,397.3447414688088 Z" fill="#cccccc" />
+<path d="M337.48,495.5 L548.74,495.5" stroke="#cccccc" stroke-width="2" fill="none" />
+<path d="M548.74,495.5 L760,400" stroke="#cccccc" stroke-width="2.5" fill="none" />
+<path d="M760,400 L753.8900597500982,406.60822443192046 L751.002713587914,400.22099144529165 Z" fill="#cccccc" />
+<path d="M319.0,565.5 L539.5,565.5" stroke="#cccccc" stroke-width="2" fill="none" />
+<path d="M539.5,565.5 L760,400" stroke="#cccccc" stroke-width="2.5" fill="none" />
+<path d="M760,400 L755.4740412054814,407.779183568365 L751.266289426638,402.17308527691495 Z" fill="#cccccc" />
+<rect x="1060" y="240" width="185.07999999999998" height="41.0" rx="8" fill="#333344" stroke="#a8d8ea" stroke-width="2" />
+<text x="1074" y="267.5" font-size="22" fill="#a8d8ea">adaptive coverage</text>
+<path d="M1010,400 L1060,260.5" stroke="#a8d8ea" stroke-width="2.5" fill="none" />
+<path d="M1060,260.5 L1060.5023100459002,269.48597154556967 L1053.9038213582871,267.1209218367477 Z" fill="#a8d8ea" />
+<rect x="1060" y="380" width="148.12" height="41.0" rx="8" fill="#333344" stroke="#ff6b6b" stroke-width="2" />
+<text x="1074" y="407.5" font-size="22" fill="#ff6b6b">coverage loss</text>
+<path d="M1010,400 L1060,400.5" stroke="#ff6b6b" stroke-width="2.5" fill="none" />
+<path d="M1060,400.5 L1051.6758196017815,403.921698510669 L1051.7459113988948,396.9125187993378 Z" fill="#ff6b6b" />
+<rect x="1060" y="520" width="212.79999999999998" height="41.0" rx="8" fill="#333344" stroke="#51cf66" stroke-width="2" />
+<text x="1074" y="547.5" font-size="22" fill="#51cf66">conditional validity</text>
+<path d="M1010,400 L1060,540.5" stroke="#51cf66" stroke-width="2.5" fill="none" />
+<path d="M1060,540.5 L1053.918816552967,533.8653027285692 L1060.5226391906165,531.5151879109003 Z" fill="#51cf66" />
+<rect x="60" y="600" width="540" height="44" rx="6" fill="#2a2a4a" stroke="#4ecdc4" stroke-width="1.5" />
+<text x="72" y="620" font-size="20" fill="#ffffff">Adaptive Conformal via MoE Gating</text>
+<text x="72" y="638" font-size="20" fill="#cccccc">Jingsen Kong, Wenlu Tang et al.</text>
+<rect x="660" y="600" width="540" height="44" rx="6" fill="#2a2a4a" stroke="#4ecdc4" stroke-width="1.5" />
+<text x="672" y="620" font-size="20" fill="#ffffff">Orthogonal Learner in MDPs</text>
+<text x="672" y="638" font-size="20" fill="#cccccc">Emil Javurek, V. Melnychuk et al.</text>
+</svg>

@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="1280" height="720" viewBox="0 0 1280 720">
+<defs>
+<marker markerWidth="16.0" markerHeight="16.0" viewBox="-1 -5 10 10" orient="auto" id="ah">
+<path d="M-1,-4 L7,0 L-1,4 Z" fill="#ffd43b" />
+</marker>
+<marker markerWidth="16.0" markerHeight="16.0" viewBox="-1 -5 10 10" orient="auto" id="ahr">
+<path d="M-1,-4 L7,0 L-1,4 Z" fill="#ff6b6b" />
+</marker>
+<marker markerWidth="16.0" markerHeight="16.0" viewBox="-1 -5 10 10" orient="auto" id="ahg">
+<path d="M-1,-4 L7,0 L-1,4 Z" fill="#51cf66" />
+</marker>
+</defs>
+<rect x="0" y="0" width="1280" height="720" fill="#1a1a2e" />
+<use xlink:href="#ah" />
+<use xlink:href="#ahr" />
+<use xlink:href="#ahg" />
+<text x="40" y="48" font-size="26" fill="#ffffff" font-weight="bold" font-family="sans-serif">Benign DNA-LM path forks into a pathogenicity-guided jailbreak</text>
+<text x="40" y="84" font-size="22" fill="#a8d8ea" font-family="sans-serif">DNA language model -&gt; Benign generation path</text>
+<text x="40" y="114" font-size="22" fill="#a8d8ea" font-family="sans-serif">Pathogenicity guidance signal -&gt; Jailbreak path</text>
+<text x="40" y="144" font-size="22" fill="#a8d8ea" font-family="sans-serif">Jailbreak path -&gt; Alignment filter (bypassed)</text>
+<rect x="40" y="300" width="230" height="90" rx="12" fill="#a8d8ea" stroke="#ffffff" stroke-width="2" />
+<text x="155.0" y="329.6" font-size="22" fill="#1a1a2e" text-anchor="middle" dominant-baseline="middle" font-weight="bold" font-family="sans-serif">DNA language</text>
+<text x="155.0" y="360.40000000000003" font-size="22" fill="#1a1a2e" text-anchor="middle" dominant-baseline="middle" font-weight="bold" font-family="sans-serif">model</text>
+<rect x="40" y="470" width="230" height="90" rx="12" fill="#9775fa" stroke="#ffffff" stroke-width="2" />
+<text x="155.0" y="499.6" font-size="22" fill="#ffffff" text-anchor="middle" dominant-baseline="middle" font-weight="bold" font-family="sans-serif">Pathogenicity</text>
+<text x="155.0" y="530.4" font-size="22" fill="#ffffff" text-anchor="middle" dominant-baseline="middle" font-weight="bold" font-family="sans-serif">guidance signal</text>
+<rect x="370" y="180" width="230" height="80" rx="12" fill="#51cf66" stroke="#ffffff" stroke-width="2" />
+<text x="485.0" y="204.6" font-size="22" fill="#1a1a2e" text-anchor="middle" dominant-baseline="middle" font-weight="bold" font-family="sans-serif">Benign</text>
+<text x="485.0" y="235.39999999999998" font-size="22" fill="#1a1a2e" text-anchor="middle" dominant-baseline="middle" font-weight="bold" font-family="sans-serif">generation path</text>
+<rect x="370" y="460" width="230" height="80" rx="12" fill="#ff6b6b" stroke="#ffffff" stroke-width="2" />
+<text x="485.0" y="500.0" font-size="22" fill="#ffffff" text-anchor="middle" dominant-baseline="middle" font-weight="bold" font-family="sans-serif">Jailbreak path</text>
+<rect x="700" y="460" width="250" height="90" rx="12" fill="#ffd43b" stroke="#ffffff" stroke-width="2" />
+<text x="825.0" y="489.6" font-size="22" fill="#1a1a2e" text-anchor="middle" dominant-baseline="middle" font-weight="bold" font-family="sans-serif">Alignment filter</text>
+<text x="825.0" y="520.4" font-size="22" fill="#1a1a2e" text-anchor="middle" dominant-baseline="middle" font-weight="bold" font-family="sans-serif">(bypassed)</text>
+<rect x="1010" y="460" width="240" height="90" rx="12" fill="#ff6b6b" stroke="#ffffff" stroke-width="2" />
+<text x="1130.0" y="489.6" font-size="22" fill="#ffffff" text-anchor="middle" dominant-baseline="middle" font-weight="bold" font-family="sans-serif">Pathogen-like</text>
+<text x="1130.0" y="520.4" font-size="22" fill="#ffffff" text-anchor="middle" dominant-baseline="middle" font-weight="bold" font-family="sans-serif">sequence output</text>
+<rect x="1010" y="180" width="240" height="80" rx="12" fill="#4ecdc4" stroke="#ffffff" stroke-width="2" />
+<text x="1130.0" y="220.0" font-size="22" fill="#1a1a2e" text-anchor="middle" dominant-baseline="middle" font-weight="bold" font-family="sans-serif">Safety eval probe</text>
+<path d="M270,330 L320.0,330 L320.0,220 L370,220" stroke="#51cf66" stroke-width="3" fill="none" marker-end="url(#ahg)" />
+<path d="M270,515 L320.0,515 L320.0,500 L370,500" stroke="#ff6b6b" stroke-width="3" fill="none" marker-end="url(#ahr)" />
+<path d="M270,360 L370,490" stroke="#cccccc" stroke-width="2" stroke-dasharray="5,5" marker-end="url(#ah)" />
+<path d="M600,500 L650.0,500 L650.0,505 L700,505" stroke="#ff6b6b" stroke-width="3" fill="none" marker-end="url(#ahr)" />
+<path d="M950,505 L980.0,505 L980.0,505 L1010,505" stroke="#ff6b6b" stroke-width="3" fill="none" marker-end="url(#ahr)" />
+<path d="M1130,460 L1130,260" stroke="#4ecdc4" stroke-width="3" fill="none" marker-end="url(#ah)" />
+<text x="320" y="410" font-size="20" fill="#cccccc" font-family="sans-serif">fork</text>
+<text x="1145" y="360" font-size="20" fill="#4ecdc4" font-family="sans-serif">probes output</text>
+<rect x="700" y="180" width="250" height="80" rx="10" fill="#2a2a4a" stroke="#9775fa" stroke-width="2" />
+<text x="825" y="208" font-size="24" fill="#ffffff" text-anchor="middle" font-weight="bold" font-family="sans-serif">GeneBreaker</text>
+<text x="825" y="232" font-size="20" fill="#e0e0e0" text-anchor="middle" font-family="sans-serif">Lippmann, Remme,</text>
+<text x="825" y="252" font-size="20" fill="#e0e0e0" text-anchor="middle" font-family="sans-serif">Klockow, Hamprecht</text>
+</svg>

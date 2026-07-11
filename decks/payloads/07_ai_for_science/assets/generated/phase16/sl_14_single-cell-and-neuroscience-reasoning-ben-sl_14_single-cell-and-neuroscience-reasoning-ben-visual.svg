@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="1280" height="720" viewBox="0 0 1280 720">
+<defs>
+</defs>
+<rect x="0" y="0" width="1280" height="720" fill="#1a1a2e" />
+<text x="60" y="50" font-size="30" fill="#ffffff" font-weight="bold">Reasoning capability vs cross-domain reliability</text>
+<text x="60" y="92" font-size="22" fill="#ff6b6b">SC-Arena -&gt; exposes reasoning gaps</text>
+<text x="60" y="122" font-size="22" fill="#51cf66">CellAgent -&gt; automates analysis</text>
+<text x="60" y="152" font-size="22" fill="#ffd43b">BrainGFM -&gt; mixed scaling under data scarcity</text>
+<path d="M230,600 L990,600" stroke="#cccccc" stroke-width="3" />
+<path d="M230,600 L230,220" stroke="#cccccc" stroke-width="3" />
+<path d="M990,600 L981,595 L981,605 Z" fill="#cccccc" />
+<path d="M230,220 L225,229 L235,229 Z" fill="#cccccc" />
+<text x="350" y="636" font-size="22" fill="#e0e0e0">Reasoning / agentic capability</text>
+<text x="200" y="196" font-size="22" fill="#e0e0e0">Causal / cross-domain</text>
+<text x="200" y="222" font-size="22" fill="#e0e0e0">reliability</text>
+<rect x="294.4" y="225.0" width="251.2" height="50.0" rx="10" fill="#2a2a4a" stroke="#ff6b6b" stroke-width="3" />
+<text x="420" y="253.0" font-size="20" fill="#ffffff" text-anchor="middle">SC-Arena benchmark</text>
+<rect x="615.8" y="175.0" width="288.4" height="50.0" rx="10" fill="#2a2a4a" stroke="#51cf66" stroke-width="3" />
+<text x="760" y="203.0" font-size="20" fill="#ffffff" text-anchor="middle">CellAgent multi-agent</text>
+<rect x="391.0" y="445.0" width="338.0" height="50.0" rx="10" fill="#2a2a4a" stroke="#ffd43b" stroke-width="3" />
+<text x="560" y="473.0" font-size="20" fill="#ffffff" text-anchor="middle">BrainGFM foundation model</text>
+<rect x="197.2" y="405.0" width="325.6" height="50.0" rx="10" fill="#2a2a4a" stroke="#4ecdc4" stroke-width="3" />
+<text x="360" y="433.0" font-size="20" fill="#ffffff" text-anchor="middle">Knowledge-augmented eval</text>
+<rect x="723.4" y="295.0" width="313.2" height="50.0" rx="8" fill="#16213e" stroke="#9775fa" stroke-width="2" />
+<text x="880" y="326" font-size="20" fill="#e0e0e0" text-anchor="middle">Perturbation prediction</text>
+<rect x="732.0" y="445.0" width="276.0" height="50.0" rx="8" fill="#16213e" stroke="#a8d8ea" stroke-width="2" />
+<text x="870" y="476" font-size="20" fill="#e0e0e0" text-anchor="middle">Batch/platform shift</text>
+<rect x="585.8" y="515.0" width="288.4" height="50.0" rx="8" fill="#16213e" stroke="#ffd43b" stroke-width="2" />
+<text x="730" y="546" font-size="20" fill="#e0e0e0" text-anchor="middle">Mixed scaling effects</text>
+<path d="M294.4,275.0 L360.0,405.0" stroke="#ff6b6b" stroke-width="2" />
+<path d="M360.0,405.0 L352.47116768375065,400.0688050176657" stroke="#ff6b6b" stroke-width="2" />
+<path d="M360.0,405.0 L360.50612396759124,396.01424246212764" stroke="#ff6b6b" stroke-width="2" />
+<path d="M904.1999999999999,200.0 L820,320" stroke="#51cf66" stroke-width="2" />
+<path d="M820,320 L820.7931735685288,311.03501948188466" stroke="#51cf66" stroke-width="2" />
+<path d="M820,320 L828.1604876573848,316.20441820089866" stroke="#51cf66" stroke-width="2" />
+<path d="M729.0,470.0 L650,540" stroke="#ffd43b" stroke-width="2" />
+<path d="M650,540 L652.8492789804527,531.4629273581894" stroke="#ffd43b" stroke-width="2" />
+<path d="M650,540 L658.8179612719874,538.1990116586358" stroke="#ffd43b" stroke-width="2" />
+<rect x="1010" y="150" width="250" height="105.0" rx="8" fill="#333344" stroke="#ff6b6b" stroke-width="2" />
+<text x="1022" y="176" font-size="20" fill="#ffffff" font-weight="bold">SC-Arena benchmark</text>
+<text x="1022" y="202" font-size="20" fill="#e0e0e0">Jiahao Zhao, Feng Jiang,</text>
+<text x="1022" y="228" font-size="20" fill="#e0e0e0">Shaowei Qin et al.</text>
+<rect x="1010" y="275.0" width="250" height="105.0" rx="8" fill="#333344" stroke="#51cf66" stroke-width="2" />
+<text x="1022" y="301.0" font-size="20" fill="#ffffff" font-weight="bold">CellAgent multi-agent</text>
+<text x="1022" y="327.0" font-size="20" fill="#e0e0e0">Yihang Xiao, Jinyi Liu,</text>
+<text x="1022" y="353.0" font-size="20" fill="#e0e0e0">YAN ZHENG et al.</text>
+<rect x="1010" y="400.0" width="250" height="105.0" rx="8" fill="#333344" stroke="#ffd43b" stroke-width="2" />
+<text x="1022" y="426.0" font-size="20" fill="#ffffff" font-weight="bold">BrainGFM foundation model</text>
+<text x="1022" y="452.0" font-size="20" fill="#e0e0e0">Xiaoda Wang, Kaiqiao Han,</text>
+<text x="1022" y="478.0" font-size="20" fill="#e0e0e0">Yuhao Xu et al.</text>
+</svg>

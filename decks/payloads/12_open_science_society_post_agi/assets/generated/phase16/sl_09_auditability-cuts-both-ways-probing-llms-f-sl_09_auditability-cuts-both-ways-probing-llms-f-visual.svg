@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="1280" height="720" viewBox="0 0 1280 720">
+<defs>
+<marker markerWidth="10" markerHeight="10" viewBox="-1 -5 10 10" orient="auto" id="ah">
+<path d="M0,-4 L8,0 L0,4" fill="#e0e0e0" />
+</marker>
+</defs>
+<rect x="0" y="0" width="1280" height="720" fill="#1a1a2e" />
+<use xlink:href="#ah" />
+<text x="40" y="50" font-size="28" fill="#ffffff" font-weight="bold">Probing LLMs: one audit surface, two outcomes</text>
+<text x="40" y="88" font-size="20" fill="#a8d8ea">Language-conditioned prompts -&gt; Democratic outputs</text>
+<text x="40" y="116" font-size="20" fill="#a8d8ea">Language-conditioned prompts -&gt; Authoritarian outputs</text>
+<text x="40" y="144" font-size="20" fill="#a8d8ea">Explicit revisionist prompts -&gt; Misuse surface</text>
+<rect x="40" y="250" width="230" height="110" rx="10" fill="#16213e" stroke="#4ecdc4" stroke-width="2" />
+<text x="155.0" y="292" font-size="26" fill="#ffffff" text-anchor="middle">LLM under probe</text>
+<text x="155.0" y="328" font-size="20" fill="#a8d8ea" text-anchor="middle">David</text>
+<rect x="350" y="200" width="250" height="100" rx="10" fill="#2a2a4a" stroke="#9775fa" stroke-width="2" />
+<text x="475.0" y="238" font-size="22" fill="#ffffff" text-anchor="middle">Language-conditioned</text>
+<text x="475.0" y="268.8" font-size="22" fill="#ffffff" text-anchor="middle">prompts</text>
+<rect x="350" y="400" width="250" height="100" rx="10" fill="#2a2a4a" stroke="#ff6b6b" stroke-width="2" />
+<text x="475.0" y="438" font-size="22" fill="#ffffff" text-anchor="middle">Explicit revisionist</text>
+<text x="475.0" y="468.8" font-size="22" fill="#ffffff" text-anchor="middle">prompts</text>
+<rect x="700" y="150" width="230" height="90" rx="10" fill="#16213e" stroke="#51cf66" stroke-width="2" />
+<text x="815.0" y="190" font-size="22" fill="#51cf66" text-anchor="middle">Democratic outputs</text>
+<text x="815.0" y="220" font-size="20" fill="#cccccc" text-anchor="middle">audit benefit</text>
+<rect x="700" y="290" width="230" height="90" rx="10" fill="#16213e" stroke="#ffd43b" stroke-width="2" />
+<text x="815.0" y="330" font-size="22" fill="#ffd43b" text-anchor="middle">Authoritarian outputs</text>
+<rect x="700" y="410" width="230" height="90" rx="10" fill="#16213e" stroke="#ff6b6b" stroke-width="2" />
+<text x="815.0" y="450" font-size="22" fill="#ff6b6b" text-anchor="middle">Misuse surface</text>
+<rect x="990" y="250" width="250" height="200" rx="10" fill="#2a2a4a" stroke="#4ecdc4" stroke-width="2" />
+<text x="1115.0" y="294" font-size="24" fill="#51cf66" text-anchor="middle">Audit benefit</text>
+<text x="1115.0" y="346" font-size="22" fill="#e0e0e0" text-anchor="middle">=</text>
+<text x="1115.0" y="380" font-size="24" fill="#ff6b6b" text-anchor="middle">Misuse surface</text>
+<text x="1115.0" y="432" font-size="20" fill="#a8d8ea" text-anchor="middle">Joe Redmon, Pierluigi Dovesi</text>
+<path d="M270,280 L350,235" stroke="#4ecdc4" stroke-width="3" marker-end="url(#ah)" />
+<path d="M270,330 L350,435" stroke="#4ecdc4" stroke-width="3" marker-end="url(#ah)" />
+<path d="M600,235 L700,195" stroke="#51cf66" stroke-width="3" marker-end="url(#ah)" />
+<path d="M600,265 L700,335" stroke="#ffd43b" stroke-width="3" marker-end="url(#ah)" />
+<path d="M600,450 L700,455" stroke="#ff6b6b" stroke-width="3" marker-end="url(#ah)" />
+<path d="M930,195 L990,300" stroke="#51cf66" stroke-width="3" marker-end="url(#ah)" />
+<path d="M930,455 L990,380" stroke="#ff6b6b" stroke-width="3" marker-end="url(#ah)" />
+</svg>

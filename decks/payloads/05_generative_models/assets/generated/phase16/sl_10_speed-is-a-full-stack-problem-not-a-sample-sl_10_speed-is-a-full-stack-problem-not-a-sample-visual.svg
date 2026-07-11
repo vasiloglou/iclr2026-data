@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="1280" height="720" viewBox="0 0 1280 720">
+<defs>
+</defs>
+<rect x="0" y="0" width="1280" height="720" fill="#1a1a2e" />
+<text x="40" y="50" font-size="28" fill="#ffffff" font-family="sans-serif" font-weight="bold">Full-stack efficiency map: mechanisms vs incomparable metrics</text>
+<text x="40" y="92" font-size="22" fill="#ffd43b" font-family="sans-serif">Acceleration mechanisms -&gt; heterogeneous metrics</text>
+<text x="40" y="122" font-size="22" fill="#ffd43b" font-family="sans-serif">Heterogeneous metrics -&gt; no normalized ranking</text>
+<text x="40" y="152" font-size="22" fill="#ffd43b" font-family="sans-serif">Deployment constraints -&gt; full-stack redesign</text>
+<rect x="30" y="210" width="276.0" height="50.0" rx="8" fill="#2a2a4a" stroke="#a8d8ea" stroke-width="2.5" />
+<text x="168.0" y="241.0" font-size="20" fill="#ffffff" font-family="sans-serif" text-anchor="middle">PDE/process dynamics</text>
+<rect x="318.0" y="210" width="226.4" height="50.0" rx="8" fill="#2a2a4a" stroke="#4ecdc4" stroke-width="2.5" />
+<text x="431.2" y="241.0" font-size="20" fill="#ffffff" font-family="sans-serif" text-anchor="middle">Flow/ODE solvers</text>
+<rect x="556.4" y="210" width="238.8" height="50.0" rx="8" fill="#2a2a4a" stroke="#51cf66" stroke-width="2.5" />
+<text x="675.8" y="241.0" font-size="20" fill="#ffffff" font-family="sans-serif" text-anchor="middle">Step distillation</text>
+<rect x="807.2" y="210" width="313.2" height="50.0" rx="8" fill="#2a2a4a" stroke="#9775fa" stroke-width="2.5" />
+<text x="963.8000000000001" y="241.0" font-size="20" fill="#ffffff" font-family="sans-serif" text-anchor="middle">Sparse/linear attention</text>
+<rect x="1132.4" y="210" width="114.8" height="50.0" rx="8" fill="#2a2a4a" stroke="#ffd43b" stroke-width="2.5" />
+<text x="1189.8000000000002" y="241.0" font-size="20" fill="#ffffff" font-family="sans-serif" text-anchor="middle">Caching</text>
+<rect x="1259.2" y="210" width="276.0" height="50.0" rx="8" fill="#2a2a4a" stroke="#ff6b6b" stroke-width="2.5" />
+<text x="1397.2" y="241.0" font-size="20" fill="#ffffff" font-family="sans-serif" text-anchor="middle">Quantization/pruning</text>
+<text x="40" y="185" font-size="22" fill="#e0e0e0" font-family="sans-serif">Acceleration mechanisms (across the stack)</text>
+<rect x="300" y="430" width="189.2" height="59.0" rx="10" fill="#16213e" stroke="#4ecdc4" stroke-width="3" />
+<text x="394.6" y="467.5" font-size="26" fill="#ffffff" font-family="sans-serif" text-anchor="middle" font-weight="bold">NFE metric</text>
+<rect x="760" y="430" width="302.04" height="59.0" rx="10" fill="#16213e" stroke="#ff6b6b" stroke-width="3" />
+<text x="911.02" y="467.5" font-size="26" fill="#ffffff" font-family="sans-serif" text-anchor="middle" font-weight="bold">Wall-clock metric</text>
+<path d="M168.0,260.0 L394.6,430" stroke="#a8d8ea" stroke-width="2.5" fill="none" />
+<path d="M394.6,430 L403.5531770588222,430.9168536161132" stroke="#a8d8ea" stroke-width="2.5" />
+<path d="M394.6,430 L397.98471411739325,438.3392871603944" stroke="#a8d8ea" stroke-width="2.5" />
+<path d="M431.2,260.0 L394.6,430" stroke="#4ecdc4" stroke-width="2.5" fill="none" />
+<path d="M394.6,430 L397.51243105576003,438.5157351617723" stroke="#4ecdc4" stroke-width="2.5" />
+<path d="M394.6,430 L388.44125662808904,436.56276466734425" stroke="#4ecdc4" stroke-width="2.5" />
+<path d="M675.8,260.0 L394.6,430" stroke="#51cf66" stroke-width="2.5" fill="none" />
+<path d="M394.6,430 L390.40059086865017,437.96021123762023" stroke="#51cf66" stroke-width="2.5" />
+<path d="M394.6,430 L385.6000211339601,430.0195041235329" stroke="#51cf66" stroke-width="2.5" />
+<path d="M963.8000000000001,260.0 L911.02,430" stroke="#9775fa" stroke-width="2.5" fill="none" />
+<path d="M911.02,430 L913.1641988381891,438.7408472897259" stroke="#9775fa" stroke-width="2.5" />
+<path d="M911.02,430 L904.3024506692273,435.98953512291524" stroke="#9775fa" stroke-width="2.5" />
+<path d="M1189.8000000000002,260.0 L911.02,430" stroke="#ffd43b" stroke-width="2.5" fill="none" />
+<path d="M911.02,430 L906.8511438491938,437.9762546595433" stroke="#ffd43b" stroke-width="2.5" />
+<path d="M911.02,430 L902.0201620789111,430.05401290707607" stroke="#ffd43b" stroke-width="2.5" />
+<path d="M1397.2,260.0 L911.02,430" stroke="#ff6b6b" stroke-width="2.5" fill="none" />
+<path d="M911.02,430 L905.2715615625337,436.92498776393586" stroke="#ff6b6b" stroke-width="2.5" />
+<path d="M911.02,430 L902.208848077249,428.16598751525487" stroke="#ff6b6b" stroke-width="2.5" />
+<rect x="40" y="560" width="1200" height="70" rx="10" fill="#333344" stroke="#ffd43b" stroke-width="2.5" />
+<text x="60" y="590" font-size="22" fill="#ffd43b" font-family="sans-serif">No normalized ranking: 2x-10x speedups reported on</text>
+<text x="60" y="618" font-size="22" fill="#e0e0e0" font-family="sans-serif">incomparable axes; deployment forces full-stack redesign</text>
+<rect x="950" y="195" width="300" height="90" rx="8" fill="#2a2a4a" stroke="#a8d8ea" stroke-width="2.5" />
+<text x="965" y="222" font-size="20" fill="#ffffff" font-family="sans-serif">Efficient Generation with Fewer</text>
+<text x="965" y="246" font-size="20" fill="#ffffff" font-family="sans-serif">Forward Passes</text>
+<text x="965" y="272" font-size="20" fill="#a8d8ea" font-family="sans-serif">Tom Goldstein</text>
+<rect x="950" y="350" width="300" height="90" rx="8" fill="#2a2a4a" stroke="#9775fa" stroke-width="2.5" />
+<text x="965" y="378" font-size="22" fill="#ffffff" font-family="sans-serif" font-weight="bold">Astraea</text>
+<text x="965" y="404" font-size="20" fill="#9775fa" font-family="sans-serif">Dogyun Park, Moayed Haji-Ali,</text>
+<text x="965" y="428" font-size="20" fill="#9775fa" font-family="sans-serif">Yanyu Li et al.</text>
+</svg>

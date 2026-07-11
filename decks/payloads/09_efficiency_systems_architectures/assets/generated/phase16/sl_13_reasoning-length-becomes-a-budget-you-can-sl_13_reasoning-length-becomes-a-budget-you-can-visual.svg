@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="1280" height="720" viewBox="0 0 1280 720">
+<defs>
+<marker markerWidth="16.0" markerHeight="8.0" viewBox="-1 -0.5 2 1.0" orient="auto" id="d0">
+<path d="M-1,-0.5 L-1,0.5 L1,0 Z" fill="#a8d8ea" />
+</marker>
+</defs>
+<rect x="0" y="0" width="1280" height="720" fill="#1a1a2e" />
+<text x="40" y="46" font-size="30" fill="#ffffff" font-weight="bold">Reasoning length as a trainable budget</text>
+<text x="40" y="84" font-size="22" fill="#ffd43b">Length-aware reward -&gt; shorter traces</text>
+<text x="40" y="114" font-size="22" fill="#ffd43b">Markovian chunking -&gt; constant peak memory</text>
+<text x="40" y="144" font-size="22" fill="#ffd43b">Constant memory -&gt; linear compute scaling</text>
+<rect x="60" y="200" width="540" height="400" rx="12" fill="#16213e" stroke="#333344" stroke-width="2" />
+<text x="80" y="238" font-size="22" fill="#a8d8ea">Length-reduction axis</text>
+<text x="340" y="238" font-size="22" fill="#a8d8ea">Accuracy-delta axis</text>
+<path d="M120,260 L120,530" stroke="#cccccc" stroke-width="2" />
+<path d="M120,530 L570,530" stroke="#cccccc" stroke-width="2" />
+<rect x="180" y="310" width="90" height="220" fill="#ff6b6b" />
+<text x="180" y="300" font-size="26" fill="#ff6b6b" font-weight="bold">DRPO</text>
+<text x="168" y="560" font-size="21" fill="#e0e0e0">77% shorter</text>
+<text x="172" y="586" font-size="21" fill="#cccccc">-1.1% acc</text>
+<rect x="390" y="380" width="90" height="150" fill="#51cf66" />
+<text x="382" y="370" font-size="26" fill="#51cf66" font-weight="bold">ARLCP</text>
+<text x="366" y="560" font-size="21" fill="#e0e0e0">53.1% shorter</text>
+<text x="370" y="586" font-size="21" fill="#cccccc">+acc on 1.5B</text>
+<rect x="680" y="200" width="540" height="400" rx="12" fill="#16213e" stroke="#333344" stroke-width="2" />
+<text x="700" y="240" font-size="26" fill="#4ecdc4" font-weight="bold">Delethink</text>
+<path d="M740,270 L740,520" stroke="#cccccc" stroke-width="2" />
+<path d="M740,520 L1190,520" stroke="#cccccc" stroke-width="2" />
+<path d="M740,520 L1170,330" stroke="#9775fa" stroke-width="4" />
+<text x="910" y="330" font-size="22" fill="#9775fa">Compute curve</text>
+<text x="980" y="360" font-size="20" fill="#cccccc">linear</text>
+<path d="M740,450 L1170,450" stroke="#ffd43b" stroke-width="4" />
+<text x="820" y="440" font-size="22" fill="#ffd43b">Peak-memory curve</text>
+<text x="950" y="470" font-size="20" fill="#cccccc">constant</text>
+<text x="710" y="560" font-size="20" fill="#e0e0e0">40% faster, 70% lower memory</text>
+<use xlink:href="#d0" />
+<path d="M600,400 L680,400" stroke="#a8d8ea" stroke-width="3" marker-end="url(#d0)" />
+<rect x="60" y="610" width="540" height="64" rx="10" fill="#2a2a4a" />
+<text x="78" y="636" font-size="24" fill="#51cf66" font-weight="bold">ARLCP</text>
+<text x="78" y="662" font-size="20" fill="#e0e0e0">Zewei Yu, Lirong Gao, Yuke Zhu et al.</text>
+<rect x="680" y="610" width="540" height="64" rx="10" fill="#2a2a4a" />
+<text x="698" y="636" font-size="24" fill="#4ecdc4" font-weight="bold">Delethink</text>
+<text x="698" y="662" font-size="20" fill="#e0e0e0">Milad Aghajohari, Kamran Chitsaz et al.</text>
+</svg>

@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="1280" height="720" viewBox="0 0 1280 720">
+<defs>
+<marker markerWidth="90.0" markerHeight="9.0" viewBox="-1 -0.5 10 1.0" orient="auto" id="d0">
+<path d="M-1,-0.5 L-1,0.5 L8,0 Z" fill="#a8d8ea" />
+</marker>
+<marker markerWidth="90.0" markerHeight="9.0" viewBox="-1 -0.5 10 1.0" orient="auto" id="d1">
+<path d="M-1,-0.5 L-1,0.5 L8,0 Z" fill="#ff6b6b" />
+</marker>
+<marker markerWidth="90.0" markerHeight="9.0" viewBox="-1 -0.5 10 1.0" orient="auto" id="d2">
+<path d="M-1,-0.5 L-1,0.5 L8,0 Z" fill="#ff6b6b" />
+</marker>
+<marker markerWidth="90.0" markerHeight="9.0" viewBox="-1 -0.5 10 1.0" orient="auto" id="d3">
+<path d="M-1,-0.5 L-1,0.5 L8,0 Z" fill="#ffd43b" />
+</marker>
+<marker markerWidth="90.0" markerHeight="9.0" viewBox="-1 -0.5 10 1.0" orient="auto" id="d4">
+<path d="M-1,-0.5 L-1,0.5 L8,0 Z" fill="#4ecdc4" />
+</marker>
+<marker markerWidth="90.0" markerHeight="9.0" viewBox="-1 -0.5 10 1.0" orient="auto" id="d5">
+<path d="M-1,-0.5 L-1,0.5 L8,0 Z" fill="#4ecdc4" />
+</marker>
+<marker markerWidth="90.0" markerHeight="9.0" viewBox="-1 -0.5 10 1.0" orient="auto" id="d6">
+<path d="M-1,-0.5 L-1,0.5 L8,0 Z" fill="#51cf66" />
+</marker>
+<marker markerWidth="90.0" markerHeight="9.0" viewBox="-1 -0.5 10 1.0" orient="auto" id="d7">
+<path d="M-1,-0.5 L-1,0.5 L8,0 Z" fill="#51cf66" />
+</marker>
+</defs>
+<rect x="0" y="0" width="1280" height="720" fill="#1a1a2e" />
+<text x="640" y="48" font-size="30" fill="#ffffff" font-family="sans-serif" font-weight="bold" text-anchor="middle" dominant-baseline="central">LLM judges are inconsistent measurements, not oracles</text>
+<text x="640" y="78" font-size="18" fill="#cccccc" font-family="sans-serif" font-style="italic" text-anchor="middle" dominant-baseline="central">Adapted from Yidong Wang et al., TrustJudge: Inconsistencies of LLM-as-a-Judge and How to... (ICLR 2026, CC BY 4.0)</text>
+<rect x="76.72" y="314.0" width="206.56" height="92.0" rx="12" fill="#16213e" stroke="#cccccc" stroke-width="2" />
+<text x="180" y="348.0" font-size="24" fill="#ffffff" font-family="sans-serif" font-weight="bold" text-anchor="middle" dominant-baseline="central">Judge score</text>
+<text x="180" y="384.0" font-size="24" fill="#ffffff" font-family="sans-serif" font-weight="bold" text-anchor="middle" dominant-baseline="central">distribution</text>
+<rect x="326.72" y="314.0" width="206.56" height="92.0" rx="12" fill="#9775fa" stroke="#cccccc" stroke-width="2" />
+<text x="430" y="348.0" font-size="24" fill="#ffffff" font-family="sans-serif" font-weight="bold" text-anchor="middle" dominant-baseline="central">Naive argmax</text>
+<text x="430" y="384.0" font-size="24" fill="#ffffff" font-family="sans-serif" font-weight="bold" text-anchor="middle" dominant-baseline="central">collapse</text>
+<rect x="586.8" y="190.0" width="226.4" height="80.0" rx="12" fill="#ff6b6b" stroke="#cccccc" stroke-width="2" />
+<text x="700" y="220.0" font-size="20" fill="#ffffff" font-family="sans-serif" font-weight="normal" text-anchor="middle" dominant-baseline="central">Score-comparison</text>
+<text x="700" y="250.0" font-size="20" fill="#ffffff" font-family="sans-serif" font-weight="normal" text-anchor="middle" dominant-baseline="central">inconsistency</text>
+<rect x="549.6" y="450.0" width="300.8" height="80.0" rx="12" fill="#ff6b6b" stroke="#cccccc" stroke-width="2" />
+<text x="700" y="480.0" font-size="20" fill="#ffffff" font-family="sans-serif" font-weight="normal" text-anchor="middle" dominant-baseline="central">Transitivity violation</text>
+<text x="700" y="510.0" font-size="20" fill="#ffffff" font-family="sans-serif" font-weight="normal" text-anchor="middle" dominant-baseline="central">A &gt; B &gt; C &gt; A</text>
+<rect x="809.6" y="190.0" width="300.8" height="80.0" rx="12" fill="#4ecdc4" stroke="#cccccc" stroke-width="2" />
+<text x="960" y="220.0" font-size="20" fill="#ffffff" font-family="sans-serif" font-weight="normal" text-anchor="middle" dominant-baseline="central">Distribution-sensitive</text>
+<text x="960" y="250.0" font-size="20" fill="#ffffff" font-family="sans-serif" font-weight="normal" text-anchor="middle" dominant-baseline="central">scoring</text>
+<rect x="846.8" y="450.0" width="226.4" height="80.0" rx="12" fill="#4ecdc4" stroke="#cccccc" stroke-width="2" />
+<text x="960" y="480.0" font-size="20" fill="#ffffff" font-family="sans-serif" font-weight="normal" text-anchor="middle" dominant-baseline="central">Likelihood-aware</text>
+<text x="960" y="510.0" font-size="20" fill="#ffffff" font-family="sans-serif" font-weight="normal" text-anchor="middle" dominant-baseline="central">aggregation</text>
+<rect x="1071.6" y="314.0" width="176.8" height="92.0" rx="12" fill="#51cf66" stroke="#cccccc" stroke-width="2" />
+<text x="1160" y="348.0" font-size="24" fill="#ffffff" font-family="sans-serif" font-weight="bold" text-anchor="middle" dominant-baseline="central">Consistent</text>
+<text x="1160" y="384.0" font-size="24" fill="#ffffff" font-family="sans-serif" font-weight="bold" text-anchor="middle" dominant-baseline="central">ranking</text>
+<rect x="354.0" y="560.0" width="152.0" height="80.0" rx="12" fill="#2a2a4a" stroke="#cccccc" stroke-width="2" />
+<text x="430" y="590.0" font-size="20" fill="#ffffff" font-family="sans-serif" font-weight="normal" text-anchor="middle" dominant-baseline="central">Pairwise</text>
+<text x="430" y="620.0" font-size="20" fill="#ffffff" font-family="sans-serif" font-weight="normal" text-anchor="middle" dominant-baseline="central">comparison</text>
+<use xlink:href="#d0" />
+<path d="M283.28,360.0 L326.72,360.0" stroke="#a8d8ea" stroke-width="3" fill="none" marker-end="url(#d0)" />
+<use xlink:href="#d1" />
+<path d="M533.28,350.0 L586.8,230.0" stroke="#ff6b6b" stroke-width="3" fill="none" marker-end="url(#d1)" />
+<use xlink:href="#d2" />
+<path d="M533.28,370.0 L549.6,490.0" stroke="#ff6b6b" stroke-width="3" fill="none" marker-end="url(#d2)" />
+<use xlink:href="#d3" />
+<path d="M430.0,560.0 L549.6,560.0" stroke="#ffd43b" stroke-width="3" fill="none" marker-end="url(#d3)" />
+<use xlink:href="#d4" />
+<path d="M813.1999999999999,230.0 L809.6,230.0" stroke="#4ecdc4" stroke-width="3" fill="none" marker-end="url(#d4)" />
+<use xlink:href="#d5" />
+<path d="M850.4000000000001,490.0 L846.8,490.0" stroke="#4ecdc4" stroke-width="3" fill="none" marker-end="url(#d5)" />
+<use xlink:href="#d6" />
+<path d="M1110.4,230.0 L1071.6,348.0" stroke="#51cf66" stroke-width="3" fill="none" marker-end="url(#d6)" />
+<use xlink:href="#d7" />
+<path d="M1073.2,490.0 L1071.6,372.0" stroke="#51cf66" stroke-width="3" fill="none" marker-end="url(#d7)" />
+<text x="700" y="150" font-size="20" fill="#ff6b6b" font-family="sans-serif" font-weight="bold" text-anchor="middle" dominant-baseline="central">Failure modes</text>
+<text x="960" y="150" font-size="20" fill="#4ecdc4" font-family="sans-serif" font-weight="bold" text-anchor="middle" dominant-baseline="central">TrustJudge remedies</text>
+</svg>

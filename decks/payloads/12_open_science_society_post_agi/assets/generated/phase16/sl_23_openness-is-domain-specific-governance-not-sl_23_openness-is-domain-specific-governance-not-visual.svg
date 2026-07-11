@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="1280" height="720" viewBox="0 0 1280 720">
+<defs>
+</defs>
+<rect x="0" y="0" width="1280" height="720" fill="#1a1a2e" />
+<text x="40" y="46" font-size="28" fill="#ffffff" font-weight="bold">Same openness primitives, domain-specific binding constraints</text>
+<text x="40" y="82" font-size="22" fill="#ffd43b">Open release primitives -&gt; domain guardrails</text>
+<text x="40" y="112" font-size="22" fill="#ffd43b">Domain guardrails -&gt; binding governance regime</text>
+<text x="40" y="142" font-size="22" fill="#ffd43b">Shared release surface -&gt; divergent constraints</text>
+<rect x="360" y="144" width="276" height="46" rx="8" fill="#ff6b6b" stroke="#ffffff" stroke-width="2" />
+<text x="498.0" y="174" font-size="22" fill="#1a1a2e" font-weight="bold" text-anchor="middle">Finance (AFA)</text>
+<rect x="650" y="144" width="276" height="46" rx="8" fill="#4ecdc4" stroke="#ffffff" stroke-width="2" />
+<text x="788.0" y="174" font-size="22" fill="#1a1a2e" font-weight="bold" text-anchor="middle">Remote sensing (ML4RS)</text>
+<rect x="940" y="144" width="276" height="46" rx="8" fill="#9775fa" stroke="#ffffff" stroke-width="2" />
+<text x="1078.0" y="174" font-size="22" fill="#1a1a2e" font-weight="bold" text-anchor="middle">Biomedicine (MLGenX)</text>
+<rect x="40" y="200" width="300" height="66" rx="8" fill="#2a2a4a" stroke="#a8d8ea" stroke-width="2" />
+<text x="54" y="239.0" font-size="20" fill="#e0e0e0">Open benchmarks/tools axis</text>
+<rect x="40" y="278" width="300" height="66" rx="8" fill="#2a2a4a" stroke="#a8d8ea" stroke-width="2" />
+<text x="54" y="317.0" font-size="20" fill="#e0e0e0">Provenance/data-supply axis</text>
+<rect x="40" y="356" width="300" height="66" rx="8" fill="#2a2a4a" stroke="#a8d8ea" stroke-width="2" />
+<text x="54" y="395.0" font-size="20" fill="#e0e0e0">Domain guardrails axis</text>
+<rect x="40" y="434" width="300" height="66" rx="8" fill="#2a2a4a" stroke="#a8d8ea" stroke-width="2" />
+<text x="54" y="473.0" font-size="20" fill="#e0e0e0">Misuse/surveillance/cyber axis</text>
+<rect x="40" y="512" width="300" height="66" rx="8" fill="#2a2a4a" stroke="#a8d8ea" stroke-width="2" />
+<text x="54" y="551.0" font-size="20" fill="#e0e0e0">Accountability/review axis</text>
+<rect x="360" y="200" width="276" height="66" rx="6" fill="#16213e" stroke="#333344" stroke-width="1.5" />
+<circle cx="386" cy="233.0" r="9" fill="#51cf66" />
+<text x="406" y="239.0" font-size="20" fill="#e0e0e0">open</text>
+<rect x="650" y="200" width="276" height="66" rx="6" fill="#16213e" stroke="#333344" stroke-width="1.5" />
+<circle cx="676" cy="233.0" r="9" fill="#51cf66" />
+<text x="696" y="239.0" font-size="20" fill="#e0e0e0">open</text>
+<rect x="940" y="200" width="276" height="66" rx="6" fill="#16213e" stroke="#333344" stroke-width="1.5" />
+<circle cx="966" cy="233.0" r="9" fill="#51cf66" />
+<text x="986" y="239.0" font-size="20" fill="#e0e0e0">open</text>
+<rect x="360" y="278" width="276" height="66" rx="6" fill="#16213e" stroke="#333344" stroke-width="1.5" />
+<circle cx="386" cy="311.0" r="9" fill="#ffd43b" />
+<text x="406" y="317.0" font-size="20" fill="#e0e0e0">mixed</text>
+<rect x="650" y="278" width="276" height="66" rx="6" fill="#16213e" stroke="#333344" stroke-width="1.5" />
+<circle cx="676" cy="311.0" r="9" fill="#51cf66" />
+<text x="696" y="317.0" font-size="20" fill="#e0e0e0">open</text>
+<rect x="940" y="278" width="276" height="66" rx="6" fill="#16213e" stroke="#333344" stroke-width="1.5" />
+<circle cx="966" cy="311.0" r="9" fill="#ff6b6b" />
+<text x="986" y="317.0" font-size="20" fill="#e0e0e0">thin</text>
+<rect x="360" y="356" width="276" height="66" rx="6" fill="#16213e" stroke="#333344" stroke-width="1.5" />
+<circle cx="386" cy="389.0" r="9" fill="#ff6b6b" />
+<text x="406" y="395.0" font-size="20" fill="#e0e0e0">hard</text>
+<rect x="650" y="356" width="276" height="66" rx="6" fill="#16213e" stroke="#333344" stroke-width="1.5" />
+<circle cx="676" cy="389.0" r="9" fill="#ffd43b" />
+<text x="696" y="395.0" font-size="20" fill="#e0e0e0">soft</text>
+<rect x="940" y="356" width="276" height="66" rx="6" fill="#16213e" stroke="#333344" stroke-width="1.5" />
+<circle cx="966" cy="389.0" r="9" fill="#ff6b6b" />
+<text x="986" y="395.0" font-size="20" fill="#e0e0e0">hard</text>
+<rect x="360" y="434" width="276" height="66" rx="6" fill="#16213e" stroke="#333344" stroke-width="1.5" />
+<circle cx="386" cy="467.0" r="9" fill="#ff6b6b" />
+<text x="406" y="473.0" font-size="20" fill="#e0e0e0">hard</text>
+<rect x="650" y="434" width="276" height="66" rx="6" fill="#16213e" stroke="#333344" stroke-width="1.5" />
+<circle cx="676" cy="467.0" r="9" fill="#4ecdc4" />
+<text x="696" y="473.0" font-size="20" fill="#e0e0e0">watch</text>
+<rect x="940" y="434" width="276" height="66" rx="6" fill="#16213e" stroke="#333344" stroke-width="1.5" />
+<circle cx="966" cy="467.0" r="9" fill="#ffd43b" />
+<text x="986" y="473.0" font-size="20" fill="#e0e0e0">soft</text>
+<rect x="360" y="512" width="276" height="66" rx="6" fill="#16213e" stroke="#333344" stroke-width="1.5" />
+<circle cx="386" cy="545.0" r="9" fill="#ff6b6b" />
+<text x="406" y="551.0" font-size="20" fill="#e0e0e0">hard</text>
+<rect x="650" y="512" width="276" height="66" rx="6" fill="#16213e" stroke="#333344" stroke-width="1.5" />
+<circle cx="676" cy="545.0" r="9" fill="#ffd43b" />
+<text x="696" y="551.0" font-size="20" fill="#e0e0e0">soft</text>
+<rect x="940" y="512" width="276" height="66" rx="6" fill="#16213e" stroke="#333344" stroke-width="1.5" />
+<circle cx="966" cy="545.0" r="9" fill="#ff6b6b" />
+<text x="986" y="551.0" font-size="20" fill="#e0e0e0">hard</text>
+<rect x="360" y="600" width="276" height="40" rx="6" fill="#2a2a4a" stroke="#ff6b6b" stroke-width="2" />
+<text x="370" y="618" font-size="20" fill="#ffffff" font-weight="bold">Advances in Financial AI</text>
+<text x="370" y="636" font-size="20" fill="#cccccc">reliable financial agents</text>
+<rect x="650" y="600" width="276" height="40" rx="6" fill="#2a2a4a" stroke="#4ecdc4" stroke-width="2" />
+<text x="660" y="618" font-size="20" fill="#ffffff" font-weight="bold">ML4RS talks and panels</text>
+<text x="660" y="636" font-size="20" fill="#cccccc">flood mapping, remote sensing</text>
+<rect x="940" y="600" width="276" height="40" rx="6" fill="#2a2a4a" stroke="#9775fa" stroke-width="2" />
+<text x="950" y="618" font-size="20" fill="#ffffff" font-weight="bold">MLGenX panel</text>
+<text x="950" y="636" font-size="20" fill="#cccccc">AI Agents in Biology</text>
+</svg>

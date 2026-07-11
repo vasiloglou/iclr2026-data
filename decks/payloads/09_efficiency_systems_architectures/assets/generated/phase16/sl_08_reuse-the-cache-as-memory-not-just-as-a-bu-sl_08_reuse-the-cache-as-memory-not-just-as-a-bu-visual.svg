@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="1280" height="720" viewBox="0 0 1280 720">
+<defs>
+<marker markerWidth="10" markerHeight="10" viewBox="-1 -5 10 10" orient="auto" id="d0">
+<path d="M0,-4 L8,0 L0,4 Z" fill="#ffd43b" />
+</marker>
+</defs>
+<rect x="0" y="0" width="1280" height="720" fill="#1a1a2e" />
+<use xlink:href="#d0" />
+<text x="640" y="44" font-size="28" fill="#a8d8ea" text-anchor="middle" font-family="Helvetica" font-weight="bold">Reuse the cache as memory, not just as a buffer</text>
+<text x="640" y="84" font-size="22" fill="#4ecdc4" text-anchor="middle" font-family="Helvetica" font-weight="normal">reasoning trace -&gt; KV log store</text>
+<text x="640" y="114" font-size="22" fill="#4ecdc4" text-anchor="middle" font-family="Helvetica" font-weight="normal">retrieval -&gt; positional re-encoder</text>
+<text x="640" y="144" font-size="22" fill="#4ecdc4" text-anchor="middle" font-family="Helvetica" font-weight="normal">compact KV reuse -&gt; streaming SFT</text>
+<rect x="60" y="200" width="250" height="76" rx="12" ry="12" fill="#16213e" stroke="#e0e0e0" stroke-width="2" />
+<text x="185.0" y="234" font-size="24" fill="#ffffff" text-anchor="middle" font-family="Helvetica" font-weight="bold">reasoning trace</text>
+<text x="185.0" y="260" font-size="22" fill="#ffd43b" text-anchor="middle" font-family="Helvetica" font-weight="normal">-&gt; KV values</text>
+<rect x="370" y="200" width="230" height="76" rx="12" ry="12" fill="#2a2a4a" stroke="#e0e0e0" stroke-width="2" />
+<text x="485.0" y="245" font-size="26" fill="#ffffff" text-anchor="middle" font-family="Helvetica" font-weight="bold">KV log store</text>
+<rect x="660" y="180" width="250" height="60" rx="12" ry="12" fill="#333344" stroke="#e0e0e0" stroke-width="2" />
+<text x="785.0" y="218" font-size="24" fill="#ffffff" text-anchor="middle" font-family="Helvetica" font-weight="bold">retrieval module</text>
+<rect x="660" y="280" width="250" height="60" rx="12" ry="12" fill="#333344" stroke="#e0e0e0" stroke-width="2" />
+<text x="785.0" y="318" font-size="23" fill="#ffffff" text-anchor="middle" font-family="Helvetica" font-weight="bold">positional re-encoder</text>
+<rect x="960" y="180" width="260" height="60" rx="12" ry="12" fill="#9775fa" stroke="#e0e0e0" stroke-width="2" />
+<text x="1090.0" y="207" font-size="23" fill="#ffffff" text-anchor="middle" font-family="Helvetica" font-weight="bold">StreamingVLM</text>
+<text x="1090.0" y="230" font-size="21" fill="#ffffff" text-anchor="middle" font-family="Helvetica" font-weight="normal">compact KV reuse</text>
+<rect x="960" y="280" width="260" height="60" rx="12" ry="12" fill="#51cf66" stroke="#e0e0e0" stroke-width="2" />
+<text x="1090.0" y="318" font-size="22" fill="#1a1a2e" text-anchor="middle" font-family="Helvetica" font-weight="bold">streaming-aligned SFT</text>
+<rect x="960" y="400" width="260" height="60" rx="12" ry="12" fill="#ff6b6b" stroke="#e0e0e0" stroke-width="2" />
+<text x="1090.0" y="438" font-size="22" fill="#ffffff" text-anchor="middle" font-family="Helvetica" font-weight="bold">infinite video stream</text>
+<path d="M310,238 L367,238" stroke="#ffd43b" stroke-width="3" fill="none" marker-end="url(#d0)" />
+<path d="M600,230 L642,210" stroke="#ffd43b" stroke-width="3" fill="none" marker-end="url(#d0)" />
+<path d="M600,250 L642,310" stroke="#ffd43b" stroke-width="3" fill="none" marker-end="url(#d0)" />
+<path d="M910,210 L944,210" stroke="#ffd43b" stroke-width="3" fill="none" marker-end="url(#d0)" />
+<path d="M910,310 L944,310" stroke="#ffd43b" stroke-width="3" fill="none" marker-end="url(#d0)" />
+<path d="M1000,240 L1000,277" stroke="#4ecdc4" stroke-width="3" fill="none" marker-end="url(#d0)" />
+<path d="M1000,340 L1000,397" stroke="#4ecdc4" stroke-width="3" fill="none" marker-end="url(#d0)" />
+<rect x="60" y="470" width="470" height="120" rx="12" ry="12" fill="#16213e" stroke="#e0e0e0" stroke-width="2" />
+<text x="295" y="505" font-size="24" fill="#a8d8ea" text-anchor="middle" font-family="Helvetica" font-weight="bold">Log-Augmented Generation</text>
+<text x="295" y="535" font-size="21" fill="#cccccc" text-anchor="middle" font-family="Helvetica" font-weight="normal">reasoning traces stored as KV values</text>
+<text x="295" y="562" font-size="21" fill="#cccccc" text-anchor="middle" font-family="Helvetica" font-weight="normal">outperforms text-memory baselines</text>
+<rect x="560" y="470" width="660" height="120" rx="12" ry="12" fill="#16213e" stroke="#e0e0e0" stroke-width="2" />
+<text x="890" y="505" font-size="23" fill="#9775fa" text-anchor="middle" font-family="Helvetica" font-weight="bold">StreamingVLM: Infinite Video Streams</text>
+<text x="890" y="535" font-size="21" fill="#cccccc" text-anchor="middle" font-family="Helvetica" font-weight="normal">Ruyi Xu, Guangxuan Xiao, Yukang Chen et al.</text>
+<text x="890" y="562" font-size="21" fill="#ffd43b" text-anchor="middle" font-family="Helvetica" font-weight="normal">66.18% win vs GPT-4O mini, up to 8 FPS on one H100</text>
+</svg>

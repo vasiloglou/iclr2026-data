@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="1280" height="720" viewBox="0 0 1280 720">
+<defs>
+</defs>
+<rect x="0" y="0" width="1280" height="720" fill="#1a1a2e" />
+<text x="40" y="44" font-size="28" fill="#ffd43b" font-family="Helvetica" font-weight="bold">Grounding reasoning in tools: code execution under RL</text>
+<text x="40" y="80" font-size="22" fill="#4ecdc4" font-family="Helvetica">reasoning -&gt; code execution</text>
+<text x="40" y="110" font-size="22" fill="#4ecdc4" font-family="Helvetica">execution result -&gt; reasoning</text>
+<text x="40" y="140" font-size="22" fill="#4ecdc4" font-family="Helvetica">interpreter feedback -&gt; RL update</text>
+<rect x="60" y="200" width="240" height="90" rx="12" fill="#16213e" stroke="#a8d8ea" stroke-width="2" />
+<text x="180.0" y="225.5" font-size="26" fill="#ffffff" font-family="Helvetica" font-weight="bold" text-anchor="middle" dominant-baseline="central">NL reasoning</text>
+<text x="180.0" y="264.5" font-size="26" fill="#ffffff" font-family="Helvetica" font-weight="bold" text-anchor="middle" dominant-baseline="central">step</text>
+<rect x="420" y="200" width="240" height="90" rx="12" fill="#2a2a4a" stroke="#a8d8ea" stroke-width="2" />
+<text x="540.0" y="225.5" font-size="26" fill="#ffffff" font-family="Helvetica" font-weight="bold" text-anchor="middle" dominant-baseline="central">code</text>
+<text x="540.0" y="264.5" font-size="26" fill="#ffffff" font-family="Helvetica" font-weight="bold" text-anchor="middle" dominant-baseline="central">generation</text>
+<rect x="780" y="200" width="280" height="90" rx="12" fill="#16213e" stroke="#a8d8ea" stroke-width="2" />
+<text x="920.0" y="225.5" font-size="26" fill="#ffffff" font-family="Helvetica" font-weight="bold" text-anchor="middle" dominant-baseline="central">real-time</text>
+<text x="920.0" y="264.5" font-size="26" fill="#ffffff" font-family="Helvetica" font-weight="bold" text-anchor="middle" dominant-baseline="central">interpreter</text>
+<rect x="780" y="380" width="280" height="90" rx="12" fill="#2a2a4a" stroke="#a8d8ea" stroke-width="2" />
+<text x="920.0" y="425.0" font-size="26" fill="#ffd43b" font-family="Helvetica" font-weight="bold" text-anchor="middle" dominant-baseline="central">execution result</text>
+<rect x="420" y="380" width="240" height="90" rx="12" fill="#16213e" stroke="#a8d8ea" stroke-width="2" />
+<text x="540.0" y="405.5" font-size="26" fill="#51cf66" font-family="Helvetica" font-weight="bold" text-anchor="middle" dominant-baseline="central">RL policy</text>
+<text x="540.0" y="444.5" font-size="26" fill="#51cf66" font-family="Helvetica" font-weight="bold" text-anchor="middle" dominant-baseline="central">update</text>
+<rect x="60" y="380" width="240" height="90" rx="12" fill="#2a2a4a" stroke="#a8d8ea" stroke-width="2" />
+<text x="180.0" y="405.5" font-size="26" fill="#ff6b6b" font-family="Helvetica" font-weight="bold" text-anchor="middle" dominant-baseline="central">AIME</text>
+<text x="180.0" y="444.5" font-size="26" fill="#ff6b6b" font-family="Helvetica" font-weight="bold" text-anchor="middle" dominant-baseline="central">benchmark</text>
+<path d="M300,245 L420,245" stroke="#a8d8ea" stroke-width="3" fill="none" />
+<path d="M420,245 L411.71045105397405,248.50476508077784 L411.71045105397405,241.49523491922216 Z" fill="#a8d8ea" />
+<path d="M660,245 L780,245" stroke="#a8d8ea" stroke-width="3" fill="none" />
+<path d="M780,245 L771.710451053974,248.50476508077784 L771.710451053974,241.49523491922216 Z" fill="#a8d8ea" />
+<path d="M920,290 L920,380" stroke="#ff6b6b" stroke-width="3" fill="none" />
+<path d="M920,380 L916.4952349192222,371.71045105397405 L923.5047650807778,371.71045105397405 Z" fill="#ff6b6b" />
+<path d="M780,425 L660,425" stroke="#9775fa" stroke-width="3" fill="none" />
+<path d="M660,425 L668.289548946026,421.4952349192221 L668.289548946026,428.5047650807779 Z" fill="#9775fa" />
+<path d="M540,380 L540,290" stroke="#9775fa" stroke-width="3" fill="none" />
+<path d="M540,290 L543.5047650807778,298.28954894602595 L536.4952349192222,298.28954894602595 Z" fill="#9775fa" />
+<path d="M420,425 L300,425" stroke="#51cf66" stroke-width="3" fill="none" />
+<path d="M300,425 L308.28954894602595,421.4952349192221 L308.28954894602595,428.5047650807779 Z" fill="#51cf66" />
+<path d="M780,415 L180,415" stroke="#51cf66" stroke-width="2" fill="none" stroke-dasharray="6,5" />
+<path d="M180,415 L180,290" stroke="#51cf66" stroke-width="2" fill="none" stroke-dasharray="6,5" />
+<path d="M180,290 L183.50476508077784,298.28954894602595 L176.49523491922216,298.28954894602595 Z" fill="#51cf66" />
+<text x="60" y="540" font-size="22" fill="#ff6b6b" font-family="Helvetica" font-weight="bold">67% AIME in 400 RL steps</text>
+<text x="60" y="572" font-size="22" fill="#ffd43b" font-family="Helvetica" font-weight="bold">72.5% in extended settings</text>
+<rect x="700" y="510" width="540" height="110" rx="12" fill="#333344" stroke="#a8d8ea" stroke-width="2" />
+<text x="970.0" y="548.5" font-size="22" fill="#a8d8ea" font-family="Helvetica" font-weight="bold" text-anchor="middle" dominant-baseline="central">ReTool: RL for Strategic Tool Use</text>
+<text x="970.0" y="581.5" font-size="22" fill="#a8d8ea" font-family="Helvetica" font-weight="bold" text-anchor="middle" dominant-baseline="central">in LLMs</text>
+<text x="970" y="605" font-size="20" fill="#e0e0e0" font-family="Helvetica" text-anchor="middle" dominant-baseline="central">Jiazhan Feng, Shijue Huang, Xingwei Qu et al.</text>
+</svg>

@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="1280" height="720" viewBox="0 0 1280 720">
+<defs>
+</defs>
+<rect x="0" y="0" width="1280" height="720" fill="#1a1a2e" />
+<text x="640" y="44" font-size="30" fill="#ffd43b" text-anchor="middle" font-family="Helvetica" font-weight="bold">Diffusion and parallel substrates for reasoning</text>
+<text x="640" y="84" font-size="23" fill="#a8d8ea" text-anchor="middle" font-family="Helvetica" font-weight="normal">diffusion LM -&gt; RL/inference adaptation</text>
+<text x="640" y="114" font-size="23" fill="#a8d8ea" text-anchor="middle" font-family="Helvetica" font-weight="normal">SFT scaffold -&gt; RL parallel thinking</text>
+<text x="640" y="144" font-size="23" fill="#a8d8ea" text-anchor="middle" font-family="Helvetica" font-weight="normal">parallel thinking -&gt; math accuracy gain</text>
+<rect x="60" y="200" width="300" height="90" rx="12" ry="12" fill="#16213e" stroke="#4ecdc4" stroke-width="3" />
+<text x="210" y="240" font-size="27" fill="#ffffff" text-anchor="middle" font-family="Helvetica" font-weight="bold">diffusion LM</text>
+<text x="210" y="270" font-size="20" fill="#cccccc" text-anchor="middle" font-family="Helvetica" font-weight="normal">ESPO  Yinjie Wang et al.</text>
+<rect x="60" y="360" width="300" height="110" rx="12" ry="12" fill="#2a2a4a" stroke="#4ecdc4" stroke-width="3" />
+<text x="210" y="398" font-size="22" fill="#a8d8ea" text-anchor="middle" font-family="Helvetica" font-weight="normal">ESPO/SPG/GDPO/wd1/</text>
+<text x="210" y="426" font-size="22" fill="#a8d8ea" text-anchor="middle" font-family="Helvetica" font-weight="normal">TraceRL/HEX</text>
+<text x="210" y="454" font-size="20" fill="#cccccc" text-anchor="middle" font-family="Helvetica" font-weight="normal">RL + inference methods</text>
+<rect x="60" y="530" width="300" height="80" rx="12" ry="12" fill="#2a2a4a" stroke="#9775fa" stroke-width="3" />
+<text x="210" y="562" font-size="23" fill="#ffffff" text-anchor="middle" font-family="Helvetica" font-weight="normal">temporal consistency</text>
+<text x="210" y="590" font-size="23" fill="#ffffff" text-anchor="middle" font-family="Helvetica" font-weight="normal">voting</text>
+<path d="M210,290 L210,358" stroke="#4ecdc4" stroke-width="3" />
+<path d="M210,358 L206.1058165769135,348.78939005997114" stroke="#4ecdc4" stroke-width="3" />
+<path d="M210,358 L213.8941834230865,348.78939005997114" stroke="#4ecdc4" stroke-width="3" />
+<path d="M210,470 L210,528" stroke="#9775fa" stroke-width="3" />
+<path d="M210,528 L206.1058165769135,518.7893900599712" stroke="#9775fa" stroke-width="3" />
+<path d="M210,528 L213.8941834230865,518.7893900599712" stroke="#9775fa" stroke-width="3" />
+<rect x="560" y="200" width="300" height="110" rx="12" ry="12" fill="#16213e" stroke="#ff6b6b" stroke-width="3" />
+<text x="710" y="238" font-size="27" fill="#ffffff" text-anchor="middle" font-family="Helvetica" font-weight="bold">Parallel-R1</text>
+<text x="710" y="266" font-size="20" fill="#cccccc" text-anchor="middle" font-family="Helvetica" font-weight="normal">Towards Parallel Thinking</text>
+<text x="710" y="292" font-size="20" fill="#cccccc" text-anchor="middle" font-family="Helvetica" font-weight="normal">Tong Zheng et al.</text>
+<rect x="560" y="360" width="280" height="70" rx="12" ry="12" fill="#2a2a4a" stroke="#ffd43b" stroke-width="3" />
+<text x="700" y="402" font-size="23" fill="#ffd43b" text-anchor="middle" font-family="Helvetica" font-weight="normal">Parallel-R1 SFT stage</text>
+<rect x="900" y="360" width="280" height="70" rx="12" ry="12" fill="#2a2a4a" stroke="#51cf66" stroke-width="3" />
+<text x="1040" y="402" font-size="23" fill="#51cf66" text-anchor="middle" font-family="Helvetica" font-weight="normal">Parallel-R1 RL stage</text>
+<rect x="560" y="480" width="280" height="70" rx="12" ry="12" fill="#2a2a4a" stroke="#9775fa" stroke-width="3" />
+<text x="700" y="522" font-size="23" fill="#ffffff" text-anchor="middle" font-family="Helvetica" font-weight="normal">parallel branches</text>
+<rect x="900" y="480" width="280" height="70" rx="12" ry="12" fill="#333344" stroke="#cccccc" stroke-width="3" />
+<text x="1040" y="522" font-size="21" fill="#cccccc" text-anchor="middle" font-family="Helvetica" font-weight="normal">sequential RL baseline</text>
+<rect x="700" y="590" width="340" height="55" rx="12" ry="12" fill="#16213e" stroke="#51cf66" stroke-width="3" />
+<text x="870" y="626" font-size="24" fill="#51cf66" text-anchor="middle" font-family="Helvetica" font-weight="bold">+42.9% math accuracy gain</text>
+<path d="M710,310 L705,358" stroke="#ff6b6b" stroke-width="3" />
+<path d="M705,358 L702.0810487093285,348.43549670068086" stroke="#ff6b6b" stroke-width="3" />
+<path d="M705,358 L709.8275017497267,349.242418892389" stroke="#ff6b6b" stroke-width="3" />
+<path d="M840,395 L898,395" stroke="#ffd43b" stroke-width="3" />
+<path d="M898,395 L888.7893900599712,398.89418342308653" stroke="#ffd43b" stroke-width="3" />
+<path d="M898,395 L888.7893900599712,391.10581657691347" stroke="#ffd43b" stroke-width="3" />
+<path d="M700,430 L700,478" stroke="#9775fa" stroke-width="3" />
+<path d="M700,478 L696.1058165769135,468.78939005997114" stroke="#9775fa" stroke-width="3" />
+<path d="M700,478 L703.8941834230865,468.78939005997114" stroke="#9775fa" stroke-width="3" />
+<path d="M1040,430 L1040,478" stroke="#51cf66" stroke-width="3" />
+<path d="M1040,478 L1036.1058165769134,468.78939005997114" stroke="#51cf66" stroke-width="3" />
+<path d="M1040,478 L1043.8941834230866,468.78939005997114" stroke="#51cf66" stroke-width="3" />
+<path d="M840,515 L900,515" stroke="#cccccc" stroke-width="3" />
+<path d="M900,515 L890.7893900599712,518.8941834230865" stroke="#cccccc" stroke-width="3" />
+<path d="M900,515 L890.7893900599712,511.10581657691347" stroke="#cccccc" stroke-width="3" />
+<path d="M700,550 L760,588" stroke="#51cf66" stroke-width="3" />
+<path d="M760,588 L750.1351100801382,586.3617244221409" stroke="#51cf66" stroke-width="3" />
+<path d="M760,588 L754.3022919702103,579.7819635430798" stroke="#51cf66" stroke-width="3" />
+<path d="M1040,550 L990,588" stroke="#51cf66" stroke-width="3" />
+<path d="M990,588 L994.9768341890492,579.326412423068" stroke="#51cf66" stroke-width="3" />
+<path d="M990,588 L999.6894446490817,585.5272156599526" stroke="#51cf66" stroke-width="3" />
+</svg>

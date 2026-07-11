@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="1280" height="720" viewBox="0 0 1280 720">
+<defs>
+<marker markerWidth="90.0" markerHeight="9.0" viewBox="-1 -0.5 10 1.0" orient="auto" id="d0">
+<path d="M-1,-0.5 L-1,0.5 L1,0 Z" fill="#4ecdc4" />
+</marker>
+</defs>
+<rect x="0" y="0" width="1280" height="720" fill="#1a1a2e" />
+<text x="60" y="52" font-size="30" fill="#ffffff" font-family="sans-serif">Parabolic diffusion vs damped-wave hyperbolic flow</text>
+<text x="60" y="92" font-size="22" fill="#ffd43b" font-family="sans-serif">Hyperbolic PDE -&gt; finite-speed transport</text>
+<text x="60" y="122" font-size="22" fill="#ffd43b" font-family="sans-serif">Finite-speed transport -&gt; fewer function evaluations</text>
+<text x="60" y="152" font-size="22" fill="#ffd43b" font-family="sans-serif">High-dim regime -&gt; unresolved theory</text>
+<use xlink:href="#d0" />
+<rect x="40" y="220" width="360" height="150" rx="12" fill="#16213e" stroke="#cccccc" stroke-width="2" />
+<text x="56" y="258" font-size="26" fill="#ffffff" font-family="sans-serif">Parabolic diffusion</text>
+<text x="56" y="292" font-size="22" fill="#e0e0e0" font-family="sans-serif">Infinite-speed propagation</text>
+<text x="56" y="322" font-size="22" fill="#e0e0e0" font-family="sans-serif">Standard diffusion baseline</text>
+<rect x="460" y="220" width="360" height="150" rx="12" fill="#2a2a4a" stroke="#cccccc" stroke-width="2" />
+<text x="476" y="258" font-size="26" fill="#ffffff" font-family="sans-serif">Damped-wave hyperbolic flow</text>
+<text x="476" y="292" font-size="22" fill="#e0e0e0" font-family="sans-serif">Finite-speed propagation</text>
+<text x="476" y="322" font-size="22" fill="#e0e0e0" font-family="sans-serif">Hyperbolic PDE transport</text>
+<rect x="880" y="150" width="360" height="130" rx="12" fill="#16213e" stroke="#cccccc" stroke-width="2" />
+<text x="896" y="188" font-size="26" fill="#ffffff" font-family="sans-serif">Few-step sampling</text>
+<text x="896" y="222" font-size="22" fill="#e0e0e0" font-family="sans-serif">Fewer function evaluations</text>
+<text x="896" y="252" font-size="22" fill="#e0e0e0" font-family="sans-serif">Competitive image samples</text>
+<rect x="880" y="360" width="360" height="130" rx="12" fill="#333344" stroke="#cccccc" stroke-width="2" />
+<text x="896" y="398" font-size="26" fill="#ffffff" font-family="sans-serif">High-dim open question</text>
+<text x="896" y="432" font-size="22" fill="#e0e0e0" font-family="sans-serif">Unresolved theory</text>
+<text x="896" y="462" font-size="22" fill="#e0e0e0" font-family="sans-serif">True stochastic processes</text>
+<path d="M400,295 L460,295" stroke="#ff6b6b" stroke-width="3" marker-end="url(#d0)" />
+<text x="405" y="285" font-size="20" fill="#ff6b6b" font-family="sans-serif">contrast</text>
+<path d="M820,270 L880,215" stroke="#4ecdc4" stroke-width="3" marker-end="url(#d0)" />
+<path d="M820,320 L880,410" stroke="#9775fa" stroke-width="3" marker-end="url(#d0)" />
+<rect x="40" y="500" width="780" height="130" rx="10" fill="#2a2a4a" stroke="#a8d8ea" stroke-width="2" />
+<text x="60" y="535" font-size="24" fill="#a8d8ea" font-family="sans-serif">Any-step Generation via N-th Order</text>
+<text x="60" y="565" font-size="24" fill="#a8d8ea" font-family="sans-serif">Recursive Consistent Velocity Field</text>
+<text x="60" y="598" font-size="20" fill="#e0e0e0" font-family="sans-serif">Kornilov, Li, Mavrin, Leonov,</text>
+<text x="60" y="624" font-size="20" fill="#e0e0e0" font-family="sans-serif">Gushchin, Burnaev, Koshelev, Korotin</text>
+<rect x="880" y="500" width="360" height="130" rx="10" fill="#16213e" stroke="#51cf66" stroke-width="2" />
+<text x="900" y="535" font-size="22" fill="#51cf66" font-family="sans-serif">Damped wave equation</text>
+<text x="900" y="562" font-size="22" fill="#51cf66" font-family="sans-serif">generative modeling</text>
+<text x="900" y="598" font-size="20" fill="#e0e0e0" font-family="sans-serif">Finite-speed alternative</text>
+<text x="900" y="624" font-size="20" fill="#e0e0e0" font-family="sans-serif">to standard diffusion</text>
+</svg>

@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="1280" height="720" viewBox="0 0 1280 720">
+<defs>
+</defs>
+<rect x="0" y="0" width="1280" height="720" fill="#16213e" />
+<text x="40" y="48" font-size="24" fill="#ffffff" font-family="sans-serif">Trustworthy agent deployment requires layered controls</text>
+<text x="40" y="78" font-size="18" fill="#a8d8ea" font-family="sans-serif">Evidence map integrates system safety, attacks, defenses, and audits</text>
+<rect x="40" y="100" width="360" height="44" rx="8" fill="#2a2a4a" stroke="#9775fa" stroke-width="2" />
+<text x="58" y="128" font-size="18" fill="#9775fa" font-family="sans-serif">evidence base</text>
+<path d="M400,122 L445,122" stroke="#ffd43b" stroke-width="3" />
+<path d="M445,122 L436,116 L436,128 Z" fill="#ffd43b" />
+<rect x="445" y="100" width="360" height="44" rx="8" fill="#2a2a4a" stroke="#4ecdc4" stroke-width="2" />
+<text x="463" y="128" font-size="18" fill="#4ecdc4" font-family="sans-serif">mechanism</text>
+<path d="M805,122 L850,122" stroke="#ffd43b" stroke-width="3" />
+<path d="M850,122 L841,116 L841,128 Z" fill="#ffd43b" />
+<rect x="850" y="100" width="360" height="44" rx="8" fill="#2a2a4a" stroke="#ff6b6b" stroke-width="2" />
+<text x="868" y="128" font-size="18" fill="#ff6b6b" font-family="sans-serif">implication</text>
+<text x="640" y="160" font-size="18" fill="#ffd43b" font-family="sans-serif" text-anchor="middle">evidence guides controls</text>
+<path d="M400,440 L400.0,265.0" stroke="#333344" stroke-width="2" />
+<circle cx="400.0" cy="265.0" r="42" fill="#2a2a4a" stroke="#51cf66" stroke-width="3" />
+<text x="400.0" y="270.0" font-size="18" fill="#51cf66" font-family="sans-serif" text-anchor="middle" dominant-baseline="central">AlphaSteer</text>
+<path d="M400,440 L536.8205094319052,330.88928467472164" stroke="#333344" stroke-width="2" />
+<circle cx="536.8205094319052" cy="330.88928467472164" r="42" fill="#2a2a4a" stroke="#51cf66" stroke-width="3" />
+<text x="536.8205094319052" y="335.88928467472164" font-size="18" fill="#51cf66" font-family="sans-serif" text-anchor="middle" dominant-baseline="central">Any-Depth</text>
+<path d="M400,440 L570.6123846318192,478.941163442355" stroke="#333344" stroke-width="2" />
+<circle cx="570.6123846318192" cy="478.941163442355" r="42" fill="#2a2a4a" stroke="#51cf66" stroke-width="3" />
+<text x="570.6123846318192" y="483.941163442355" font-size="18" fill="#51cf66" font-family="sans-serif" text-anchor="middle" dominant-baseline="central">GraphShield</text>
+<path d="M400,440 L475.92965434557266,597.6695518829233" stroke="#333344" stroke-width="2" />
+<circle cx="475.92965434557266" cy="597.6695518829233" r="42" fill="#2a2a4a" stroke="#4ecdc4" stroke-width="3" />
+<text x="475.92965434557266" y="602.6695518829233" font-size="18" fill="#4ecdc4" font-family="sans-serif" text-anchor="middle" dominant-baseline="central">OpenAgent</text>
+<path d="M400,440 L324.07034565442734,597.6695518829233" stroke="#333344" stroke-width="2" />
+<circle cx="324.07034565442734" cy="597.6695518829233" r="42" fill="#2a2a4a" stroke="#ffd43b" stroke-width="3" />
+<text x="324.07034565442734" y="602.6695518829233" font-size="18" fill="#ffd43b" font-family="sans-serif" text-anchor="middle" dominant-baseline="central">SoSBench</text>
+<path d="M400,440 L229.38761536818086,478.94116344235505" stroke="#333344" stroke-width="2" />
+<circle cx="229.38761536818086" cy="478.94116344235505" r="42" fill="#2a2a4a" stroke="#ff6b6b" stroke-width="3" />
+<text x="229.38761536818086" y="483.94116344235505" font-size="18" fill="#ff6b6b" font-family="sans-serif" text-anchor="middle" dominant-baseline="central">UltraBreak</text>
+<path d="M400,440 L263.17949056809476,330.8892846747217" stroke="#333344" stroke-width="2" />
+<circle cx="263.17949056809476" cy="330.8892846747217" r="42" fill="#2a2a4a" stroke="#9775fa" stroke-width="3" />
+<text x="263.17949056809476" y="335.8892846747217" font-size="18" fill="#9775fa" font-family="sans-serif" text-anchor="middle" dominant-baseline="central">Dishonesty</text>
+<circle cx="400" cy="440" r="72" fill="#1a1a2e" stroke="#a8d8ea" stroke-width="3" />
+<text x="400" y="432" font-size="20" fill="#ffffff" font-family="sans-serif" font-weight="bold" text-anchor="middle"><tspan x="400" dy="0.0em">Layered</tspan><tspan x="400" dy="1em">controls</tspan></text>
+<rect x="720" y="170" width="520" height="470" rx="10" fill="#1a1a2e" stroke="#333344" stroke-width="2" />
+<text x="740" y="200" font-size="19" fill="#ffd43b" font-family="sans-serif">Evidence cluster contributors</text>
+<text x="740" y="234" font-size="18" fill="#a8d8ea" font-family="sans-serif">People</text>
+<circle cx="750" cy="257" r="5" fill="#9775fa" />
+<text x="766" y="262" font-size="18" fill="#e0e0e0" font-family="sans-serif">Aditya Bharat Soni</text>
+<circle cx="750" cy="285" r="5" fill="#9775fa" />
+<text x="766" y="290" font-size="18" fill="#e0e0e0" font-family="sans-serif">An Zhang</text>
+<text x="740" y="330" font-size="18" fill="#a8d8ea" font-family="sans-serif">Defenses evaluated</text>
+<rect x="746" y="344" width="10" height="10" fill="#51cf66" />
+<text x="766" y="358" font-size="18" fill="#e0e0e0" font-family="sans-serif">AlphaSteer</text>
+<rect x="746" y="372" width="10" height="10" fill="#51cf66" />
+<text x="766" y="386" font-size="18" fill="#e0e0e0" font-family="sans-serif">Any-Depth Alignment</text>
+<text x="740" y="426" font-size="18" fill="#a8d8ea" font-family="sans-serif">Experimental dataset</text>
+<text x="766" y="452" font-size="18" fill="#cccccc" font-family="sans-serif">LLaMA/Vicuna evals Vicuna-7B-v1.5</text>
+<text x="766" y="478" font-size="18" fill="#cccccc" font-family="sans-serif">jailbreak detection experiments</text>
+<text x="740" y="522" font-size="18" fill="#a8d8ea" font-family="sans-serif">Proof object</text>
+<text x="766" y="548" font-size="18" fill="#4ecdc4" font-family="sans-serif">Seven-cluster evidence map</text>
+<text x="766" y="574" font-size="18" fill="#4ecdc4" font-family="sans-serif">integrating system safety,</text>
+<text x="766" y="600" font-size="18" fill="#4ecdc4" font-family="sans-serif">attack evidence and audit gaps</text>
+</svg>

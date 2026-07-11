@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="1280" height="720" viewBox="0 0 1280 720">
+<defs>
+</defs>
+<rect x="0" y="0" width="1280" height="720" fill="#1a1a2e" />
+<text x="40" y="42" font-size="26" fill="#ffffff" font-family="sans-serif" font-weight="bold">Executable verification catches what answer matching misses</text>
+<text x="40" y="68" font-size="18" fill="#cccccc" font-family="sans-serif" font-style="italic">Adapted from Xu Xu et al., Local Success Does Not Compose: Benchmarking Large Langua... (ICLR 2026, CC BY 4.0)</text>
+<rect x="40" y="110" width="360" height="420" fill="#16213e" rx="8" />
+<text x="54" y="140" font-size="22" fill="#ffffff" font-family="sans-serif" font-weight="bold">(a) Benchmark Performance</text>
+<text x="58" y="218" font-size="20" fill="#a8d8ea" font-family="sans-serif" font-weight="bold">Bench</text>
+<rect x="170" y="216" width="210.0" height="26" fill="#a8d8ea" rx="3" />
+<text x="178" y="235" font-size="18" fill="#1a1a2e" font-family="sans-serif" font-weight="bold">100.0</text>
+<rect x="170" y="186" width="142.38" height="26" fill="#ff6b6b" rx="3" />
+<text x="178" y="205" font-size="18" fill="#1a1a2e" font-family="sans-serif" font-weight="bold">67.8</text>
+<text x="58" y="318" font-size="20" fill="#a8d8ea" font-family="sans-serif" font-weight="bold">DFY</text>
+<rect x="170" y="316" width="207.69" height="26" fill="#a8d8ea" rx="3" />
+<text x="178" y="335" font-size="18" fill="#1a1a2e" font-family="sans-serif" font-weight="bold">98.9</text>
+<rect x="170" y="286" width="122.64" height="26" fill="#ff6b6b" rx="3" />
+<text x="178" y="305" font-size="18" fill="#1a1a2e" font-family="sans-serif" font-weight="bold">58.4</text>
+<text x="58" y="418" font-size="20" fill="#a8d8ea" font-family="sans-serif" font-weight="bold">COMP</text>
+<rect x="170" y="416" width="201.6" height="26" fill="#a8d8ea" rx="3" />
+<text x="178" y="435" font-size="18" fill="#1a1a2e" font-family="sans-serif" font-weight="bold">96.0</text>
+<rect x="170" y="386" width="20.369999999999997" height="26" fill="#ff6b6b" rx="3" />
+<text x="178" y="405" font-size="18" fill="#1a1a2e" font-family="sans-serif" font-weight="bold">9.7</text>
+<path d="M170,470 L380,470" stroke="#333344" stroke-width="2" />
+<text x="245.0" y="522" font-size="18" fill="#cccccc" font-family="sans-serif">Rate (%)</text>
+<rect x="170" y="148" width="16" height="16" fill="#ff6b6b" />
+<text x="192" y="161" font-size="18" fill="#e0e0e0" font-family="sans-serif">Syntax (%)</text>
+<rect x="420" y="110" width="410" height="380" fill="#16213e" rx="8" />
+<text x="434" y="140" font-size="22" fill="#ffffff" font-family="sans-serif" font-weight="bold">(b) Syntax Correctness</text>
+<path d="M480,430 L810,430" stroke="#333344" stroke-width="2" />
+<path d="M480,430 L480,160" stroke="#333344" stroke-width="2" />
+<text x="472.0" y="454" font-size="18" fill="#cccccc" font-family="sans-serif">@1</text>
+<text x="582.0" y="454" font-size="18" fill="#cccccc" font-family="sans-serif">@2</text>
+<text x="692.0" y="454" font-size="18" fill="#cccccc" font-family="sans-serif">@4</text>
+<text x="802.0" y="454" font-size="18" fill="#cccccc" font-family="sans-serif">@8</text>
+<text x="623.0" y="482" font-size="18" fill="#cccccc" font-family="sans-serif">Shots</text>
+<text x="426" y="164" font-size="18" fill="#cccccc" font-family="sans-serif">Syntax Correct Rate (%)</text>
+<path d="M480.0,206.28571428571428 L590.0,175.42857142857147" stroke="#a8d8ea" stroke-width="3" />
+<path d="M590.0,175.42857142857147 L700.0,167.71428571428572" stroke="#a8d8ea" stroke-width="3" />
+<path d="M700.0,167.71428571428572 L810.0,163.85714285714283" stroke="#a8d8ea" stroke-width="3" />
+<circle cx="480.0" cy="206.28571428571428" r="4" fill="#a8d8ea" />
+<circle cx="590.0" cy="175.42857142857147" r="4" fill="#a8d8ea" />
+<circle cx="700.0" cy="167.71428571428572" r="4" fill="#a8d8ea" />
+<circle cx="810.0" cy="163.85714285714283" r="4" fill="#a8d8ea" />
+<path d="M480.0,275.7142857142857 L590.0,252.5714285714286" stroke="#ffd43b" stroke-width="3" />
+<path d="M590.0,252.5714285714286 L700.0,229.42857142857142" stroke="#ffd43b" stroke-width="3" />
+<path d="M700.0,229.42857142857142 L810.0,167.71428571428572" stroke="#ffd43b" stroke-width="3" />
+<circle cx="480.0" cy="275.7142857142857" r="4" fill="#ffd43b" />
+<circle cx="590.0" cy="252.5714285714286" r="4" fill="#ffd43b" />
+<circle cx="700.0" cy="229.42857142857142" r="4" fill="#ffd43b" />
+<circle cx="810.0" cy="167.71428571428572" r="4" fill="#ffd43b" />
+<path d="M480.0,268.0 L590.0,244.85714285714286" stroke="#51cf66" stroke-width="3" />
+<path d="M590.0,244.85714285714286 L700.0,190.85714285714286" stroke="#51cf66" stroke-width="3" />
+<path d="M700.0,190.85714285714286 L810.0,167.71428571428572" stroke="#51cf66" stroke-width="3" />
+<circle cx="480.0" cy="268.0" r="4" fill="#51cf66" />
+<circle cx="590.0" cy="244.85714285714286" r="4" fill="#51cf66" />
+<circle cx="700.0" cy="190.85714285714286" r="4" fill="#51cf66" />
+<circle cx="810.0" cy="167.71428571428572" r="4" fill="#51cf66" />
+<path d="M480.0,399.14285714285717 L590.0,314.2857142857143" stroke="#ff6b6b" stroke-width="3" />
+<path d="M590.0,314.2857142857143 L700.0,237.14285714285714" stroke="#ff6b6b" stroke-width="3" />
+<path d="M700.0,237.14285714285714 L810.0,175.42857142857147" stroke="#ff6b6b" stroke-width="3" />
+<circle cx="480.0" cy="399.14285714285717" r="4" fill="#ff6b6b" />
+<circle cx="590.0" cy="314.2857142857143" r="4" fill="#ff6b6b" />
+<circle cx="700.0" cy="237.14285714285714" r="4" fill="#ff6b6b" />
+<circle cx="810.0" cy="175.42857142857147" r="4" fill="#ff6b6b" />
+<path d="M480.0,391.42857142857144 L590.0,306.57142857142856" stroke="#9775fa" stroke-width="3" />
+<path d="M590.0,306.57142857142856 L700.0,244.85714285714286" stroke="#9775fa" stroke-width="3" />
+<path d="M700.0,244.85714285714286 L810.0,190.85714285714286" stroke="#9775fa" stroke-width="3" />
+<circle cx="480.0" cy="391.42857142857144" r="4" fill="#9775fa" />
+<circle cx="590.0" cy="306.57142857142856" r="4" fill="#9775fa" />
+<circle cx="700.0" cy="244.85714285714286" r="4" fill="#9775fa" />
+<circle cx="810.0" cy="190.85714285714286" r="4" fill="#9775fa" />
+<rect x="850" y="110" width="390" height="380" fill="#16213e" rx="8" />
+<text x="864" y="140" font-size="22" fill="#ffffff" font-family="sans-serif" font-weight="bold">(c) Verification Rate</text>
+<path d="M910,430 L1220,430" stroke="#333344" stroke-width="2" />
+<path d="M910,430 L910,160" stroke="#333344" stroke-width="2" />
+<text x="902.0" y="454" font-size="18" fill="#cccccc" font-family="sans-serif">@1</text>
+<text x="1005.3333333333334" y="454" font-size="18" fill="#cccccc" font-family="sans-serif">@2</text>
+<text x="1108.6666666666667" y="454" font-size="18" fill="#cccccc" font-family="sans-serif">@4</text>
+<text x="1212.0" y="454" font-size="18" fill="#cccccc" font-family="sans-serif">@8</text>
+<text x="1043.0" y="482" font-size="18" fill="#cccccc" font-family="sans-serif">Shots</text>
+<text x="856" y="164" font-size="18" fill="#cccccc" font-family="sans-serif">Verified Rate (%)</text>
+<path d="M910.0,423.8636363636364 L1013.3333333333334,417.72727272727275" stroke="#a8d8ea" stroke-width="3" />
+<path d="M1013.3333333333334,417.72727272727275 L1116.6666666666667,368.6363636363636" stroke="#a8d8ea" stroke-width="3" />
+<path d="M1116.6666666666667,368.6363636363636 L1220.0,350.22727272727275" stroke="#a8d8ea" stroke-width="3" />
+<circle cx="910.0" cy="423.8636363636364" r="4" fill="#a8d8ea" />
+<circle cx="1013.3333333333334" cy="417.72727272727275" r="4" fill="#a8d8ea" />
+<circle cx="1116.6666666666667" cy="368.6363636363636" r="4" fill="#a8d8ea" />
+<circle cx="1220.0" cy="350.22727272727275" r="4" fill="#a8d8ea" />
+<path d="M910.0,423.8636363636364 L1013.3333333333334,411.5909090909091" stroke="#ffd43b" stroke-width="3" />
+<path d="M1013.3333333333334,411.5909090909091 L1116.6666666666667,350.22727272727275" stroke="#ffd43b" stroke-width="3" />
+<path d="M1116.6666666666667,350.22727272727275 L1220.0,184.54545454545456" stroke="#ffd43b" stroke-width="3" />
+<circle cx="910.0" cy="423.8636363636364" r="4" fill="#ffd43b" />
+<circle cx="1013.3333333333334" cy="411.5909090909091" r="4" fill="#ffd43b" />
+<circle cx="1116.6666666666667" cy="350.22727272727275" r="4" fill="#ffd43b" />
+<circle cx="1220.0" cy="184.54545454545456" r="4" fill="#ffd43b" />
+<path d="M910.0,387.04545454545456 L1013.3333333333334,387.04545454545456" stroke="#51cf66" stroke-width="3" />
+<path d="M1013.3333333333334,387.04545454545456 L1116.6666666666667,350.22727272727275" stroke="#51cf66" stroke-width="3" />
+<path d="M1116.6666666666667,350.22727272727275 L1220.0,350.22727272727275" stroke="#51cf66" stroke-width="3" />
+<circle cx="910.0" cy="387.04545454545456" r="4" fill="#51cf66" />
+<circle cx="1013.3333333333334" cy="387.04545454545456" r="4" fill="#51cf66" />
+<circle cx="1116.6666666666667" cy="350.22727272727275" r="4" fill="#51cf66" />
+<circle cx="1220.0" cy="350.22727272727275" r="4" fill="#51cf66" />
+<path d="M910.0,417.72727272727275 L1013.3333333333334,405.45454545454544" stroke="#ff6b6b" stroke-width="3" />
+<path d="M1013.3333333333334,405.45454545454544 L1116.6666666666667,393.1818181818182" stroke="#ff6b6b" stroke-width="3" />
+<path d="M1116.6666666666667,393.1818181818182 L1220.0,307.27272727272725" stroke="#ff6b6b" stroke-width="3" />
+<circle cx="910.0" cy="417.72727272727275" r="4" fill="#ff6b6b" />
+<circle cx="1013.3333333333334" cy="405.45454545454544" r="4" fill="#ff6b6b" />
+<circle cx="1116.6666666666667" cy="393.1818181818182" r="4" fill="#ff6b6b" />
+<circle cx="1220.0" cy="307.27272727272725" r="4" fill="#ff6b6b" />
+<path d="M910.0,423.8636363636364 L1013.3333333333334,405.45454545454544" stroke="#9775fa" stroke-width="3" />
+<path d="M1013.3333333333334,405.45454545454544 L1116.6666666666667,380.9090909090909" stroke="#9775fa" stroke-width="3" />
+<path d="M1116.6666666666667,380.9090909090909 L1220.0,362.5" stroke="#9775fa" stroke-width="3" />
+<circle cx="910.0" cy="423.8636363636364" r="4" fill="#9775fa" />
+<circle cx="1013.3333333333334" cy="405.45454545454544" r="4" fill="#9775fa" />
+<circle cx="1116.6666666666667" cy="380.9090909090909" r="4" fill="#9775fa" />
+<circle cx="1220.0" cy="362.5" r="4" fill="#9775fa" />
+<rect x="1000" y="155" width="215" height="130" fill="#2a2a4a" rx="4" />
+<text x="1008" y="175" font-size="18" fill="#e0e0e0" font-family="sans-serif">Multi-turn refinement</text>
+<path d="M1030,257 L1203,257" stroke="#333344" stroke-width="2" />
+<path d="M1030,257 L1030,185" stroke="#333344" stroke-width="2" />
+<text x="1022.0" y="275" font-size="18" fill="#cccccc" font-family="sans-serif">T1</text>
+<text x="1108.5" y="275" font-size="18" fill="#cccccc" font-family="sans-serif">T2</text>
+<text x="1195.0" y="275" font-size="18" fill="#cccccc" font-family="sans-serif">T3</text>
+<path d="M1030.0,246.71428571428572 L1116.5,222.71428571428572" stroke="#a8d8ea" stroke-width="2" />
+<path d="M1116.5,222.71428571428572 L1203.0,188.42857142857144" stroke="#a8d8ea" stroke-width="2" />
+<path d="M1030.0,250.14285714285714 L1116.5,236.42857142857144" stroke="#ffd43b" stroke-width="2" />
+<path d="M1116.5,236.42857142857144 L1203.0,212.42857142857144" stroke="#ffd43b" stroke-width="2" />
+<path d="M1030.0,243.28571428571428 L1116.5,215.85714285714286" stroke="#51cf66" stroke-width="2" />
+<path d="M1116.5,215.85714285714286 L1203.0,188.42857142857144" stroke="#51cf66" stroke-width="2" />
+<path d="M1030.0,250.14285714285714 L1116.5,239.85714285714286" stroke="#ff6b6b" stroke-width="2" />
+<path d="M1116.5,239.85714285714286 L1203.0,222.71428571428572" stroke="#ff6b6b" stroke-width="2" />
+<path d="M1030.0,250.14285714285714 L1116.5,239.85714285714286" stroke="#9775fa" stroke-width="2" />
+<path d="M1116.5,239.85714285714286 L1203.0,219.28571428571428" stroke="#9775fa" stroke-width="2" />
+<text x="60" y="574" font-size="20" fill="#e0e0e0" font-family="sans-serif" font-weight="bold">Models:</text>
+<path d="M220,568 L246,568" stroke="#a8d8ea" stroke-width="4" />
+<circle cx="233" cy="568" r="4" fill="#a8d8ea" />
+<text x="252" y="574" font-size="18" fill="#e0e0e0" font-family="sans-serif">OpenAI</text>
+<path d="M420,568 L446,568" stroke="#ffd43b" stroke-width="4" />
+<circle cx="433" cy="568" r="4" fill="#ffd43b" />
+<text x="452" y="574" font-size="18" fill="#e0e0e0" font-family="sans-serif">Google</text>
+<path d="M620,568 L646,568" stroke="#51cf66" stroke-width="4" />
+<circle cx="633" cy="568" r="4" fill="#51cf66" />
+<text x="652" y="574" font-size="18" fill="#e0e0e0" font-family="sans-serif">DeepSeek</text>
+<path d="M820,568 L846,568" stroke="#ff6b6b" stroke-width="4" />
+<circle cx="833" cy="568" r="4" fill="#ff6b6b" />
+<text x="852" y="574" font-size="18" fill="#e0e0e0" font-family="sans-serif">Alibaba</text>
+<path d="M1020,568 L1046,568" stroke="#9775fa" stroke-width="4" />
+<circle cx="1033" cy="568" r="4" fill="#9775fa" />
+<text x="1052" y="574" font-size="18" fill="#e0e0e0" font-family="sans-serif">All (mean)</text>
+<text x="60" y="640" font-size="20" fill="#cccccc" font-family="sans-serif" font-style="italic">High syntax success but low verified rates: the formal verification gap.</text>
+</svg>

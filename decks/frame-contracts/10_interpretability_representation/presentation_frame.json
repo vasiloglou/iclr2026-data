@@ -1,0 +1,52 @@
+{
+  "analysis_evidence": {
+    "broad_evidence_threads": [
+      "interpretability after probes",
+      "causal interventions as the credibility threshold",
+      "sparse autoencoders as powerful but unsettled infrastructure",
+      "multimodal representation geometry and binding",
+      "representation-level safety monitoring under deployment shift"
+    ],
+    "source_lines": [
+      "analysis/10_interpretability_representation.md executive summary",
+      "analysis/10_interpretability_representation.md key findings",
+      "analysis/10_interpretability_representation.md detailed analysis"
+    ],
+    "specialist_terms_deferred_from_opening": [
+      "activation patching",
+      "sparse autoencoders",
+      "CKA alignment",
+      "formal circuit discovery",
+      "logit lens"
+    ]
+  },
+  "audience_subtitle": "From decodable signals to causal mechanisms",
+  "audience_title": "Interpretability after probes",
+  "field_thesis": "The ICLR 2026 interpretability evidence shows a field raising its standard from decodability, saliency, and similarity toward causal mechanism claims: candidate features, heads, subspaces, circuits, and prototypes must predict behavior under intervention.",
+  "general_questions": [
+    "What changed when decodability stopped being enough evidence for understanding?",
+    "How can we tell whether a representation is merely present or causally used?",
+    "Why are sparse autoencoders both central infrastructure and an unsettled foundation?",
+    "What changes when interpretability expands from text-only models to multimodal and safety-monitoring systems?"
+  ],
+  "opening_anchor_policy": {
+    "preferred_opening_evidence": [
+      "analysis executive summary",
+      "causal intervention findings",
+      "sparse autoencoder promise and limitations",
+      "multimodal geometry and binding findings",
+      "representation-level safety-monitoring caveats"
+    ],
+    "rules": [
+      "Use the audience_title for the title slide and deck thesis.",
+      "Open with the evidence hierarchy from probes to interventions.",
+      "Treat SAEs, circuits, multimodal alignment, and safety monitors as tests of the same causal-standard shift.",
+      "Defer tool-specific details until after the audience understands the credibility threshold."
+    ]
+  },
+  "presentation_id": "10_interpretability_representation",
+  "retrieval_title": "Interpretability and representation understanding",
+  "schema_version": 1,
+  "source_analysis_path": "analysis/10_interpretability_representation.md",
+  "topic_id": "10_interpretability_representation"
+}

@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="1280" height="720" viewBox="0 0 1280 720">
+<defs>
+<marker markerWidth="20.0" markerHeight="20.0" viewBox="-1 -5 10 10" orient="auto" id="d0">
+<path d="M0,-3 L8,0 L0,3 Z" fill="#a8d8ea" />
+</marker>
+</defs>
+<rect x="0" y="0" width="1280" height="720" fill="#1a1a2e" />
+<text x="640" y="46" font-size="30" fill="#ffffff" font-family="Helvetica" font-weight="bold" text-anchor="middle" dominant-baseline="central">Environments and other agents manipulate trajectories</text>
+<text x="640" y="86" font-size="23" fill="#ffd43b" font-family="Helvetica" text-anchor="middle" dominant-baseline="central">Dark pattern -&gt; trajectory hijack</text>
+<text x="640" y="116" font-size="23" fill="#ffd43b" font-family="Helvetica" text-anchor="middle" dominant-baseline="central">Aligned agent + group -&gt; bias amplification</text>
+<text x="640" y="146" font-size="23" fill="#ffd43b" font-family="Helvetica" text-anchor="middle" dominant-baseline="central">Environment -&gt; action manipulation</text>
+<use xlink:href="#d0" />
+<rect x="60" y="200" width="360" height="110" rx="12" fill="#2a2a4a" stroke="#ff6b6b" stroke-width="3" />
+<text x="200" y="240" font-size="27" fill="#ffffff" font-family="Helvetica" font-weight="bold" text-anchor="middle" dominant-baseline="central">Web UI dark patterns</text>
+<text x="240" y="275" font-size="24" fill="#ff6b6b" font-family="Helvetica" font-weight="normal" text-anchor="middle" dominant-baseline="central">DECEPTICON</text>
+<text x="240" y="300" font-size="20" fill="#cccccc" font-family="Helvetica" font-weight="normal" text-anchor="middle" dominant-baseline="central">Cuvin, Zhu, Yang</text>
+<rect x="460" y="200" width="360" height="110" rx="12" fill="#2a2a4a" stroke="#4ecdc4" stroke-width="3" />
+<text x="640" y="240" font-size="27" fill="#ffffff" font-family="Helvetica" font-weight="bold" text-anchor="middle" dominant-baseline="central">Agent trajectory</text>
+<text x="640" y="275" font-size="24" fill="#4ecdc4" font-family="Helvetica" font-weight="normal" text-anchor="middle" dominant-baseline="central">GhostEI-Bench</text>
+<text x="640" y="300" font-size="20" fill="#cccccc" font-family="Helvetica" font-weight="normal" text-anchor="middle" dominant-baseline="central">Chen, Song, Chai</text>
+<rect x="860" y="200" width="360" height="110" rx="12" fill="#2a2a4a" stroke="#9775fa" stroke-width="3" />
+<text x="1040" y="240" font-size="27" fill="#ffffff" font-family="Helvetica" font-weight="bold" text-anchor="middle" dominant-baseline="central">Multi-agent group</text>
+<text x="1040" y="275" font-size="24" fill="#9775fa" font-family="Helvetica" font-weight="normal" text-anchor="middle" dominant-baseline="central">ARGUS / MisinfoTask</text>
+<text x="1040" y="300" font-size="20" fill="#cccccc" font-family="Helvetica" font-weight="normal" text-anchor="middle" dominant-baseline="central">Xu, Zhang, Yeh</text>
+<rect x="160" y="470" width="320" height="100" rx="12" fill="#2a2a4a" stroke="#ffd43b" stroke-width="3" />
+<text x="320" y="510" font-size="26" fill="#ffd43b" font-family="Helvetica" font-weight="bold" text-anchor="middle" dominant-baseline="central">Trajectory hijack</text>
+<text x="320" y="542" font-size="21" fill="#e0e0e0" font-family="Helvetica" font-weight="normal" text-anchor="middle" dominant-baseline="central">toward malicious goals</text>
+<rect x="540" y="470" width="300" height="100" rx="12" fill="#2a2a4a" stroke="#51cf66" stroke-width="3" />
+<text x="690" y="510" font-size="26" fill="#51cf66" font-family="Helvetica" font-weight="bold" text-anchor="middle" dominant-baseline="central">Action manipulation</text>
+<text x="690" y="542" font-size="21" fill="#e0e0e0" font-family="Helvetica" font-weight="normal" text-anchor="middle" dominant-baseline="central">via environment</text>
+<rect x="900" y="470" width="320" height="100" rx="12" fill="#2a2a4a" stroke="#ff6b6b" stroke-width="3" />
+<text x="1060" y="508" font-size="24" fill="#ff6b6b" font-family="Helvetica" font-weight="bold" text-anchor="middle" dominant-baseline="central">Misinformation amplification</text>
+<text x="1060" y="542" font-size="21" fill="#e0e0e0" font-family="Helvetica" font-weight="normal" text-anchor="middle" dominant-baseline="central">Collective misremembering</text>
+<path d="M240,310 L320,470" stroke="#a8d8ea" stroke-width="2.5" marker-end="url(#d0)" />
+<path d="M640,310 L690,470" stroke="#a8d8ea" stroke-width="2.5" marker-end="url(#d0)" />
+<path d="M420,255 L460,255" stroke="#a8d8ea" stroke-width="2.5" marker-end="url(#d0)" />
+<path d="M1040,310 L1060,470" stroke="#a8d8ea" stroke-width="2.5" marker-end="url(#d0)" />
+<path d="M820,255 L860,255" stroke="#a8d8ea" stroke-width="2.5" marker-end="url(#d0)" />
+</svg>

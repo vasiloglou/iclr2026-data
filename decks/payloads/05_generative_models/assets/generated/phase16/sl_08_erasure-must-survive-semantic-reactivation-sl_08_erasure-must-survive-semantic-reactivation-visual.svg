@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="1280" height="720" viewBox="0 0 1280 720">
+<defs>
+<marker markerWidth="10" markerHeight="10" viewBox="-1 -5 10 10" orient="auto" id="d0">
+<path d="M-1,-4 L8,0 L-1,4 Z" fill="#ff6b6b" />
+</marker>
+<marker markerWidth="10" markerHeight="10" viewBox="-1 -5 10 10" orient="auto" id="d1">
+<path d="M-1,-4 L8,0 L-1,4 Z" fill="#ffd43b" />
+</marker>
+<marker markerWidth="10" markerHeight="10" viewBox="-1 -5 10 10" orient="auto" id="d2">
+<path d="M-1,-4 L8,0 L-1,4 Z" fill="#9775fa" />
+</marker>
+</defs>
+<rect x="0" y="0" width="1280" height="720" fill="#1a1a2e" />
+<use xlink:href="#d0" />
+<use xlink:href="#d1" />
+<use xlink:href="#d2" />
+<text x="40" y="48" font-size="30" fill="#ffffff" font-weight="bold">Erasure strength vs retained utility</text>
+<text x="40" y="84" font-size="22" fill="#51cf66">Erasure operator -&gt; Target concept suppressed</text>
+<text x="40" y="114" font-size="22" fill="#ffd43b">Erasure operator -&gt; Benign concepts at risk</text>
+<text x="40" y="144" font-size="22" fill="#ff6b6b">Semantic-reactivation attack -&gt; Erased concept returns</text>
+<rect x="470" y="200" width="560" height="410" fill="#16213e" stroke="#333344" stroke-width="2" rx="8" />
+<path d="M470,610 L1030,610" stroke="#cccccc" stroke-width="3" marker-end="url(#d2)" />
+<path d="M470,610 L470,200" stroke="#cccccc" stroke-width="3" marker-end="url(#d2)" />
+<text x="620" y="646" font-size="22" fill="#e0e0e0">Erasure strength</text>
+<text x="462" y="184" font-size="22" fill="#e0e0e0">Retained utility</text>
+<rect x="790" y="218" width="220" height="150" fill="#ff6b6b" fill-opacity="0.18" stroke="#ff6b6b" stroke-width="2" rx="6" />
+<text x="802" y="256" font-size="22" fill="#ff6b6b">Reactivation-</text>
+<text x="802" y="282" font-size="22" fill="#ff6b6b">failure region</text>
+<path d="M500,240 L670,330 L830,450 L970,560" fill="none" stroke="#4ecdc4" stroke-width="4" />
+<circle cx="580" cy="290" r="9" fill="#51cf66" />
+<text x="594" y="296" font-size="20" fill="#51cf66">Utility on benign tasks</text>
+<circle cx="770" cy="415" r="9" fill="#a8d8ea" />
+<text x="530" y="448" font-size="20" fill="#a8d8ea">Benign co-occurring concepts</text>
+<circle cx="940" cy="530" r="9" fill="#ff6b6b" />
+<text x="770" y="560" font-size="20" fill="#ff6b6b">Target concept</text>
+<rect x="40" y="230" width="246.24" height="53.0" fill="#51cf66" stroke="#ffffff" stroke-width="2" rx="8" />
+<text x="54" y="258.0" font-size="22" fill="#1a1a2e" font-weight="bold">Erasure operator</text>
+<rect x="40" y="360" width="287.16" height="86.0" fill="#ff6b6b" stroke="#ffffff" stroke-width="2" rx="8" />
+<text x="54" y="388.0" font-size="22" fill="#1a1a2e" font-weight="bold">Semantic-</text>
+<text x="54" y="421.0" font-size="22" fill="#1a1a2e" font-weight="bold">reactivation attack</text>
+<rect x="40" y="500" width="273.52" height="86.0" fill="#a8d8ea" stroke="#ffffff" stroke-width="2" rx="8" />
+<text x="54" y="528.0" font-size="22" fill="#1a1a2e" font-weight="bold">Attribution/</text>
+<text x="54" y="561.0" font-size="22" fill="#1a1a2e" font-weight="bold">memorization probe</text>
+<rect x="1060" y="250" width="164.4" height="86.0" fill="#ffd43b" stroke="#ffffff" stroke-width="2" rx="8" />
+<text x="1074" y="278.0" font-size="22" fill="#1a1a2e" font-weight="bold">Conceptual</text>
+<text x="1074" y="311.0" font-size="22" fill="#1a1a2e" font-weight="bold">blindspot</text>
+<path d="M286.24,256.5 L470,290" stroke="#51cf66" stroke-width="3" marker-end="url(#d0)" />
+<path d="M327.16,403.0 L470,415" stroke="#ff6b6b" stroke-width="3" marker-end="url(#d0)" />
+<path d="M1030,450 L1060,490" stroke="#ffd43b" stroke-width="3" marker-end="url(#d1)" />
+<path d="M313.52,543.0 L470,560" stroke="#a8d8ea" stroke-width="3" marker-end="url(#d2)" />
+<rect x="40" y="600" width="560" height="44" fill="#2a2a4a" stroke="#333344" stroke-width="2" rx="6" />
+<text x="54" y="622" font-size="22" fill="#4ecdc4" font-weight="bold">A2D</text>
+<text x="130" y="630" font-size="20" fill="#e0e0e0">Fengyuan Miao, Shancheng Fang, Lingyun Yu et al.</text>
+<rect x="640" y="600" width="600" height="44" fill="#2a2a4a" stroke="#333344" stroke-width="2" rx="6" />
+<text x="654" y="622" font-size="22" fill="#9775fa" font-weight="bold">Balanced Representation Space</text>
+<text x="654" y="638" font-size="20" fill="#e0e0e0">Nina Weng, Aasa Feragen, Siavash Bigdeli</text>
+</svg>

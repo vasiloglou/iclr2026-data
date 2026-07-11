@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="1280" height="720" viewBox="0 0 1280 720">
+<defs>
+</defs>
+<rect x="0" y="0" width="1280" height="720" fill="#1a1a2e" />
+<text x="640" y="44" font-size="28" fill="#ffffff" text-anchor="middle" font-family="Helvetica" font-weight="bold">Agentic search and long-context reasoning that recheck</text>
+<text x="640" y="84" font-size="22" fill="#ffd43b" text-anchor="middle" font-family="Helvetica" font-weight="normal">RL controller -&gt; tools/memory</text>
+<text x="640" y="114" font-size="22" fill="#ffd43b" text-anchor="middle" font-family="Helvetica" font-weight="normal">KeyChain synthesis -&gt; verifiable reward</text>
+<text x="640" y="144" font-size="22" fill="#ffd43b" text-anchor="middle" font-family="Helvetica" font-weight="normal">verifiable reward -&gt; recheck pattern</text>
+<rect x="70" y="210" width="250" height="70" rx="12" ry="12" fill="#16213e" stroke="#a8d8ea" stroke-width="2.5" />
+<text x="195" y="245" font-size="26" fill="#a8d8ea" text-anchor="middle" font-family="Helvetica" font-weight="bold">RL controller</text>
+<text x="195" y="270" font-size="20" fill="#cccccc" text-anchor="middle" font-family="Helvetica" font-weight="normal">ASearcher</text>
+<rect x="70" y="320" width="250" height="70" rx="12" ry="12" fill="#16213e" stroke="#4ecdc4" stroke-width="2.5" />
+<text x="195" y="355" font-size="26" fill="#4ecdc4" text-anchor="middle" font-family="Helvetica" font-weight="bold">tools/search</text>
+<text x="195" y="380" font-size="22" fill="#e0e0e0" text-anchor="middle" font-family="Helvetica" font-weight="normal">memory</text>
+<rect x="70" y="430" width="250" height="70" rx="12" ry="12" fill="#16213e" stroke="#9775fa" stroke-width="2.5" />
+<text x="195" y="470" font-size="26" fill="#9775fa" text-anchor="middle" font-family="Helvetica" font-weight="bold">test-time scaling</text>
+<text x="195" y="540" font-size="20" fill="#cccccc" text-anchor="middle" font-family="Helvetica" font-weight="normal">Kuan Li, Zhongwang Zhang,</text>
+<text x="195" y="566" font-size="20" fill="#cccccc" text-anchor="middle" font-family="Helvetica" font-weight="normal">Huifeng Yin et al.</text>
+<rect x="720" y="210" width="470" height="64" rx="12" ry="12" fill="#2a2a4a" stroke="#51cf66" stroke-width="2.5" />
+<text x="955" y="250" font-size="26" fill="#51cf66" text-anchor="middle" font-family="Helvetica" font-weight="bold">KeyChain task synthesis</text>
+<rect x="720" y="310" width="470" height="64" rx="12" ry="12" fill="#2a2a4a" stroke="#ffd43b" stroke-width="2.5" />
+<text x="955" y="350" font-size="26" fill="#ffd43b" text-anchor="middle" font-family="Helvetica" font-weight="bold">verifiable context reward</text>
+<rect x="720" y="410" width="470" height="80" rx="12" ry="12" fill="#2a2a4a" stroke="#ff6b6b" stroke-width="2.5" />
+<text x="955" y="448" font-size="26" fill="#ff6b6b" text-anchor="middle" font-family="Helvetica" font-weight="bold">plan-retrieve-reason-recheck loop</text>
+<text x="955" y="476" font-size="20" fill="#e0e0e0" text-anchor="middle" font-family="Helvetica" font-weight="normal">16K training transfers to 128K tasks</text>
+<text x="955" y="540" font-size="22" fill="#a8d8ea" text-anchor="middle" font-family="Helvetica" font-weight="bold">LongRLVR</text>
+<text x="955" y="566" font-size="20" fill="#cccccc" text-anchor="middle" font-family="Helvetica" font-weight="normal">Siyuan Wang, Gaokai Zhang,</text>
+<text x="955" y="592" font-size="20" fill="#cccccc" text-anchor="middle" font-family="Helvetica" font-weight="normal">Li Lyna Zhang et al.</text>
+<path d="M195,280 L195,320" stroke="#a8d8ea" stroke-width="2.5" />
+<path d="M195,320 L198.8941834230865,310.78939005997114" stroke="#a8d8ea" stroke-width="2.5" />
+<path d="M195,320 L191.1058165769135,310.78939005997114" stroke="#a8d8ea" stroke-width="2.5" />
+<path d="M195,390 L195,430" stroke="#4ecdc4" stroke-width="2.5" />
+<path d="M195,430 L198.8941834230865,420.78939005997114" stroke="#4ecdc4" stroke-width="2.5" />
+<path d="M195,430 L191.1058165769135,420.78939005997114" stroke="#4ecdc4" stroke-width="2.5" />
+<path d="M955,274 L955,310" stroke="#51cf66" stroke-width="2.5" />
+<path d="M955,310 L958.8941834230865,300.78939005997114" stroke="#51cf66" stroke-width="2.5" />
+<path d="M955,310 L951.1058165769135,300.78939005997114" stroke="#51cf66" stroke-width="2.5" />
+<path d="M955,374 L955,410" stroke="#ffd43b" stroke-width="2.5" />
+<path d="M955,410 L958.8941834230865,400.78939005997114" stroke="#ffd43b" stroke-width="2.5" />
+<path d="M955,410 L951.1058165769135,400.78939005997114" stroke="#ffd43b" stroke-width="2.5" />
+<path d="M320,245 L720,242" stroke="#9775fa" stroke-width="2.5" />
+<path d="M720,242 L710.7604435431691,238.1750037279711" stroke="#9775fa" stroke-width="2.5" />
+<path d="M720,242 L710.8188546517262,245.9631515355672" stroke="#9775fa" stroke-width="2.5" />
+</svg>

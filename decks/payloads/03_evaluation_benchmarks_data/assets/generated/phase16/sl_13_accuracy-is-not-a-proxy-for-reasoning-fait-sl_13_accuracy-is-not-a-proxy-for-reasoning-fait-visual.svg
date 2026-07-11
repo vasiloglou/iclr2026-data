@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="1280" height="720" viewBox="0 0 1280 720">
+<defs>
+</defs>
+<rect x="0" y="0" width="1280" height="720" fill="#1a1a2e" />
+<text x="40" y="48" font-size="28" fill="#ffd43b" font-family="sans-serif" font-weight="bold">How RFEval probes reasoning faithfulness</text>
+<text x="40" y="86" font-size="22" fill="#a8d8ea" font-family="sans-serif">Counterfactual edit -&gt; faithfulness test</text>
+<text x="40" y="116" font-size="22" fill="#a8d8ea" font-family="sans-serif">RL objective -&gt; lower faithfulness</text>
+<text x="40" y="146" font-size="22" fill="#a8d8ea" font-family="sans-serif">Accuracy -&gt; not a proxy for faithfulness</text>
+<rect x="40" y="200" width="250" height="80" rx="10" fill="#2a2a4a" stroke="#a8d8ea" stroke-width="2.5" />
+<text x="165.0" y="249.0" font-size="26" fill="#ffffff" font-family="sans-serif" font-weight="bold" text-anchor="middle">Reasoning chain</text>
+<rect x="360" y="200" width="250" height="90" rx="10" fill="#2a2a4a" stroke="#ff6b6b" stroke-width="2.5" />
+<text x="485.0" y="234" font-size="26" fill="#ffffff" font-family="sans-serif" font-weight="bold" text-anchor="middle">Counterfactual edit</text>
+<text x="485.0" y="262" font-size="20" fill="#ff6b6b" font-family="sans-serif" text-anchor="middle">perturb a step</text>
+<rect x="690" y="200" width="250" height="90" rx="10" fill="#2a2a4a" stroke="#9775fa" stroke-width="2.5" />
+<text x="815.0" y="234" font-size="26" fill="#ffffff" font-family="sans-serif" font-weight="bold" text-anchor="middle">RFEval intervention</text>
+<text x="815.0" y="262" font-size="20" fill="#9775fa" font-family="sans-serif" text-anchor="middle">12 open-source LRMs</text>
+<path d="M290,240 L360,240" stroke="#a8d8ea" stroke-width="2.5" />
+<path d="M360,240 L367.2102925399224,234.6137507030644" stroke="#a8d8ea" stroke-width="2.5" />
+<path d="M360,240 L367.2102925399224,245.3862492969356" stroke="#a8d8ea" stroke-width="2.5" />
+<path d="M610,240 L690,240" stroke="#ff6b6b" stroke-width="2.5" />
+<path d="M690,240 L697.2102925399224,234.6137507030644" stroke="#ff6b6b" stroke-width="2.5" />
+<path d="M690,240 L697.2102925399224,245.3862492969356" stroke="#ff6b6b" stroke-width="2.5" />
+<rect x="360" y="360" width="250" height="100" rx="10" fill="#2a2a4a" stroke="#51cf66" stroke-width="2.5" />
+<text x="485.0" y="394" font-size="26" fill="#ffffff" font-family="sans-serif" font-weight="bold" text-anchor="middle">Faithfulness metric</text>
+<text x="485.0" y="422" font-size="20" fill="#51cf66" font-family="sans-serif" text-anchor="middle">unfaithful 49.7%</text>
+<rect x="690" y="360" width="250" height="100" rx="10" fill="#2a2a4a" stroke="#ffd43b" stroke-width="2.5" />
+<text x="815.0" y="394" font-size="26" fill="#ffffff" font-family="sans-serif" font-weight="bold" text-anchor="middle">Accuracy metric</text>
+<text x="815.0" y="422" font-size="20" fill="#ffd43b" font-family="sans-serif" text-anchor="middle">pass@1 maintained</text>
+<path d="M485,290 L485,360" stroke="#9775fa" stroke-width="2.5" />
+<path d="M485,360 L490.3862492969356,367.2102925399224" stroke="#9775fa" stroke-width="2.5" />
+<path d="M485,360 L479.6137507030644,367.2102925399224" stroke="#9775fa" stroke-width="2.5" />
+<path d="M815,290 L815,360" stroke="#9775fa" stroke-width="2.5" />
+<path d="M815,360 L820.3862492969356,367.2102925399224" stroke="#9775fa" stroke-width="2.5" />
+<path d="M815,360 L809.6137507030644,367.2102925399224" stroke="#9775fa" stroke-width="2.5" />
+<rect x="1000" y="200" width="240" height="100" rx="10" fill="#2a2a4a" stroke="#4ecdc4" stroke-width="2.5" />
+<text x="1120.0" y="234" font-size="26" fill="#ffffff" font-family="sans-serif" font-weight="bold" text-anchor="middle">RL post-training</text>
+<text x="1120.0" y="262" font-size="20" fill="#4ecdc4" font-family="sans-serif" text-anchor="middle">reward objective</text>
+<path d="M1000,300 L600,410" stroke="#4ecdc4" stroke-width="2.5" />
+<path d="M600,410 L594.4759959695639,417.1053064305296" stroke="#4ecdc4" stroke-width="2.5" />
+<path d="M600,410 L591.6195981290639,406.71840519234775" stroke="#4ecdc4" stroke-width="2.5" />
+<text x="815" y="510" font-size="22" fill="#ff6b6b" font-family="sans-serif" text-anchor="middle" font-weight="bold">accuracy != faithfulness</text>
+<path d="M700,440 L620,440" stroke="#ffd43b" stroke-width="2.5" />
+<path d="M620,440 L612.7897074600776,445.3862492969356" stroke="#ffd43b" stroke-width="2.5" />
+<path d="M620,440 L612.7897074600776,434.6137507030644" stroke="#ffd43b" stroke-width="2.5" />
+<rect x="40" y="540" width="380" height="95" rx="10" fill="#16213e" stroke="#9775fa" stroke-width="2.5" />
+<text x="56" y="572" font-size="22" fill="#9775fa" font-family="sans-serif" font-weight="bold">RFEval</text>
+<text x="56" y="600" font-size="20" fill="#e0e0e0" font-family="sans-serif">Yunseok Han, Yejoon Lee,</text>
+<text x="56" y="624" font-size="20" fill="#e0e0e0" font-family="sans-serif">Jaeyoung Do</text>
+<rect x="440" y="540" width="360" height="95" rx="10" fill="#16213e" stroke="#51cf66" stroke-width="2.5" />
+<text x="456" y="572" font-size="22" fill="#51cf66" font-family="sans-serif" font-weight="bold">Dagmaf poster</text>
+<text x="456" y="600" font-size="20" fill="#e0e0e0" font-family="sans-serif">full reasoning trajectories,</text>
+<text x="456" y="624" font-size="20" fill="#e0e0e0" font-family="sans-serif">perfect reasoning rate, AUC</text>
+<rect x="820" y="540" width="420" height="95" rx="10" fill="#16213e" stroke="#4ecdc4" stroke-width="2.5" />
+<text x="836" y="572" font-size="22" fill="#4ecdc4" font-family="sans-serif" font-weight="bold">Local Success Does Not Compose</text>
+<text x="836" y="600" font-size="20" fill="#e0e0e0" font-family="sans-serif">Xu Xu, Xin Li, Xingwei Qu,</text>
+<text x="836" y="624" font-size="20" fill="#e0e0e0" font-family="sans-serif">Jie Fu, Binhang Yuan</text>
+</svg>

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="1280" height="720" viewBox="0 0 1280 720">
+<defs>
+<marker markerWidth="10" markerHeight="10" viewBox="-1 -5 10 10" orient="auto" id="ar">
+<path d="M-1,-4 L8,0 L-1,4 Z" fill="#ffd43b" />
+</marker>
+</defs>
+<rect x="0" y="0" width="1280" height="720" fill="#1a1a2e" />
+<use xlink:href="#ar" />
+<text x="40" y="50" font-size="30" fill="#ffffff" font-family="sans-serif" font-weight="bold">Scientific priors force valid generation</text>
+<text x="40" y="92" font-size="22" fill="#a8d8ea" font-family="sans-serif">Causal score graph -&gt; Generative process</text>
+<text x="40" y="122" font-size="22" fill="#a8d8ea" font-family="sans-serif">Thermodynamic constraint -&gt; Hard-constraint gate</text>
+<text x="40" y="152" font-size="22" fill="#a8d8ea" font-family="sans-serif">Hard-constraint gate -&gt; Valid sample</text>
+<rect x="40" y="210" width="189.2" height="59.0" rx="10" fill="#a8d8ea" stroke="#ffffff" stroke-width="2" />
+<text x="134.6" y="236.0" font-size="26" fill="#1a1a2e" font-family="sans-serif" font-weight="bold" text-anchor="middle">Data prior</text>
+<rect x="40" y="320" width="350.4" height="59.0" rx="10" fill="#4ecdc4" stroke="#ffffff" stroke-width="2" />
+<text x="215.2" y="346.0" font-size="26" fill="#1a1a2e" font-family="sans-serif" font-weight="bold" text-anchor="middle">Collective variables</text>
+<rect x="40" y="430" width="414.88" height="59.0" rx="10" fill="#51cf66" stroke="#ffffff" stroke-width="2" />
+<text x="247.44" y="456.0" font-size="26" fill="#1a1a2e" font-family="sans-serif" font-weight="bold" text-anchor="middle">Thermodynamic constraint</text>
+<rect x="40" y="540" width="318.16" height="59.0" rx="10" fill="#9775fa" stroke="#ffffff" stroke-width="2" />
+<text x="199.08" y="566.0" font-size="26" fill="#1a1a2e" font-family="sans-serif" font-weight="bold" text-anchor="middle">Causal score graph</text>
+<rect x="520" y="350" width="189.2" height="98.0" rx="10" fill="#ffd43b" stroke="#ffffff" stroke-width="2" />
+<text x="614.6" y="376.0" font-size="26" fill="#1a1a2e" font-family="sans-serif" font-weight="bold" text-anchor="middle">Generative</text>
+<text x="614.6" y="415.0" font-size="26" fill="#1a1a2e" font-family="sans-serif" font-weight="bold" text-anchor="middle">process</text>
+<rect x="820" y="350" width="269.8" height="98.0" rx="10" fill="#ff6b6b" stroke="#ffffff" stroke-width="2" />
+<text x="954.9" y="376.0" font-size="26" fill="#1a1a2e" font-family="sans-serif" font-weight="bold" text-anchor="middle">Hard-constraint</text>
+<text x="954.9" y="415.0" font-size="26" fill="#1a1a2e" font-family="sans-serif" font-weight="bold" text-anchor="middle">gate</text>
+<rect x="1080" y="360" width="124.72" height="98.0" rx="10" fill="#51cf66" stroke="#ffffff" stroke-width="2" />
+<text x="1142.36" y="386.0" font-size="26" fill="#1a1a2e" font-family="sans-serif" font-weight="bold" text-anchor="middle">Valid</text>
+<text x="1142.36" y="425.0" font-size="26" fill="#1a1a2e" font-family="sans-serif" font-weight="bold" text-anchor="middle">sample</text>
+<path d="M229.2,239.5 L374.6,239.5 L374.6,399.0 L520,399.0" fill="none" stroke="#a8d8ea" stroke-width="2.5" marker-end="url(#ar)" />
+<path d="M390.4,349.5 L455.2,349.5 L455.2,399.0 L520,399.0" fill="none" stroke="#4ecdc4" stroke-width="2.5" marker-end="url(#ar)" />
+<path d="M454.88,459.5 L487.44,459.5 L487.44,399.0 L520,399.0" fill="none" stroke="#51cf66" stroke-width="2.5" marker-end="url(#ar)" />
+<path d="M358.16,569.5 L439.08000000000004,569.5 L439.08000000000004,399.0 L520,399.0" fill="none" stroke="#9775fa" stroke-width="2.5" marker-end="url(#ar)" />
+<path d="M709.2,399.0 L820,399.0" stroke="#ffd43b" stroke-width="3" marker-end="url(#ar)" />
+<path d="M1089.8,399.0 L1080,409.0" stroke="#ff6b6b" stroke-width="3" marker-end="url(#ar)" />
+<text x="820" y="470" font-size="20" fill="#ffd43b" font-family="sans-serif">validity gate replaces quality gate</text>
+<rect x="40" y="600" width="560" height="44" rx="8" fill="#2a2a4a" stroke="#9775fa" stroke-width="2" />
+<text x="56" y="620" font-size="22" fill="#9775fa" font-family="sans-serif" font-weight="bold">Causal Score Conditioning</text>
+<text x="56" y="640" font-size="20" fill="#e0e0e0" font-family="sans-serif">Juno Nam, Balint Mate, Artur P. Toshev et al.</text>
+<rect x="640" y="600" width="560" height="44" rx="8" fill="#2a2a4a" stroke="#4ecdc4" stroke-width="2" />
+<text x="656" y="620" font-size="22" fill="#4ecdc4" font-family="sans-serif" font-weight="bold">CASAL</text>
+<text x="656" y="640" font-size="20" fill="#e0e0e0" font-family="sans-serif">Yunfan Liu, Lirong Wu, Zhifeng Gao et al.</text>
+</svg>

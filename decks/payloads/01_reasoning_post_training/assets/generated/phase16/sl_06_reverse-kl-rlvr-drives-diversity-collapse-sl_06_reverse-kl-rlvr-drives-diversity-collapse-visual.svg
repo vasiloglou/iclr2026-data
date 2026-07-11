@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="1280" height="720" viewBox="0 0 1280 720">
+<defs>
+</defs>
+<rect x="0" y="0" width="1280" height="720" fill="#1a1a2e" />
+<text x="640" y="48" font-size="28" fill="#ffd43b" text-anchor="middle" dominant-baseline="central">Reverse-KL RLVR: mechanism of diversity collapse</text>
+<text x="640" y="84" font-size="21" fill="#a8d8ea" text-anchor="middle" dominant-baseline="central">Reverse-KL -&gt; mode collapse</text>
+<text x="640" y="112" font-size="21" fill="#a8d8ea" text-anchor="middle" dominant-baseline="central">Mode collapse -&gt; Pass@k degradation</text>
+<text x="640" y="140" font-size="21" fill="#a8d8ea" text-anchor="middle" dominant-baseline="central">Mass-covering divergence -&gt; Pass@k preserved</text>
+<rect x="154.8" y="220.5" width="350.4" height="59.0" rx="12" fill="#16213e" stroke="#ff6b6b" stroke-width="2.5" />
+<text x="330" y="251.7" font-size="26" fill="#ffffff" text-anchor="middle" dominant-baseline="central">Reverse-KL objective</text>
+<rect x="742.56" y="220.5" width="414.88" height="59.0" rx="12" fill="#16213e" stroke="#51cf66" stroke-width="2.5" />
+<text x="950" y="251.7" font-size="26" fill="#ffffff" text-anchor="middle" dominant-baseline="central">Mass-covering divergence</text>
+<rect x="462.32" y="173.5" width="355.36" height="53.0" rx="12" fill="#2a2a4a" stroke="#9775fa" stroke-width="2.5" />
+<text x="640" y="199.9" font-size="22" fill="#ffffff" text-anchor="middle" dominant-baseline="central">Reference policy support</text>
+<rect x="211.22" y="370.5" width="237.56" height="59.0" rx="12" fill="#2a2a4a" stroke="#ffd43b" stroke-width="2.5" />
+<text x="330" y="401.7" font-size="26" fill="#ffffff" text-anchor="middle" dominant-baseline="central">Mode collapse</text>
+<rect x="117.64" y="510.5" width="124.72" height="59.0" rx="12" fill="#333344" stroke="#4ecdc4" stroke-width="2.5" />
+<text x="180" y="541.7" font-size="26" fill="#ffffff" text-anchor="middle" dominant-baseline="central">Pass@1</text>
+<rect x="387.64" y="510.5" width="124.72" height="59.0" rx="12" fill="#333344" stroke="#ff6b6b" stroke-width="2.5" />
+<text x="450" y="541.7" font-size="26" fill="#ffffff" text-anchor="middle" dominant-baseline="central">Pass@k</text>
+<rect x="787.2" y="512.0" width="325.6" height="56.0" rx="12" fill="#333344" stroke="#51cf66" stroke-width="2.5" />
+<text x="950" y="540.8" font-size="24" fill="#ffffff" text-anchor="middle" dominant-baseline="central">Out-of-domain skills</text>
+<path d="M330.0,279.5 L330.0,370.5" stroke="#ff6b6b" stroke-width="2.5" />
+<path d="M330.0,370.5 L335.3862492969356,377.7102925399224" stroke="#ff6b6b" stroke-width="2.5" />
+<path d="M330.0,370.5 L324.6137507030644,377.7102925399224" stroke="#ff6b6b" stroke-width="2.5" />
+<path d="M330.0,429.5 L450.0,510.5" stroke="#ffd43b" stroke-width="2.5" />
+<path d="M450.0,510.5 L458.98970168331624,510.0695773646973" stroke="#ffd43b" stroke-width="2.5" />
+<path d="M450.0,510.5 L452.9627811395082,518.9983485407092" stroke="#ffd43b" stroke-width="2.5" />
+<path d="M330.0,429.5 L180.0,510.5" stroke="#ffd43b" stroke-width="2.5" />
+<path d="M180.0,510.5 L176.21489518336537,518.665352504766" stroke="#ffd43b" stroke-width="2.5" />
+<path d="M180.0,510.5 L171.09635416750442,509.18657284576426" stroke="#ffd43b" stroke-width="2.5" />
+<path d="M950.0,279.5 L950.0,512.0" stroke="#51cf66" stroke-width="2.5" />
+<path d="M950.0,512.0 L955.3862492969356,519.2102925399224" stroke="#51cf66" stroke-width="2.5" />
+<path d="M950.0,512.0 L944.6137507030644,519.2102925399224" stroke="#51cf66" stroke-width="2.5" />
+<path d="M742.56,250.0 L512.36,540.0" stroke="#51cf66" stroke-width="2.5" />
+<path d="M512.36,540.0 L512.0958688513565,548.9961233170915" stroke="#51cf66" stroke-width="2.5" />
+<path d="M512.36,540.0 L503.65847495450487,542.2985782306939" stroke="#51cf66" stroke-width="2.5" />
+<rect x="40" y="600" width="524.0" height="48" rx="8" fill="#2a2a4a" stroke="#9775fa" stroke-width="2" />
+<text x="52" y="622" font-size="21" fill="#ffffff">The Choice of Divergence</text>
+<text x="52" y="644" font-size="20" fill="#cccccc">Long Li, Zhijian Zhou, JIARAN HAO et al.</text>
+<rect x="740" y="600" width="536.4" height="48" rx="8" fill="#2a2a4a" stroke="#4ecdc4" stroke-width="2" />
+<text x="752" y="622" font-size="21" fill="#ffffff">AceReason-Nemotron 1.1</text>
+<text x="752" y="644" font-size="20" fill="#cccccc">Zihan Liu, Zhuolin Yang, Yang Chen et al.</text>
+</svg>

@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="1280" height="720" viewBox="0 0 1280 720">
+<defs>
+</defs>
+<rect x="0" y="0" width="1280" height="720" fill="#1a1a2e" />
+<text x="60" y="50" font-size="30" fill="#ffffff" font-weight="bold">ENACT: accuracy vs interaction length</text>
+<text x="60" y="88" font-size="22" fill="#ffd43b">longer interaction -&gt; lower accuracy</text>
+<text x="60" y="118" font-size="22" fill="#ffd43b">forward prediction -&gt; harder than inverse matching</text>
+<text x="60" y="148" font-size="22" fill="#ffd43b">weak world model -&gt; hallucination/omission</text>
+<rect x="120" y="200" width="660" height="380" fill="#16213e" stroke="#333344" stroke-width="2" rx="6" />
+<path d="M120,200 L120,580" stroke="#cccccc" stroke-width="2" />
+<path d="M120,580 L780,580" stroke="#cccccc" stroke-width="2" />
+<text x="112" y="188" font-size="22" fill="#e0e0e0">accuracy decay curve</text>
+<text x="490" y="562" font-size="22" fill="#e0e0e0">interaction length axis</text>
+<path d="M150.0,240.0 L225.0,244.53125 L300.0,258.125 L375.0,280.78125 L450.0,312.5 L525.0,353.28125 L600.0,403.125 L675.0,462.03125 L750.0,530.0" stroke="#ff6b6b" stroke-width="3" fill="none" />
+<path d="M150.0,240.0 L225.0,260.125 L300.0,280.25 L375.0,300.375 L450.0,320.5 L525.0,340.625 L600.0,360.75 L675.0,380.875 L750.0,401.0" stroke="#51cf66" stroke-width="3" fill="none" />
+<circle cx="150.0" cy="240.0" r="4" fill="#ff6b6b" />
+<circle cx="225.0" cy="244.53125" r="4" fill="#ff6b6b" />
+<circle cx="300.0" cy="258.125" r="4" fill="#ff6b6b" />
+<circle cx="375.0" cy="280.78125" r="4" fill="#ff6b6b" />
+<circle cx="450.0" cy="312.5" r="4" fill="#ff6b6b" />
+<circle cx="525.0" cy="353.28125" r="4" fill="#ff6b6b" />
+<circle cx="600.0" cy="403.125" r="4" fill="#ff6b6b" />
+<circle cx="675.0" cy="462.03125" r="4" fill="#ff6b6b" />
+<circle cx="750.0" cy="530.0" r="4" fill="#ff6b6b" />
+<circle cx="150.0" cy="240.0" r="4" fill="#51cf66" />
+<circle cx="225.0" cy="260.125" r="4" fill="#51cf66" />
+<circle cx="300.0" cy="280.25" r="4" fill="#51cf66" />
+<circle cx="375.0" cy="300.375" r="4" fill="#51cf66" />
+<circle cx="450.0" cy="320.5" r="4" fill="#51cf66" />
+<circle cx="525.0" cy="340.625" r="4" fill="#51cf66" />
+<circle cx="600.0" cy="360.75" r="4" fill="#51cf66" />
+<circle cx="675.0" cy="380.875" r="4" fill="#51cf66" />
+<circle cx="750.0" cy="401.0" r="4" fill="#51cf66" />
+<path d="M140,628 L182,628" stroke="#ff6b6b" stroke-width="3" />
+<text x="192" y="634" font-size="21" fill="#ff6b6b" font-weight="bold">forward state prediction</text>
+<path d="M460,628 L502,628" stroke="#51cf66" stroke-width="3" />
+<text x="512" y="634" font-size="21" fill="#51cf66" font-weight="bold">inverse action matching</text>
+<rect x="880" y="200" width="320" height="90" fill="#2a2a4a" stroke="#9775fa" stroke-width="3" rx="8" />
+<text x="900" y="238" font-size="26" fill="#ffffff" font-weight="bold">hallucination errors</text>
+<text x="900" y="270" font-size="22" fill="#9775fa">dominant failure mode</text>
+<rect x="880" y="320" width="320" height="90" fill="#2a2a4a" stroke="#4ecdc4" stroke-width="3" rx="8" />
+<text x="900" y="358" font-size="26" fill="#ffffff" font-weight="bold">omission errors</text>
+<text x="900" y="390" font-size="22" fill="#4ecdc4">second failure mode</text>
+<rect x="880" y="460" width="320" height="90" fill="#2a2a4a" stroke="#ffd43b" stroke-width="3" rx="8" />
+<text x="900" y="498" font-size="26" fill="#ffd43b" font-weight="bold">weak world model</text>
+<text x="900" y="530" font-size="22" fill="#e0e0e0">drives both error types</text>
+<path d="M880,505.0 L842,505.0" stroke="#ffd43b" stroke-width="2" />
+<path d="M842,505.0 L842,245" stroke="#ffd43b" stroke-width="2" />
+<path d="M842,245 L880,245" stroke="#ffd43b" stroke-width="2" />
+<path d="M880,245 L872.6315120479769,248.1153467384692 L872.6315120479769,241.8846532615308 Z" fill="#ffd43b" />
+<path d="M842,365 L880,365" stroke="#ffd43b" stroke-width="2" />
+<path d="M842,365 L880,365" stroke="#ffd43b" stroke-width="2" />
+<path d="M880,365 L872.6315120479769,368.1153467384692 L872.6315120479769,361.8846532615308 Z" fill="#ffd43b" />
+<path d="M780,502 L880,505.0" stroke="#a8d8ea" stroke-width="2" />
+<path d="M880,505.0 L872.541407257714,507.89299054694595 L872.7282440043948,501.66509899091733 Z" fill="#a8d8ea" />
+</svg>
