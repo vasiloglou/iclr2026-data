@@ -1,8 +1,0 @@
-{
-  "schema_version": 1,
-  "presentation_links": {},
-  "notes": [
-    "Public topic-presentation URLs are not available in the local review workspace.",
-    "Executive decks should use workspace-local topic presentation links for review and record this as a release-link blocker."
-  ]
-}

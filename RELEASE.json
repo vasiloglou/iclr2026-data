@@ -1,26 +1,38 @@
 {
-  "bundle_id": "iclr2026-v1.0.0",
+  "bundle_id": "iclr2026-v1.1.0",
   "cdn_base_url": "https://pub-0c8355dc0a634ac6985680523ed7f40f.r2.dev/conferences/iclr2026",
   "checksum_file": "CHECKSUMS.json",
   "conference": "iclr2026",
-  "export_manifest_sha256": "c0253e2d69baec1c50765af955e94827c17f535a41805daa76c6dfcb7ed810fe",
+  "export_manifest_sha256": "195f4d1e613adab983ffbcad10c2052739f6e25f857fefd1fd92d6034abcecb5",
+  "family_licenses": {
+    "podcasts": "MIT",
+    "presentation_control": "MIT",
+    "presentation_manifest": "MIT",
+    "presentation_markdown": "MIT",
+    "presentation_payloads": "MIT",
+    "presentation_pdfs": "MIT",
+    "reader_catalog": "CC-BY-4.0",
+    "reader_text": "MIT",
+    "transcripts": "CC-BY-NC-ND-4.0"
+  },
   "hf_dataset_url": "https://huggingface.co/datasets/vasiloglou/iclr2026-data",
   "included_families": [
-    "executive_presentation_link_map",
-    "executive_source_link_map",
-    "executive_summary_deck_first_plan",
-    "podcast_payloads",
-    "presentation_frame_contracts",
+    "podcasts",
+    "presentation_control",
     "presentation_manifest",
     "presentation_markdown",
-    "presentation_payloads"
+    "presentation_payloads",
+    "presentation_pdfs",
+    "reader_catalog",
+    "reader_text",
+    "transcripts"
   ],
+  "previous_version_doi": "10.5281/zenodo.21310539",
   "public_repo_url": "https://github.com/vasiloglou/iclr2026-data",
   "public_site_url": "https://iclr2026-data.pages.dev",
   "release": {
+    "conference_name": "ICLR 2026",
     "source_sha": "3a155500a63b4e6094fb28eff3ffd72a4573703e"
   },
-  "source_sha": "3a155500a63b4e6094fb28eff3ffd72a4573703e",
-  "zenodo_doi": "10.5281/zenodo.21310539",
-  "zenodo_record_url": "https://zenodo.org/records/21310539"
+  "source_sha": "3a155500a63b4e6094fb28eff3ffd72a4573703e"
 }

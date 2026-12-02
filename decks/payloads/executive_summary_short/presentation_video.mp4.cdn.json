@@ -1,7 +1,7 @@
 {
-  "cdn_url": "https://pub-0c8355dc0a634ac6985680523ed7f40f.r2.dev/conferences/iclr2026/iclr2026-v1.0.0/decks/payloads/executive_summary_short/presentation_video.mp4",
+  "cdn_url": "https://pub-0c8355dc0a634ac6985680523ed7f40f.r2.dev/conferences/iclr2026/iclr2026-v1.1.0/decks/payloads/executive_summary_short/presentation_video.mp4",
   "mime_type": "video/mp4",
-  "object_key": "conferences/iclr2026/iclr2026-v1.0.0/decks/payloads/executive_summary_short/presentation_video.mp4",
+  "object_key": "conferences/iclr2026/iclr2026-v1.1.0/decks/payloads/executive_summary_short/presentation_video.mp4",
   "sha256": "b3b47e584380717f33f1036c86c1529a5ee4ad46d638b407293b284f25e617f8",
   "size_bytes": 52258624,
   "source_filename": "presentation_video.mp4"

@@ -1,0 +1,76 @@
+{
+  "generator": "conference_pipeline.publishing.reader_families",
+  "presentations": [
+    {
+      "id": "01_reasoning_post_training",
+      "presentation_type": "topic-deep-dive",
+      "title": "01_reasoning_post_training"
+    },
+    {
+      "id": "02_agentic_systems",
+      "presentation_type": "topic-deep-dive",
+      "title": "02_agentic_systems"
+    },
+    {
+      "id": "03_evaluation_benchmarks_data",
+      "presentation_type": "topic-deep-dive",
+      "title": "03_evaluation_benchmarks_data"
+    },
+    {
+      "id": "04_safety_alignment_privacy",
+      "presentation_type": "topic-deep-dive",
+      "title": "04_safety_alignment_privacy"
+    },
+    {
+      "id": "05_generative_models",
+      "presentation_type": "topic-deep-dive",
+      "title": "Generative AI after sample quality"
+    },
+    {
+      "id": "06_multimodal_spatial_vlm",
+      "presentation_type": "topic-deep-dive",
+      "title": "06_multimodal_spatial_vlm"
+    },
+    {
+      "id": "07_ai_for_science",
+      "presentation_type": "topic-deep-dive",
+      "title": "AI for science after demo benchmarks"
+    },
+    {
+      "id": "08_theory_optimization_structure",
+      "presentation_type": "topic-deep-dive",
+      "title": "Scaling becomes conditional"
+    },
+    {
+      "id": "09_efficiency_systems_architectures",
+      "presentation_type": "topic-deep-dive",
+      "title": "Efficient AI becomes adaptive systems design"
+    },
+    {
+      "id": "10_interpretability_representation",
+      "presentation_type": "topic-deep-dive",
+      "title": "Interpretability after probes"
+    },
+    {
+      "id": "11_rl_robotics_world_models",
+      "presentation_type": "topic-deep-dive",
+      "title": "Embodied AI becomes a control stack"
+    },
+    {
+      "id": "12_open_science_society_post_agi",
+      "presentation_type": "topic-deep-dive",
+      "title": "Open science becomes accountable infrastructure"
+    },
+    {
+      "id": "executive_summary_long",
+      "presentation_type": "executive-summary",
+      "title": "ICLR 2026 Executive Readout — Extended"
+    },
+    {
+      "id": "executive_summary_short",
+      "presentation_type": "executive-summary",
+      "title": "ICLR 2026 Executive Readout"
+    }
+  ],
+  "schema_version": 1
+}

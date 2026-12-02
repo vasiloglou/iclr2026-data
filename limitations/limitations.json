@@ -1,0 +1,56 @@
+{
+  "bundle_id": "iclr2026-v1.1.0",
+  "close_record": ".planning/milestones/v3.1-ICLR 2026 Public Publishing-CONTEXT.md",
+  "close_record_sha256": "b3d03dab4292c0ac7826e7fe195711877de2432fe491138504d5093e122a8914",
+  "items": [
+    {
+      "artifacts": [
+        "index"
+      ],
+      "close_record_lines": [
+        166,
+        168
+      ],
+      "id": "iclr2026-hash-lane-index",
+      "kind": "accepted_finding",
+      "quote": "The index used the deterministic-hash offline lane because the default MLX resolver did not complete locally",
+      "summary": "The search index of the earlier release, iclr2026-v1.0.0, was built with an offline deterministic-hash embedding rather than a semantic model, because the default local embedding model did not complete; search in that release matches words, not meaning, and the release was proven non-live."
+    },
+    {
+      "artifacts": [],
+      "close_record_lines": [
+        237,
+        238
+      ],
+      "id": "iclr2026-no-talk-media",
+      "kind": "exclusion",
+      "quote": "Raw SlidesLive talk audio/video. - SlidesLive slide images and slide-OCR payloads.",
+      "summary": "No talk audio or video and no slide images or slide OCR are published. Talks are represented by machine transcripts (added in this release) and links to their official pages."
+    },
+    {
+      "artifacts": [
+        "catalog"
+      ],
+      "close_record_lines": [
+        239,
+        240
+      ],
+      "id": "iclr2026-no-paper-pdfs",
+      "kind": "exclusion",
+      "quote": "Full paper PDFs and workshop paper PDFs unless a separate license decision explicitly promotes them.",
+      "summary": "No paper or workshop-paper PDFs are published; the catalog links each paper to its official copy."
+    },
+    {
+      "artifacts": [],
+      "close_record_lines": [
+        241,
+        245
+      ],
+      "id": "iclr2026-no-internal-artifacts",
+      "kind": "exclusion",
+      "quote": "Provider prompt/response receipts and cost traces. - Private download-corpus inventories and authenticated page caches. - Chroma/vector-store internals and non-public cache payloads.",
+      "summary": "Internal pipeline artifacts are not published: provider call receipts and costs, the private download inventories and page caches, the vector store, agent work, logs and backups. The release ships its own search index instead."
+    }
+  ],
+  "source_sha256": "d33103d85f851db6027ba82d8d3424472477ce2e9e9a5edf0963553db9e78775"
+}

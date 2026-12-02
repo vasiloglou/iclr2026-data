@@ -1,0 +1,26 @@
+{
+  "corpus_version": {
+    "inventory_sha256": "b5b042e8fc8644da0ed4f7c10b667bb9985c4f849d68973fd7365ab5e1144404",
+    "label": "iclr2026-inventory-b5b042e8fc86"
+  },
+  "papers": {
+    "by_track": {
+      "main": 5352,
+      "workshop": 2525
+    },
+    "total": 7877
+  },
+  "talks": {
+    "admitted": 1486,
+    "by_kind": {
+      "unspecified": {
+        "admitted": 1486,
+        "display": "Unspecified",
+        "excluded": 0,
+        "listed": 1486
+      }
+    },
+    "excluded": {},
+    "listed": 1486
+  }
+}
